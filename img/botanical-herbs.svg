@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" fill="none" stroke="#665a2c" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Tallo principal curvado de hierba medicinal -->
+  <path d="M200 580 C 190 450, 210 320, 180 120 C 170 80, 160 50, 150 20" />
+  
+  <!-- Hojas de helecho / hojas medicinales laterales -->
+  <!-- Nivel 1 -->
+  <path d="M195 500 C 150 480, 100 490, 70 470 C 110 450, 160 460, 192 485" fill="#665a2c" fill-opacity="0.08" />
+  <path d="M198 480 C 240 460, 290 470, 330 450 C 290 435, 240 445, 199 465" fill="#665a2c" fill-opacity="0.08" />
+  
+  <!-- Nivel 2 -->
+  <path d="M190 420 C 140 395, 90 410, 60 380 C 100 370, 150 380, 187 405" fill="#665a2c" fill-opacity="0.08" />
+  <path d="M193 400 C 245 375, 295 385, 335 360 C 285 350, 240 360, 195 385" fill="#665a2c" fill-opacity="0.08" />
+  
+  <!-- Nivel 3 -->
+  <path d="M185 340 C 135 315, 95 325, 75 295 C 115 290, 155 300, 183 325" fill="#665a2c" fill-opacity="0.08" />
+  <path d="M188 320 C 235 295, 280 305, 315 280 C 275 270, 235 280, 189 305" fill="#665a2c" fill-opacity="0.08" />
+  
+  <!-- Nivel 4 -->
+  <path d="M180 260 C 135 235, 105 245, 90 220 C 125 215, 160 225, 178 245" fill="#665a2c" fill-opacity="0.08" />
+  <path d="M182 240 C 225 220, 260 230, 290 205 C 255 198, 225 208, 183 228" fill="#665a2c" fill-opacity="0.08" />
+  
+  <!-- Nivel 5 -->
+  <path d="M175 180 C 135 160, 115 165, 105 145 C 135 142, 160 150, 173 168" fill="#665a2c" fill-opacity="0.08" />
+  <path d="M176 165 C 215 148, 245 155, 265 135 C 235 130, 210 138, 177 155" fill="#665a2c" fill-opacity="0.08" />
+
+  <!-- Ápice sutil -->
+  <path d="M168 110 C 140 90, 130 95, 125 80 C 145 78, 160 85, 166 100" fill="#665a2c" fill-opacity="0.08" />
+  <path d="M167 95 C 195 80, 215 85, 228 70 C 205 68, 190 75, 168 88" fill="#665a2c" fill-opacity="0.08" />
+  <path d="M158 50 C 145 35, 148 25, 150 15 C 158 25, 162 38, 156 48" fill="#665a2c" fill-opacity="0.08" />
+</svg>
+

@@ -1,0 +1,5 @@
+Cambiar el color del titulo "Farmacia Vignolo" al color que tiene la letra del logo. 
+
+hacer mas interactiva la seccion de las lineas de elaboracion y especialidades, no usar tanto & en titulos, me parece que no se entiende. Esa parte no es responsive ya que aparece una barra scroll abajo, estaria bueno que fuera una barra que pueda tener controles de carrusel o algo asi a los costados me parece. Proba algo de eso.
+
+Las publicaciones de instagram que se muestran ahora no parecen ser las ultimas

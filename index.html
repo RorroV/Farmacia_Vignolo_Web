@@ -1,0 +1,1643 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  
+  <title>Farmacia Vignolo </title>
+  <meta name="description" content="Farmacia Vignolo en Santa Fe. Desde 1951 tu farmacia de barrio de confianza. Especialistas en medicina personalizada, preparados magistrales, fitoterapia, flores de Bach y dermocosmética.">
+  <meta name="keywords" content="Farmacia Vignolo, Farmacia Santa Fe, farmacia de barrio, preparados magistrales, recetas magistrales, fitoterapia, flores de bach, dermocosmética natural, ácido hialurónico, suplementos, sargento cabral">
+
+  <!-- Favicon Oficial -->
+  <link rel="icon" type="image/png" href="img/logo.png">
+
+  <!-- Google Fonts: Cinzel (Identidad Logo), Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cinzel+Decorative:wght@700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Estilos Personalizados Oficiales -->
+  <link rel="stylesheet" href="css/estilos.css">
+  <script>document.documentElement.classList.add('js-ready');</script>
+</head>
+
+<body>
+
+  <!-- Barra Superior de Contacto & Horarios Oficiales (según Instagram) -->
+  <div class="top-bar d-flex align-items-center">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-flex align-items-center gap-3">
+        <span class="top-bar-item">
+          <i class="fas fa-clock text-warning"></i>
+          <span>Lun-Vie: 8:00 a 12:30 hs y 16:00 a 20:00 hs | Sáb: 9:00 a 13:00 hs</span>
+        </span>
+      </div>
+      <div class="d-flex align-items-center gap-4">
+        <a href="https://goo.gl/maps/47e7awwFLmwfggTA6" target="_blank" rel="noopener noreferrer" class="top-bar-item hide-mobile">
+          <i class="fas fa-map-marker-alt text-danger"></i>
+          <span>Av. General Paz 4698 - Santa Fe</span>
+        </a>
+        <a href="tel:+5493424538276" class="top-bar-item top-bar-phone" title="Llamar a teléfono fijo (0342) 4538276">
+          <i class="fas fa-phone-alt text-warning"></i>
+          <span>(0342) 4538276</span>
+        </a>
+        <div class="social-links d-flex align-items-center gap-2">
+          <a href="https://wa.me/5493424432055" target="_blank" rel="noopener noreferrer" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/farmaciavignolo/" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/FarmaciaVignolo" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Fusionado con Cabecera de Marca (Foto de fachada con transparencia gradual de izquierda a derecha) -->
+  <section id="inicio" class="hero-fused-section">
+    <div class="hero-fused-overlay"></div>
+    <div class="container position-relative hero-fused-container">
+      <div class="row align-items-center">
+        <div class="col-lg-9 col-xl-8">
+          <div class="hero-fused-content">
+            
+            <!-- Bloque de Identidad de Marca: Emblema y Título en la misma línea (Composición Oficial) -->
+            <div class="hero-brand-lockup">
+              <div class="hero-logo-box">
+                <img src="img/logo.png" alt="Farmacia Vignolo - Est. 1951" class="hero-brand-logo">
+              </div>
+
+              <!-- Título Principal en dos líneas armónicas (FARMACIA / VIGNOLO) -->
+              <h1 class="hero-brand-name">
+                <span class="brand-word-top">FARMACIA</span>
+                <span class="brand-word-bottom">VIGNOLO</span>
+              </h1>
+            </div>
+
+            <!-- Slogan Oficial -->
+            <p class="hero-brand-slogan">Tu farmacia preparadora</p>
+
+            <!-- Distintivo de Tradición & Especialidades -->
+            <div class="hero-brand-meta">
+              <span class="meta-text">Fórmulas magistrales y medicina personalizada</span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Barra de Historias Destacadas (Conectadas directamente al Catálogo con Controles de Carrusel) -->
+  <section class="stories-bar">
+    <div class="container position-relative">
+      <div class="stories-header reveal-on-scroll">
+        <span class="stories-pretag">LÍNEAS DE ELABORACIÓN</span>
+      </div>
+
+      <div class="stories-carousel-container reveal-on-scroll reveal-delay-1">
+        <!-- Controles laterales de navegación -->
+        <button class="stories-nav-btn stories-prev" id="storiesPrevBtn" aria-label="Anterior" title="Desplazar a la izquierda">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+
+                <div class="stories-scroll-wrapper" id="storiesScrollWrapper">
+          <button class="story-bubble" data-category-target="cosmetica" title="Ver Cosmética Natural en el catálogo">
+            <div class="story-circle"><i class="fas fa-spa"></i></div>
+            <span class="story-label">Cosmética</span>
+          </button>
+
+          <button class="story-bubble" data-category-target="fitoterapia" title="Ver Fitoterapia en el catálogo">
+            <div class="story-circle"><i class="fas fa-leaf"></i></div>
+            <span class="story-label">Fitoterapia</span>
+          </button>
+
+          <button class="story-bubble" data-category-target="magistrales" title="Ver Fórmulas Magistrales en el catálogo">
+            <div class="story-circle"><i class="fas fa-mortar-pestle"></i></div>
+            <span class="story-label">Fórmulas Mag.</span>
+          </button>
+
+          <button class="story-bubble" data-category-target="femenino" title="Ver Cuidado Femenino en el catálogo">
+            <div class="story-circle"><i class="fas fa-venus"></i></div>
+            <span class="story-label">Cuidado Fem</span>
+          </button>
+
+          <button class="story-bubble" data-category-target="liposomales" title="Ver Línea Liposomal en el catálogo">
+            <div class="story-circle"><i class="fas fa-atom"></i></div>
+            <span class="story-label">Liposomales</span>
+          </button>
+
+          <button class="story-bubble" data-category-target="suplementos" title="Ver Suplementos en el catálogo">
+            <div class="story-circle"><i class="fas fa-pills"></i></div>
+            <span class="story-label">Suplementos</span>
+          </button>
+
+          <button class="story-bubble" data-category-target="homeopatia" title="Ver Homeopatía en el catálogo">
+            <div class="story-circle"><i class="fas fa-seedling"></i></div>
+            <span class="story-label">Homeopatía</span>
+          </button>
+
+          <button class="story-bubble" data-category-target="flores" title="Ver Flores de Bach en el catálogo">
+            <div class="story-circle"><i class="fas fa-feather-alt"></i></div>
+            <span class="story-label">Flores de Bach</span>
+          </button>
+
+          <button class="story-bubble" data-category-target="dolor" title="Ver Alivio del Dolor en el catálogo">
+            <div class="story-circle"><i class="fas fa-hand-holding-medical"></i></div>
+            <span class="story-label">Dolor</span>
+          </button>
+        </div>
+
+        <button class="stories-nav-btn stories-next" id="storiesNextBtn" aria-label="Siguiente" title="Desplazar a la derecha">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Franja de Métricas & Autoridad de Marca (Cifras Reales Oficiales) -->
+  <section class="metrics-strip">
+    <div class="container">
+      <div class="row g-0 align-items-stretch metrics-row">
+        <div class="col-6 col-lg-3 metric-col">
+          <div class="metric-box reveal-on-scroll">
+            <span class="metric-number" data-target="70" data-prefix="+">+70</span>
+            <span class="metric-label">Años de Trayectoria</span>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 metric-col">
+          <div class="metric-box reveal-on-scroll reveal-delay-1">
+            <span class="metric-number" data-target="400" data-prefix="+">+400</span>
+            <span class="metric-label">Preparados por Mes</span>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 metric-col">
+          <div class="metric-box reveal-on-scroll reveal-delay-2">
+            <span class="metric-number" data-target="900" data-prefix="+">+900</span>
+            <span class="metric-label">Fórmulas desarrolladas</span>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 metric-col">
+          <div class="metric-box reveal-on-scroll reveal-delay-3">
+            <span class="metric-number" data-target="100" data-suffix="%">100%</span>
+            <span class="metric-label">Atención Personalizada</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Sección: Catálogo de Preparados Magistrales (Conectado a las Bubbles) -->
+  <section id="catalogo" class="catalogo-section position-relative overflow-hidden">
+    <!-- Filigranas Botánicas Sutiles -->
+    <div class="botanical-accent-left" aria-hidden="true"></div>
+    <div class="botanical-accent-right" aria-hidden="true"></div>
+
+    <div class="container position-relative" style="z-index: 2;">
+      <div class="text-center mb-4 reveal-on-scroll">
+        <h2 class="section-title">Catálogo de Preparaciones</h2>
+      </div>
+
+            <!-- Botones de Filtro por Categoría (Mismo orden que Stories) -->
+      <div class="filter-container filter-container-compact reveal-on-scroll reveal-delay-1">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="cosmetica">Cosmética</button>
+        <button class="filter-btn" data-filter="fitoterapia">Fitoterapia</button>
+        <button class="filter-btn" data-filter="magistrales">Fórmulas Mag.</button>
+        <button class="filter-btn" data-filter="femenino">Cuidado Fem</button>
+        <button class="filter-btn" data-filter="liposomales">Liposomales</button>
+        <button class="filter-btn" data-filter="suplementos">Suplementos</button>
+        <button class="filter-btn" data-filter="homeopatia">Homeopatía</button>
+        <button class="filter-btn" data-filter="flores">Flores de Bach</button>
+        <button class="filter-btn" data-filter="dolor">Tratamiento del Dolor</button>
+      </div>
+
+      <!-- Carrusel de Preparados (Ocupa un solo espacio vertical) -->
+      <div class="catalog-carousel-container reveal-on-scroll reveal-delay-2">
+        <button class="catalog-nav-btn catalog-prev" id="catalogPrevBtn" aria-label="Preparado anterior" title="Anterior">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <div class="catalog-carousel-wrapper" id="catalogoGrid">
+            <!-- serum-hialuronico -->
+            <div class="catalog-item-card-wrap" data-category="cosmetica">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/textura2.jpg" alt="Serum Ácido Hialurónico Puro Contorno & Rostro" loading="lazy">
+                  <span class="card-badge-cat pill-terracotta">Dermocosmética</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Serum Ácido Hialurónico Puro Contorno & Rostro</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Doble Peso Molecular & Reafirmante
+                  </p>
+                  <p class="catalog-item-desc">
+                    Hidratante intensivo y antiage de alta penetración dérmica. Previene y rellena arrugas de expresión, descongestiona bolsas y ojeras, y reafirma la estructura cutánea devolviendo elasticidad y tersura natural.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Ácido Hialurónico (alto y bajo PM), Ceramidas, Colágeno, Elastina"><strong>Activos:</strong> Ácido Hialurónico (alto y bajo PM), Ceramidas, Colágeno, Elastina</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco gotero 30ml</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="serum-hialuronico" data-slide="img/img-catalogo/Captura de pantalla (6).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Serum Ácido Hialurónico Puro Contorno & Rostro" data-categoria="Dermocosmética">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- serum-botox -->
+            <div class="catalog-item-card-wrap" data-category="cosmetica">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/textura2.jpg" alt="Serum Efecto Botox Antiage" loading="lazy">
+                  <span class="card-badge-cat pill-terracotta">Línea Antiage</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Serum Efecto Botox Antiage</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Péptidos Relajantes de Expresión
+                  </p>
+                  <p class="catalog-item-desc">
+                    Relaja las microcontracciones musculares de expresión emulando el efecto del botox. Disminuye la profundidad de arrugas periorbitales y frontales, estimulando la síntesis fisiológica de colágeno.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Argireline, Leuphasyl, Lipomoist"><strong>Activos:</strong> Argireline, Leuphasyl, Lipomoist</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco gotero 30ml</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="serum-botox" data-slide="img/img-catalogo/Captura de pantalla (33).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Serum Efecto Botox Antiage" data-categoria="Línea Antiage">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- serum-vitamina-c -->
+            <div class="catalog-item-card-wrap" data-category="cosmetica">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/textura2.jpg" alt="Serum Vitamina C + Ácido Hialurónico" loading="lazy">
+                  <span class="card-badge-cat pill-terracotta">Antioxidante Facial</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Serum Vitamina C + Ácido Hialurónico</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Luminosidad & Tono Homogéneo
+                  </p>
+                  <p class="catalog-item-desc">
+                    Potente antioxidante que combate radicales libres y fotoenvejecimiento. Devuelve vitalidad y luminosidad inmediata a la mirada, aclara manchas solares y unifica la textura del rostro.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Vitamina C Liposomada, Ácido Hialurónico, Vitamina E"><strong>Activos:</strong> Vitamina C Liposomada, Ácido Hialurónico, Vitamina E</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco gotero 30ml</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="serum-vitamina-c" data-slide="img/img-catalogo/Captura de pantalla (22).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Serum Vitamina C + Ácido Hialurónico" data-categoria="Antioxidante Facial">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- bruma-hialuronico -->
+            <div class="catalog-item-card-wrap" data-category="cosmetica">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/textura1.jpg" alt="Bruma de Ácido Hialurónico & Agua Termal" loading="lazy">
+                  <span class="card-badge-cat pill-terracotta">Calmante Rosácea</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Bruma de Ácido Hialurónico & Agua Termal</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Hidratación Instantánea & Alivio Dérmico
+                  </p>
+                  <p class="catalog-item-desc">
+                    Hidratación rápida, descongestión y alivio refrescante para pieles con rosácea, tirantez o calor facial. Puede reaplicarse durante el día incluso sobre el maquillaje para calmar la reactividad dérmica.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Ácido Hialurónico, Urea, Alantoína, Agua Termal"><strong>Activos:</strong> Ácido Hialurónico, Urea, Alantoína, Agua Termal</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco pulverizador 100ml</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="bruma-hialuronico" data-slide="img/img-catalogo/Captura de pantalla (17).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Bruma de Ácido Hialurónico & Agua Termal" data-categoria="Calmante Rosácea">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- emulsion-hialuronico -->
+            <div class="catalog-item-card-wrap" data-category="cosmetica">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/textura2.jpg" alt="Emulsión con Ácido Hialurónico Reconstituyente" loading="lazy">
+                  <span class="card-badge-cat pill-terracotta">Hidratación Profunda</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Emulsión con Ácido Hialurónico Reconstituyente</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Rellena Arrugas & Fortalece Barrera
+                  </p>
+                  <p class="catalog-item-desc">
+                    Humectación profunda y prolongada en base sedosa. Fortalece la barrera lipídica epidérmica, reconstituye el tejido y suaviza arrugas de expresión dejando un acabado aterciopelado no oleoso.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Ácido Hialurónico, Emolientes eudérmicos, Vitamina E"><strong>Activos:</strong> Ácido Hialurónico, Emolientes eudérmicos, Vitamina E</span>
+                    <span class="d-block"><strong>Formato:</strong> Pote 50g</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="emulsion-hialuronico" data-slide="img/img-catalogo/Captura de pantalla (18).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Emulsión con Ácido Hialurónico Reconstituyente" data-categoria="Hidratación Profunda">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- crema-venotonica -->
+            <div class="catalog-item-card-wrap" data-category="cosmetica">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/textura1.jpg" alt="Crema Venotónica Vasculoprotectora" loading="lazy">
+                  <span class="card-badge-cat pill-terracotta">Piernas Cansadas</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Crema Venotónica Vasculoprotectora</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Alivio de Pesadez, Várices y Edemas
+                  </p>
+                  <p class="catalog-item-desc">
+                    Acción venotónica, vasoprotectora y descongestiva inmediata. Tonifica el tono venoso de los miembros inferiores, alivia el ardor y la pesadez en piernas y atenúa la apariencia de arañitas.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Castaño de Indias, Ginkgo Biloba, Hammamelis, Ruscus, Árnica"><strong>Activos:</strong> Castaño de Indias, Ginkgo Biloba, Hammamelis, Ruscus, Árnica</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco pump 200ml</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="crema-venotonica" data-slide="img/img-catalogo/Captura de pantalla (37).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Crema Venotónica Vasculoprotectora" data-categoria="Piernas Cansadas">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- tintura-equinacea -->
+            <div class="catalog-item-card-wrap" data-category="fitoterapia">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/frasquito.jpg" alt="Equinácea Tintura Madre Preventiva Antigripal" loading="lazy">
+                  <span class="card-badge-cat pill-sage">100% Vegano</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Equinácea Tintura Madre Preventiva Antigripal</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Inmunoestimulante & Antiviral Amplio
+                  </p>
+                  <p class="catalog-item-desc">
+                    Poderosa tintura botánica que refuerza las defensas naturales. Evita resfríos, combate estados gripales estacionales y ejerce propiedades bacteriostáticas e inmunoestimulantes probadas.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Echinacea purpurea extracto hidroalcohólico estandarizado"><strong>Activos:</strong> Echinacea purpurea extracto hidroalcohólico estandarizado</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco gotero 60ml</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="tintura-equinacea" data-slide="img/img-catalogo/Captura de pantalla (59).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Equinácea Tintura Madre Preventiva Antigripal" data-categoria="100% Vegano">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- jarabe-hierbas -->
+            <div class="catalog-item-card-wrap" data-category="fitoterapia">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Alcohol.JPG" alt="Jarabe de Hierbas para Vías Respiratorias" loading="lazy">
+                  <span class="card-badge-cat pill-sage">Vías Respiratorias</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Jarabe de Hierbas para Vías Respiratorias</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Antitusivo, Expectorante & Mucolítico
+                  </p>
+                  <p class="catalog-item-desc">
+                    Fórmula tradicional de hierbas expectorantes y antiespasmódicas. Suaviza cuerdas vocales, alivia la tos seca o con flema y descongestiona los bronquios sin aditivos sintéticos.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Ambay, Chañar, Tomillo, Eucalipto, Miel botánica pura"><strong>Activos:</strong> Ambay, Chañar, Tomillo, Eucalipto, Miel botánica pura</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco jarabe 125ml</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="jarabe-hierbas" data-slide="img/img-catalogo/Captura de pantalla (58).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Jarabe de Hierbas para Vías Respiratorias" data-categoria="Vías Respiratorias">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- melena-de-leon -->
+            <div class="catalog-item-card-wrap" data-category="fitoterapia">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/mortero.JPG" alt="Melena de León (Hongo Adaptógeno)" loading="lazy">
+                  <span class="card-badge-cat pill-sage">100% Vegano</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Melena de León (Hongo Adaptógeno)</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Eje Intestino-Cerebro & Neuroplasticidad
+                  </p>
+                  <p class="catalog-item-desc">
+                    Hongo nootrópico que estimula el factor de crecimiento nervioso (NGF). Mejora la memoria, concentración y procesos cognitivos. Actúa como prebiótico clave para regenerar la microbiota y digestión.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Hericium erinaceus cuerpo fructífero concentrado 100% puro"><strong>Activos:</strong> Hericium erinaceus cuerpo fructífero concentrado 100% puro</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco x 60 cápsulas vegetales</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="melena-de-leon" data-slide="img/img-catalogo/Captura de pantalla (65).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Melena de León (Hongo Adaptógeno)" data-categoria="100% Vegano">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- sangre-de-drago -->
+            <div class="catalog-item-card-wrap" data-category="fitoterapia">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Fitoredu.JPG" alt="Sangre de Drago (Cicatrizante & Gastroprotector)" loading="lazy">
+                  <span class="card-badge-cat pill-sage">100% Vegano</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Sangre de Drago (Cicatrizante & Gastroprotector)</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Regenerador de Mucosa Gástrica e Intestinal
+                  </p>
+                  <p class="catalog-item-desc">
+                    Resina amazónica pura con acción cicatrizante insuperable. Indicada para gastritis erosiva, úlceras gástricas, colon irritable y Helicobacter pylori, además de regenerar heridas cutáneas.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Croton lechleri resina botánica pura 100% (taspina natural)"><strong>Activos:</strong> Croton lechleri resina botánica pura 100% (taspina natural)</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco gotero 30ml</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="sangre-de-drago" data-slide="img/img-catalogo/Captura de pantalla (66).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Sangre de Drago (Cicatrizante & Gastroprotector)" data-categoria="100% Vegano">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- vinagre-manzana -->
+            <div class="catalog-item-card-wrap" data-category="fitoterapia">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/mortero.JPG" alt="Vinagre de Manzana en Cápsulas (Probiótico)" loading="lazy">
+                  <span class="card-badge-cat pill-sage">100% Vegano</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Vinagre de Manzana en Cápsulas (Probiótico)</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Digestión, Glucosa & Control Lipídico
+                  </p>
+                  <p class="catalog-item-desc">
+                    Aporta los beneficios enzimáticos y probióticos del vinagre de manzana orgánico con 'la madre'. Favorece la digestión gástrica, equilibra la glucosa y lípidos sin dañar el esmalte dental.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Vinagre de manzana fermentado orgánico micronizado"><strong>Activos:</strong> Vinagre de manzana fermentado orgánico micronizado</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco x 60 cápsulas vegetales</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="vinagre-manzana" data-slide="img/img-catalogo/Captura de pantalla (60).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Vinagre de Manzana en Cápsulas (Probiótico)" data-categoria="100% Vegano">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- dhea-juventud -->
+            <div class="catalog-item-card-wrap" data-category="magistrales">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Alcohol.JPG" alt="DHEA (Hormona de la Juventud)" loading="lazy">
+                  <span class="card-badge-cat pill-gold">Fórmula Magistral</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">DHEA (Hormona de la Juventud)</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Suplemento Antiedad & Vitalidad
+                  </p>
+                  <p class="catalog-item-desc">
+                    Precursor hormonal dehidroepiandrosterona formulado con pureza analítica. Preserva la masa muscular y ósea, incrementa la energía psicofísica diaria, modula la insulina y mejora la vitalidad general.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Prasterona (DHEA) grado farmacéutico 25mg / 50mg"><strong>Activos:</strong> Prasterona (DHEA) grado farmacéutico 25mg / 50mg</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco x 30/60 cápsulas magistrales</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="dhea-juventud" data-slide="img/img-catalogo/Captura de pantalla (74).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="DHEA (Hormona de la Juventud)" data-categoria="Fórmula Magistral">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 5htp-triptofano -->
+            <div class="catalog-item-card-wrap" data-category="magistrales">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Alcohol.JPG" alt="5-HTP Triptófano (Precursor de Serotonina)" loading="lazy">
+                  <span class="card-badge-cat pill-gold">Fórmula Magistral</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">5-HTP Triptófano (Precursor de Serotonina)</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Bienestar Anímico, Sueño & Ansiedad
+                  </p>
+                  <p class="catalog-item-desc">
+                    Actúa directamente en el sistema nervioso aumentando la producción natural de serotonina. Regula el estado de ánimo, combate la ansiedad vespertina y favorece el descanso nocturno reparador.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="5-Hidroxitriptófano calidad USP farmacéutica"><strong>Activos:</strong> 5-Hidroxitriptófano calidad USP farmacéutica</span>
+                    <span class="d-block"><strong>Formato:</strong> Cápsulas magistrales o solución sublingual</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="5htp-triptofano" data-slide="img/img-catalogo/Captura de pantalla (75).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="5-HTP Triptófano (Precursor de Serotonina)" data-categoria="Fórmula Magistral">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- ovulos-borico -->
+            <div class="catalog-item-card-wrap" data-category="femenino">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Alcohol.JPG" alt="Óvulos de Ácido Bórico Antisépticos" loading="lazy">
+                  <span class="card-badge-cat pill-rose">Cuidado Fem</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Óvulos de Ácido Bórico Antisépticos</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Restaura pH Vaginal en Candidiasis & Vaginosis
+                  </p>
+                  <p class="catalog-item-desc">
+                    Tratamiento de elección para restablecer el pH ácido fisiológico vaginal. Antiséptico eficaz frente a candidiasis vulvovaginal recurrente y vaginosis bacteriana que no ceden a antimicóticos convencionales.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Ácido Bórico 600mg en masa hidrófila suave"><strong>Activos:</strong> Ácido Bórico farmacopea  600mg en masa hidrófila suave</span>
+                    <span class="d-block"><strong>Formato:</strong> Caja x 10 óvulos vaginales</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="ovulos-borico" data-slide="img/img-catalogo/Captura de pantalla (70).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Óvulos de Ácido Bórico Antisépticos" data-categoria="Cuidado Fem">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- ovulos-calendula -->
+            <div class="catalog-item-card-wrap" data-category="femenino">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Alcohol.JPG" alt="Óvulos de Caléndula, Equinácea & Malva" loading="lazy">
+                  <span class="card-badge-cat pill-rose">Cuidado Fem</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Óvulos de Caléndula, Equinácea & Malva</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Antiséptico Natural, Cicatrizante & Resequedad
+                  </p>
+                  <p class="catalog-item-desc">
+                    Poderosa acción desinflamante, antiséptica y regeneradora de la mucosa íntima femenina. Calma el ardor, cicatriza microlesiones y previene la proliferación de bacterias u hongos indeseados.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Extractos glicólicos de Caléndula, Equinácea y Malva"><strong>Activos:</strong> Extractos glicólicos de Caléndula, Equinácea y Malva</span>
+                    <span class="d-block"><strong>Formato:</strong> Caja x 10 óvulos vaginales</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="ovulos-calendula" data-slide="img/img-catalogo/Captura de pantalla (69).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Óvulos de Caléndula, Equinácea & Malva" data-categoria="Cuidado Fem">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- capsulas-medida -->
+            <div class="catalog-item-card-wrap" data-category="magistrales">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Alcohol.JPG" alt="Cápsulas Magistrales Personalizadas a Medida" loading="lazy">
+                  <span class="card-badge-cat pill-gold">Fórmula Magistral</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Cápsulas Magistrales Personalizadas a Medida</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Dosificación Milimétrica con Prescripción
+                  </p>
+                  <p class="catalog-item-desc">
+                    Elaboración de fórmulas individuales cumpliendo con exactitud la prescripción de tu médico especialista. Opciones libres de gluten, lactosa y colorantes para pacientes sensibles o veterinaria.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Monofármacos o asociaciones magistrales según receta"><strong>Activos:</strong> Monofármacos o asociaciones magistrales según receta</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco cápsulas rotulado bajo normas GMP</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="capsulas-medida" data-slide="img/img-catalogo/Captura de pantalla (72).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Cápsulas Magistrales Personalizadas a Medida" data-categoria="Fórmula Magistral">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- treonato-magnesio -->
+            <div class="catalog-item-card-wrap" data-category="suplementos">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Vitamina C.JPG" alt="Treonato de Magnesio (Magtein)" loading="lazy">
+                  <span class="card-badge-cat pill-mustard">Línea Nootrópica</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Treonato de Magnesio (Magtein)</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Máxima Absorción Cerebral, Memoria & Sueño
+                  </p>
+                  <p class="catalog-item-desc">
+                    La única sal de magnesio capaz de atravesar eficientemente la barrera hematoencefálica. Aumenta la densidad sináptica, optimiza la memoria a corto y largo plazo y promueve el descanso profundo.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="L-Treonato de Magnesio 100% puro grado analítico"><strong>Activos:</strong> L-Treonato de Magnesio 100% puro grado analítico</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco x 60 cápsulas vegetales</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="treonato-magnesio" data-slide="img/img-catalogo/Captura de pantalla (99).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Treonato de Magnesio (Magtein)" data-categoria="Línea Nootrópica">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- curcumina-liposomal -->
+            <div class="catalog-item-card-wrap" data-category="liposomales">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Alcohol.JPG" alt="Curcumina Liposomal de Alta Biodisponibilidad" loading="lazy">
+                  <span class="card-badge-cat pill-aqua">Liposomales</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Curcumina Liposomal de Alta Biodisponibilidad</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Potente Antiinflamatorio Celular & Articular
+                  </p>
+                  <p class="catalog-item-desc">
+                    La encapsulación liposomal multiplica su absorción hasta 20 veces. Evita el envejecimiento celular, frena la inflamación osteoarticular, protege el corazón y promueve la formación de colágeno.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Curcumina Liposomal con fosfolípidos puros de soja no-GMO"><strong>Activos:</strong> Curcumina Liposomal con fosfolípidos puros de soja no-GMO</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco 150ml suspensión oral líquida</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="curcumina-liposomal" data-slide="img/img-catalogo/Captura de pantalla (100).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Curcumina Liposomal de Alta Biodisponibilidad" data-categoria="Liposomales">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- glutation-liposomal -->
+            <div class="catalog-item-card-wrap" data-category="liposomales">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Alcohol.JPG" alt="Glutatión Liposomal (Antioxidante Maestro)" loading="lazy">
+                  <span class="card-badge-cat pill-aqua">Liposomales</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Glutatión Liposomal (Antioxidante Maestro)</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Neutraliza Radicales Libres & Detox Hepático
+                  </p>
+                  <p class="catalog-item-desc">
+                    El mayor antioxidante intracelular humano en formato liposomal. Desintoxica metales pesados en el hígado, fortalece la función inmune celular y combate el daño mitocondrial del envejecimiento.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="L-Glutatión Reducido (GSH) en nanosferas liposomales"><strong>Activos:</strong> L-Glutatión Reducido (GSH) en nanosferas liposomales</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco 150ml suspensión oral líquida</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="glutation-liposomal" data-slide="img/img-catalogo/Captura de pantalla (101).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Glutatión Liposomal (Antioxidante Maestro)" data-categoria="Liposomales">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- vitamina-c-liposomal -->
+            <div class="catalog-item-card-wrap" data-category="liposomales">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Vitamina C.JPG" alt="Vitamina C Liposomal (Absorción Celular Plasmática)" loading="lazy">
+                  <span class="card-badge-cat pill-aqua">Liposomales</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Vitamina C Liposomal (Absorción Celular Plasmática)</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Máxima Potencia Inmune sin Molestias Gástricas
+                  </p>
+                  <p class="catalog-item-desc">
+                    Vitamina C que ingresa directamente al torrente sanguíneo a nivel celular sin acidez ni límite de saturación gástrica. Estimula el sistema inmunológico y la biosíntesis fisiológica de colágeno.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Ácido L-Ascórbico Liposomal en bicapa fosfolipídica"><strong>Activos:</strong> Ácido L-Ascórbico Liposomal en bicapa fosfolipídica</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco 150ml suspensión oral líquida</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="vitamina-c-liposomal" data-slide="img/img-catalogo/Captura de pantalla (102).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Vitamina C Liposomal (Absorción Celular Plasmática)" data-categoria="Liposomales">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- complejo-si-liposomal -->
+            <div class="catalog-item-card-wrap" data-category="liposomales">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Vitamina C.JPG" alt="Complejo SI Liposomal (Sistema Inmune Total)" loading="lazy">
+                  <span class="card-badge-cat pill-aqua">Liposomales</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Complejo SI Liposomal (Sistema Inmune Total)</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Vitaminas C, D, E + Zinc Liposomados
+                  </p>
+                  <p class="catalog-item-desc">
+                    Fórmula integral de refuerzo inmunitario. La acción conjunta de Vitaminas C, D3, E y Zinc quelatado liposomados blinda al organismo frente a agentes infecciosos y refuerza la respuesta celular.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Vitamina C, Vitamina D3, Vitamina E y Zinc Liposomado"><strong>Activos:</strong> Vitamina C, Vitamina D3, Vitamina E y Zinc Liposomado</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco 150ml suspensión oral líquida</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="complejo-si-liposomal" data-slide="img/img-catalogo/Captura de pantalla (103).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Complejo SI Liposomal (Sistema Inmune Total)" data-categoria="Liposomales">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- ashwagandha -->
+            <div class="catalog-item-card-wrap" data-category="suplementos">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/mortero.JPG" alt="Ashwagandha KSM-66 (Anti-Estrés)" loading="lazy">
+                  <span class="card-badge-cat pill-mustard">Adaptógeno Natural</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Ashwagandha KSM-66 (Anti-Estrés)</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Calma Cerebral, Reduce Cortisol & Fatiga
+                  </p>
+                  <p class="catalog-item-desc">
+                    Adaptógeno ayurvédico estandarizado. Calma la sobreexcitación del cerebro, modula los niveles de cortisol por estrés prolongado, combate la fatiga suprarrenal y equilibra la presión arterial.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Withania somnifera extracto estandarizado al 5% withanólidos"><strong>Activos:</strong> Withania somnifera extracto estandarizado al 5% withanólidos</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco x 60 cápsulas vegetales</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="ashwagandha" data-slide="img/img-catalogo/Captura de pantalla (89).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Ashwagandha KSM-66 (Anti-Estrés)" data-categoria="Adaptógeno Natural">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- vitamina-k2 -->
+            <div class="catalog-item-card-wrap" data-category="suplementos">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Vitamina C.JPG" alt="Vitamina K2 (Menaquinona MK-7)" loading="lazy">
+                  <span class="card-badge-cat pill-mustard">100% Vegano</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Vitamina K2 (Menaquinona MK-7)</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Fijación de Calcio en Huesos & Salud Arterial
+                  </p>
+                  <p class="catalog-item-desc">
+                    Dirige y fija el calcio directamente en el tejido óseo impidiendo su depósito patológico en paredes arteriales. Previene la osteoporosis, la calcificación vascular y cuida la salud cardiovascular.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Vitamina K2 natural (MK-7 trans) 100mcg"><strong>Activos:</strong> Vitamina K2 natural (MK-7 trans) 100mcg</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco x 60 cápsulas vegetales</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="vitamina-k2" data-slide="img/img-catalogo/Captura de pantalla (78).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Vitamina K2 (Menaquinona MK-7)" data-categoria="100% Vegano">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- colageno-hidrolizado -->
+            <div class="catalog-item-card-wrap" data-category="suplementos">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Vitamina C.JPG" alt="Colágeno Hidrolizado Compuesto (Magnesio + Vit C)" loading="lazy">
+                  <span class="card-badge-cat pill-mustard">Articulaciones</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Colágeno Hidrolizado Compuesto (Magnesio + Vit C)</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Reconstituyente Articular & Firmeza Dérmica
+                  </p>
+                  <p class="catalog-item-desc">
+                    Péptidos bioactivos de colágeno potenciados con citrato de magnesio y vitamina C. Disminuye la rigidez y dolor articular, nutre ligamentos y tendones, y devuelve elasticidad a la piel.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Colágeno hidrolizado puro, Magnesio asimilable, Ácido Ascórbico"><strong>Activos:</strong> Colágeno hidrolizado puro, Magnesio asimilable, Ácido Ascórbico</span>
+                    <span class="d-block"><strong>Formato:</strong> Pote 300g polvo soluble / Cápsulas</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="colageno-hidrolizado" data-slide="img/img-catalogo/Captura de pantalla (88).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Colágeno Hidrolizado Compuesto (Magnesio + Vit C)" data-categoria="Articulaciones">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- rescue-remedy -->
+            <div class="catalog-item-card-wrap" data-category="flores">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/textura1.jpg" alt="Fórmula de Rescate (Rescue Remedy Dr. Bach)" loading="lazy">
+                  <span class="card-badge-cat pill-lilac">Terapia Floral</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Fórmula de Rescate (Rescue Remedy Dr. Bach)</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Para Crisis, Pánico, Angustia Aguda & Shock
+                  </p>
+                  <p class="catalog-item-desc">
+                    La clásica combinación de emergencia formulada por el Dr. Edward Bach. Calma la angustia aguda, disipa el shock emocional, alivia la sensación de opresión y devuelve el equilibrio interior.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Cherry Plum, Clematis, Impatiens, Rock Rose, Star of Bethlehem"><strong>Activos:</strong> Cherry Plum, Clematis, Impatiens, Rock Rose, Star of Bethlehem</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco gotero ámbar 30ml</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="rescue-remedy" data-slide="" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Fórmula de Rescate (Rescue Remedy Dr. Bach)" data-categoria="Terapia Floral">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- flores-personalizadas -->
+            <div class="catalog-item-card-wrap" data-category="flores">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/frasquito.jpg" alt="Flores de Bach Preparadas a Medida" loading="lazy">
+                  <span class="card-badge-cat pill-lilac">Terapia Floral</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Flores de Bach Preparadas a Medida</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Combinación Individualizada según Consulta
+                  </p>
+                  <p class="catalog-item-desc">
+                    Elaboración magistral en el momento con hasta 6 esencias florales prescritas por terapeutas o adaptadas a tu vivencia: estrés, duelos, miedos, timidez, intolerancia o sobrecarga mental.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Esencias florales originales concentradas de Bach en vehículo purificado"><strong>Activos:</strong> Esencias florales originales concentradas de Bach en vehículo purificado</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco gotero ámbar 30ml con precinto de seguridad</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="flores-personalizadas" data-slide="" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Flores de Bach Preparadas a Medida" data-categoria="Terapia Floral">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- flores-buen-dormir -->
+            <div class="catalog-item-card-wrap" data-category="flores">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/frasquito.jpg" alt="Fórmula Floral para el Buen Dormir & Relajación" loading="lazy">
+                  <span class="card-badge-cat pill-lilac">Terapia Floral</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Fórmula Floral para el Buen Dormir & Relajación</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Paz Mental Nocturna sin Somnolencia Residual
+                  </p>
+                  <p class="catalog-item-desc">
+                    Indicada para mentes inquietas que dan vueltas a los problemas en la cama. Desconecta el diálogo mental repetitivo, apacigua la tensión nerviosa y facilita un sueño fisiológico y profundo.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="White Chestnut, Agrimony, Rock Rose, Impatiens, Vervain"><strong>Activos:</strong> White Chestnut, Agrimony, Rock Rose, Impatiens, Vervain</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco gotero ámbar 30ml</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="flores-buen-dormir" data-slide="" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Fórmula Floral para el Buen Dormir & Relajación" data-categoria="Terapia Floral">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- globulos-homeopaticos -->
+            <div class="catalog-item-card-wrap" data-category="homeopatia">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/frasquito.jpg" alt="Glóbulos Homeopáticos Hahnemannianos" loading="lazy">
+                  <span class="card-badge-cat pill-sage">Homeopatía Oficinal</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Glóbulos Homeopáticos Hahnemannianos</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Dinamizaciones Centesimales & Decimales
+                  </p>
+                  <p class="catalog-item-desc">
+                    Elaboración oficinal bajo estrictas normas de Farmacopea Homeopática. Impregnación de cepas dinamizadas (CH, DH, LM) en glóbulos inertes de sacarosa de máxima pureza para tratamientos unicistas.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Cepas homeopáticas dinamizadas según prescripción médica"><strong>Activos:</strong> Cepas homeopáticas dinamizadas según prescripción médica</span>
+                    <span class="d-block"><strong>Formato:</strong> Tubos oficinales de glóbulos</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="globulos-homeopaticos" data-slide="" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Glóbulos Homeopáticos Hahnemannianos" data-categoria="Homeopatía Oficinal">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- gotas-homeopaticas -->
+            <div class="catalog-item-card-wrap" data-category="homeopatia">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Alcohol.JPG" alt="Gotas Homeopáticas Sublinguales" loading="lazy">
+                  <span class="card-badge-cat pill-sage">Homeopatía Oficinal</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Gotas Homeopáticas Sublinguales</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Absorción Rápida para Cuadros Agudos y Crónicos
+                  </p>
+                  <p class="catalog-item-desc">
+                    Vehículo líquido hidroalcohólico dinamizado para rápida absorción por la mucosa sublingual. Preparación de cepas individuales o fórmulas magistrales complejas prescriptas por médicos homeópatas.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Soluciones dinamizadas Hahnemannianas puras"><strong>Activos:</strong> Soluciones dinamizadas Hahnemannianas puras</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco gotero 30ml / 60ml</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="gotas-homeopaticas" data-slide="" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Gotas Homeopáticas Sublinguales" data-categoria="Homeopatía Oficinal">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- gel-arnica -->
+            <div class="catalog-item-card-wrap" data-category="dolor">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/textura1.jpg" alt="Gel Analgésico Árnica & Harpagofito" loading="lazy">
+                  <span class="card-badge-cat pill-aqua">Alivio del Dolor</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Gel Analgésico Árnica & Harpagofito</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Contracturas Musculares, Golpes & Artrosis
+                  </p>
+                  <p class="catalog-item-desc">
+                    Fórmula desinflamante y analgésica tópica de absorción ultrarrápida. Alivia dolores de espalda, cuello, contracturas musculares, esguinces y molestias articulares con efecto refrescante.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Extracto glicólico de Árnica Montana, Harpagofito, Mentol natural"><strong>Activos:</strong> Extracto glicólico de Árnica Montana, Harpagofito, Mentol natural</span>
+                    <span class="d-block"><strong>Formato:</strong> Pote 100g / Pomo 100ml</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="gel-arnica" data-slide="img/img-catalogo/Captura de pantalla (115).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Gel Analgésico Árnica & Harpagofito" data-categoria="Alivio del Dolor">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- capsulas-antirreumaticas -->
+            <div class="catalog-item-card-wrap" data-category="dolor">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/Alcohol.JPG" alt="Cápsulas Antirreumáticas Magistrales" loading="lazy">
+                  <span class="card-badge-cat pill-aqua">Alivio del Dolor</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Cápsulas Antirreumáticas Magistrales</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Patologías Osteoarticulares & Dolor Crónico
+                  </p>
+                  <p class="catalog-item-desc">
+                    Formulaciones personalizadas antiinflamatorias y analgésicas prescritas para artritis, artrosis degenerativa y afecciones reumáticas crónicas, preservando la movilidad articular.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Glucosamina, Condroitín, Harpagofito, Cúrcuma según prescripción"><strong>Activos:</strong> Glucosamina, Condroitín, Harpagofito, Cúrcuma según prescripción</span>
+                    <span class="d-block"><strong>Formato:</strong> Frasco x 60 cápsulas magistrales</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="capsulas-antirreumaticas" data-slide="img/img-catalogo/Captura de pantalla (116).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Cápsulas Antirreumáticas Magistrales" data-categoria="Alivio del Dolor">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- aceite-menta-dolor -->
+            <div class="catalog-item-card-wrap" data-category="dolor">
+              <div class="catalog-item-card">
+                <div class="catalog-item-img">
+                  <img src="img/frasquito.jpg" alt="Aceite Esencial de Menta Tópico Anti-Cefaleas" loading="lazy">
+                  <span class="card-badge-cat pill-aqua">Alivio del Dolor</span>
+                </div>
+                <div class="catalog-item-body">
+                  <h3 class="catalog-item-title">Aceite Esencial de Menta Tópico Anti-Cefaleas</h3>
+                  <p class="catalog-item-subtitle small text-muted mb-2 fw-semibold">
+                    Alivio Inmediato de Jaquecas Tensionales
+                  </p>
+                  <p class="catalog-item-desc">
+                    Aplicación tópica puntual en sienes, frente y nuca. Su potente efecto mentolado produce una vasoconstricción periférica que calma jaquecas por tensión y contracturas cervicales.
+                  </p>
+                  <div class="catalog-item-meta small text-muted mb-3">
+                    <span class="d-block text-truncate" title="Mentha piperita aceite esencial destilado al vapor 100% puro"><strong>Activos:</strong> Mentha piperita aceite esencial destilado al vapor 100% puro</span>
+                    <span class="d-block"><strong>Formato:</strong> Roll-on / Frasco gotero 15ml</span>
+                  </div>
+                  <div class="catalog-item-footer mt-auto d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-sm btn-outline-secondary btn-ver-mas py-1 px-2" data-id="aceite-menta-dolor" data-slide="img/img-catalogo/Captura de pantalla (68).png" title="Ver más detalles">
+                      <i class="fas fa-eye"></i> Ver más
+                    </button>
+                    <button class="btn btn-sm btn-brand-whatsapp btn-consultar-preparado" data-nombre="Aceite Esencial de Menta Tópico Anti-Cefaleas" data-categoria="Alivio del Dolor">
+                      <i class="fab fa-whatsapp"></i> Consultar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="catalog-nav-btn catalog-next" id="catalogNextBtn" aria-label="Preparado siguiente" title="Siguiente">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <!-- Mensaje cuando no hay resultados de búsqueda -->
+      <div id="noResultsMsg" class="d-none text-center py-5">
+        <i class="fas fa-search fs-1 text-muted mb-3"></i>
+        <h4 class="text-secondary font-serif">No encontramos preparados con ese criterio</h4>
+        <p class="text-muted">Escribinos directamente por WhatsApp y te asesoramos al instante sobre la fórmula que necesitás.</p>
+        <a href="https://wa.me/5493424432055?text=Hola%20Farmacia%20Vignolo,%20estoy%20buscando%20un%20preparado%20especial." class="btn btn-brand-whatsapp mt-2" target="_blank">
+          <i class="fab fa-whatsapp me-1"></i> Consultar por WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección: Tu Farmacia de Barrio & Trayectoria (+70 años) -->
+  <section id="nosotros" class="barrio-section">
+    <div class="barrio-night-overlay"></div>
+    <div class="container position-relative barrio-container">
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-10 col-xl-9 reveal-on-scroll">
+          <!--<span class="barrio-tag">NUESTRA HISTORIA</span> -->
+          <h2 class="barrio-title">La Redonda</h2>
+          
+          <p class="barrio-lead" style="text-align: justify; font-family: var(--font-serif); font-weight: 300;">
+            Fundada en <strong>1951</strong> en la emblemática esquina de Av. General Paz y L. Torrent, 
+            Farmacia Vignolo es parte de la esencia del barrio. Nos enorgullece brindar un servicio profesional y personalizado, combinando la tradición de la botica con la innovación de nuestro laboratorio propio.
+            Desde hace tres generaciones nos dedicamos a la salud comunitaria. Somos una farmacia especializada en formulación magistral y productos para el cuidado de la salud y la cosmética. 
+          </p>
+
+          <!-- Franja Compacta y Minimalista de Atributos (Menos es Más) -->
+          <div class="barrio-attributes-strip reveal-on-scroll reveal-delay-1">
+            <div class="barrio-attr-item">
+              <i class="fa-solid fa-hand-holding-heart"></i>
+              <span>Primer contacto</span>
+            </div>
+            <div class="barrio-attr-dot">•</div>
+            <div class="barrio-attr-item">
+              <i class="fa-solid fa-user-doctor"></i>
+              <span>Asesoramiento</span>
+            </div>
+            <div class="barrio-attr-dot">•</div>
+            <div class="barrio-attr-item">
+              <i class="fa-solid fa-prescription-bottle-medical"></i>
+              <span>Dispensación</span>
+            </div>
+            <div class="barrio-attr-dot">•</div>
+            <div class="barrio-attr-item">
+              <i class="fa-solid fa-shield-heart"></i>
+              <span>Prevención</span>
+            </div>
+          </div>
+          <!-- Video Documental Histórico: Libro de una Vida - Indiana Vignolo -->
+          <div class="barrio-video-container mt-5 reveal-on-scroll reveal-delay-2">
+            <div class="video-player-wrapper shadow-lg position-relative" id="videoPlayerBox">
+              <div class="ratio ratio-16x9">
+                <iframe 
+                  id="ytDocumentalIframe"
+                  class="video-iframe-embed"
+                  src="https://www.youtube.com/embed/VjanN5vG_2c?enablejsapi=1&rel=0" 
+                  title="Libro de una Vida: Indiana Vignolo - Farmacia La Redonda Santa Fe" 
+                  referrerpolicy="strict-origin-when-cross-origin" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  
+
+  <!-- Preguntas Frecuentes (FAQ) - Invisibilizada temporalmente a pedido -->
+  <section id="faq" class="faq-section d-none" aria-hidden="true">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">Dudas Habituales</span>
+        <h2 class="section-title">Preguntas Frecuentes</h2>
+        <p class="section-desc mx-auto">
+          Respuestas claras sobre cómo contactarnos, plazos de elaboración y envíos a domicilio en Santa Fe.
+        </p>
+      </div>
+
+      <div class="faq-list">
+        <!-- FAQ 1 -->
+        <details class="faq-item" name="faq-landing" open>
+          <summary class="faq-question">
+            ¿Cómo realizo una consulta o encargo por WhatsApp?
+          </summary>
+          <div class="faq-answer">
+            Solo tenés que escribirnos al <a href="https://wa.me/5493424432055" target="_blank" class="fw-semibold">WhatsApp (342) 443-2055</a> indicando qué preparado estás buscando o enviándonos una foto clara de tu receta médica. Te responderemos a la brevedad con la información, costo y tiempo de elaboración.
+          </div>
+        </details>
+
+        <!-- FAQ 2 -->
+        <details class="faq-item" name="faq-landing">
+          <summary class="faq-question">
+            ¿Cuánto demora la preparación de una fórmula magistral?
+          </summary>
+          <div class="faq-answer">
+            La gran mayoría de los preparados estándar (cápsulas, cremas, flores de Bach y tinturas) se elaboran en un plazo habitual de <strong>24 a 48 horas hábiles</strong>. En caso de fórmulas que requieran materias primas no habituales, te informamos con precisión el plazo al confirmar.
+          </div>
+        </details>
+
+        <!-- FAQ 3 -->
+        <details class="faq-item" name="faq-landing">
+          <summary class="faq-question">
+            ¿Realizan envíos a domicilio en Santa Fe y Santo Tomé?
+          </summary>
+          <div class="faq-answer">
+            Sí. Brindamos servicio de entrega a domicilio en toda la ciudad de Santa Fe, Santo Tomé y zonas aledañas mediante cadetería de confianza. Podés abonar tu pedido al recibirlo o mediante transferencia bancaria y medios de pago electrónicos.
+          </div>
+        </details>
+
+        <!-- FAQ 4 -->
+        <details class="faq-item" name="faq-landing">
+          <summary class="faq-question">
+            ¿Qué validez tiene una receta médica?
+          </summary>
+          <div class="faq-answer">
+            Generalmente las recetas médicas tienen una vigencia legal de 30 días a partir de la fecha de prescripción emitida por el profesional médico (médico clínico, dermatólogo, pediatra, etc.).
+          </div>
+        </details>
+
+        <!-- FAQ 5 -->
+        <details class="faq-item" name="faq-landing">
+          <summary class="faq-question">
+            ¿Cómo debo conservar mis fórmulas en casa?
+          </summary>
+          <div class="faq-answer">
+            La regla general es conservarlas en un <strong>lugar fresco, seco y protegido de la luz solar directa</strong> (evitando botiquines de baño donde haya humedad constante). Ciertas formulaciones específicas (con vitamina C pura o activos termosensibles) requieren <strong>heladera (4°C a 8°C)</strong>, lo cual viene expresamente indicado en el rótulo.
+          </div>
+        </details>
+
+        <!-- FAQ 6 -->
+        <details class="faq-item" name="faq-landing">
+          <summary class="faq-question">
+            ¿Qué ocurre si un medicamento comercial industrial está en falta?
+          </summary>
+          <div class="faq-answer">
+            En muchos casos podemos elaborar en nuestro laboratorio la fórmula magistral con el principio activo idéntico y la dosificación justa indicada por tu médico, permitiéndote continuar tu tratamiento sin interrupciones.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto & Ubicación -->
+  <section id="contacto" class="contact-section">
+    <div class="container">
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-5">
+          <div class="contact-info-card reveal-on-scroll">
+            <!--<span class="section-tag">Ubicación y Canales</span>-->
+            <h3 class="mb-4 fw-bold font-sans text-secondary">Estamos cerca para ayudarte</h3>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-text">
+                <h6>Dirección</h6>
+                <p>Av. General Paz 4698, Ciudad de Santa Fe</p>
+                <a href="https://goo.gl/maps/47e7awwFLmwfggTA6" target="_blank" rel="noopener noreferrer" class="fw-semibold text-primary">
+                  <i class="fas fa-directions me-1"></i> Cómo llegar en Google Maps
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-clock"></i></div>
+              <div class="contact-text">
+                <h6>Horarios de Atención</h6>
+                <p><strong>Lunes a Viernes:</strong> 8:00 a 12:30 hs y 16:00 a 20:00 hs</p>
+                <p><strong>Sábados:</strong> 9:00 a 13:00 hs</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+              <div class="contact-text">
+                <h6>Teléfono</h6>
+                <div class="d-flex align-items-center gap-2 flex-wrap">
+                  <p class="mb-0"><a href="tel:+5493424538276">(0342) 4538276</a></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+              <div class="contact-text">
+                <h6>WhatsApp</h6>
+                <p><a href="https://wa.me/5493424432055" target="_blank">+54 9 342 443-2055</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-text">
+                <h6>Correo Electrónico</h6>
+                <p><a href="mailto:farmaciavignolo@gmail.com">farmaciavignolo@gmail.com</a></p>
+              </div>
+            </div>
+
+            <!-- Farmacias de Turno Hoy (Enlace Oficial) -->
+            <div class="contact-text" style="text-align: center;">
+                <a href="https://servicios.ellitoral.com/seccion/farmacias/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-farmacias-turno">
+                  <i class="fas fa-external-link-alt me-1"></i> VER FARMACIAS DE TURNO HOY
+                </a>
+              </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="map-container reveal-on-scroll reveal-delay-1">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3396.901192842436!2d-60.69315022378964!3d-31.62288340693998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b5a9ec2395fee1%3A0xf8ab340f979f3a47!2sFarmacia%20Vignolo!5e0!3m2!1ses-419!2sar!4v1700000000000!5m2!1ses-419!2sar"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Ubicación Farmacia Vignolo en Google Maps">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Sección: Últimas Publicaciones en Instagram y Facebook (Banners Oficiales y Novedades Reales) -->
+  <section id="publicaciones" class="instagram-posts-section">
+    <div class="container position-relative">
+      <div class="text-center mb-4 reveal-on-scroll">
+        <h2 class="section-title">¡Seguinos en nuestras redes!</h2>
+      </div>
+
+      <!-- Banners de Perfiles Oficiales: Instagram y Facebook en grilla simétrica -->
+      <div class="row g-3 mb-4 reveal-on-scroll reveal-delay-1">
+        <!-- Banner Instagram Oficial -->
+        <div class="col-lg-6">
+          <div class="instagram-profile-banner h-100 mb-0">
+            <div class="d-flex align-items-center gap-3 flex-grow-1">
+              <div class="ig-avatar-ring">
+                <img src="img/logo.png" alt="Farmacia Vignolo en Instagram" class="ig-avatar-img">
+              </div>
+              <div>
+                <div class="d-flex align-items-center gap-2 flex-wrap">
+                  <span class="ig-account-handle">@farmaciavignolo</span>
+                  <span class="ig-verified-badge" title="Cuenta Oficial"><i class="fas fa-check-circle"></i></span>
+                </div>
+                <p class="ig-account-meta mb-0">Prep. magistrales | Cosmética natural | Fitoterapia | Flores de Bach</p>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center">
+              <a href="https://www.instagram.com/farmaciavignolo/" target="_blank" rel="noopener noreferrer" class="btn-instagram-follow">
+                <i class="fab fa-instagram"></i>
+                <span>Seguir</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Banner Facebook Oficial -->
+        <div class="col-lg-6">
+          <div class="facebook-profile-banner h-100 mb-0">
+            <div class="d-flex align-items-center gap-3 flex-grow-1">
+              <div class="fb-avatar-ring">
+                <img src="img/logo.png" alt="Farmacia Vignolo en Facebook" class="fb-avatar-img">
+              </div>
+              <div>
+                <div class="d-flex align-items-center gap-2 flex-wrap">
+                  <span class="fb-account-name">Farmacia Vignolo</span>
+                  <span class="fb-verified-badge" title="Página Oficial"><i class="fas fa-check-circle"></i></span>
+                  
+                </div>
+                <p class="fb-account-meta mb-0">▪️Preparados magistrales ▪️Línea cosmética natural ▪️Fitoterapia ▪️Flores de Bach.</p>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center">
+              <a href="https://www.facebook.com/FarmaciaVignolo" target="_blank" rel="noopener noreferrer" class="btn-facebook-follow">
+                <i class="fab fa-facebook-f"></i>
+                <span>Seguir</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Principal Limpio y Elegante -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="row g-4 justify-content-between align-items-start">
+        <!-- Columna 1: Identidad Institucional y Dirección Técnica -->
+        <div class="col-lg-7 col-md-7">
+          <div class="footer-brand-wrap mb-3">
+            <img src="img/logo-positivo.png" alt="Farmacia Vignolo" class="footer-logo">
+            <h4 class="footer-brand-title">Farmacia Vignolo</h4>
+            <p class="footer-tagline-text">Tu farmacia preparadora</p>
+          </div>
+          
+          <div class="d-flex align-items-center gap-2 mb-1">
+              <i class="fas fa-user-md text-warning"></i>
+              <span class="fw-semibold text-white">Dirección Técnica</span>
+            </div>
+            <p class="mb-0 fs-xs text-light-muted">Farm. Indiana J. Vignolo &bull; Mat. N° 32128</p>
+          <div class="social-links-footer d-flex gap-2 mt-3">
+            <a href="https://wa.me/5493424432055" target="_blank" rel="noopener noreferrer" class="social-btn-footer" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/farmaciavignolo/" target="_blank" rel="noopener noreferrer" class="social-btn-footer" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/FarmaciaVignolo" target="_blank" rel="noopener noreferrer" class="social-btn-footer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <!-- Columna 2: Especialidades del Laboratorio -->
+        <div class="col-lg-4 offset-lg-1 col-md-5">
+          <h5 class="footer-title">Especialidades</h5>
+          <ul class="footer-links">
+            <li><a href="#catalogo"><i class="fas fa-chevron-right fs-xs"></i> Fórmulas Magistrales</a></li>
+            <li><a href="#catalogo"><i class="fas fa-chevron-right fs-xs"></i> Homeopatía</a></li>
+            <li><a href="#catalogo"><i class="fas fa-chevron-right fs-xs"></i> Flores de Bach</a></li>
+            <li><a href="#catalogo"><i class="fas fa-chevron-right fs-xs"></i> Fitoterapia y Tinturas Madres</a></li>
+            <li><a href="#catalogo"><i class="fas fa-chevron-right fs-xs"></i> Cosmética Natural</a></li>
+            <li><a href="#catalogo"><i class="fas fa-chevron-right fs-xs"></i> Suplementación Celular</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Barra Inferior de Copyright -->
+      <div class="footer-bottom">
+        <div>
+          &copy; 1951 - 2026 Farmacia Vignolo &reg; &bull; Todos los derechos reservados. Santa Fe, Argentina.
+        </div>
+        <div class="footer-bottom-slogan">
+          Tu farmacia preparadora &mdash; Fórmulas magistrales y medicina personalizada.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón Flotante Superior Fijo: Farmacias de Turno en Santa Fe -->
+  <a href="https://servicios.ellitoral.com/seccion/farmacias/" target="_blank" rel="noopener noreferrer" class="turno-float-top" title="Consultar farmacias de turno en Santa Fe (El Litoral)">
+    <span class="turno-float-pulse-ring" aria-hidden="true"></span>
+    
+    <span class="turno-float-label">Farmacias de turno en Santa Fe</span>
+    <i class="fas fa-external-link-alt turno-float-ext" aria-hidden="true"></i>
+  </a>
+
+  <!-- Botones Flotantes de Contacto Rápido (WhatsApp & Teléfono Fijo en Móvil) -->
+  <div class="floating-contact-actions">
+    <!-- Llamada directa a Teléfono Fijo en Móvil -->
+    <a href="tel:+5493424538276" class="phone-float d-flex d-md-none" aria-label="Llamar al teléfono fijo (0342) 4538276" title="Llamar a la farmacia">
+      <i class="fas fa-phone-alt"></i>
+    </a>
+    <!-- Botón Flotante de WhatsApp -->
+    <a href="https://wa.me/5493424432055?text=Hola%20Farmacia%20Vignolo,%20quisiera%20hacer%20una%20consulta." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+      <span class="whatsapp-tooltip">¿Tenés una consulta? ¡Escribinos y hacé tu pedido!</span>
+    </a>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Datos Estructurados del Catálogo -->
+  <script src="js/catalogo-data.js"></script>
+
+  <!-- JavaScript Principal -->
+  <script src="js/main.js"></script>
+  <!-- Modal Ficha Técnica Oficial (Ver Más) -->
+  <div class="modal fade" id="modalVerMas" tabindex="-1" aria-labelledby="modalVerMasLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+      <div class="modal-content border-0 shadow-lg modal-ficha-content">
+        
+        <!-- Cabecera del Modal con botón Volver destacado -->
+        <div class="modal-header border-bottom py-3 px-3 px-md-4 modal-ficha-header">
+          <div class="d-flex align-items-center gap-2 flex-wrap">
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 py-1 btn-modal-back" data-bs-dismiss="modal">
+              <i class="fas fa-arrow-left me-1"></i> Volver al Catálogo
+            </button>
+            <span class="badge rounded-pill ms-1" id="modalVerMasBadge">Categoría</span>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+
+        <!-- Cuerpo del Modal -->
+        <div class="modal-body p-3 p-md-4">
+          <div class="row g-4 align-items-start">
+            <!-- Columna Imagen / Slide Oficial -->
+            <div class="col-md-6 text-center" id="modalSlideCol">
+              <div class="modal-slide-container p-2 rounded-3 bg-light border position-relative">
+                <img id="modalVerMasImg" src="" alt="Ficha Oficial" class="img-fluid rounded modal-slide-img">
+                <div class="small text-muted mt-2">
+                  <i class="fas fa-certificate text-warning me-1"></i> Ficha Oficial de Laboratorio - Farmacia Vignolo
+                </div>
+              </div>
+            </div>
+            
+            <!-- Columna Información Detallada -->
+            <div class="col-md-6 d-flex flex-column">
+              <h3 class="font-serif fw-bold text-dark mb-1" id="modalVerMasTitle">Nombre del Preparado</h3>
+              <p class="text-muted small fw-semibold mb-3" id="modalVerMasSubtitle">Subtítulo / Acción principal</p>
+              
+              <div class="p-3 rounded-3 mb-3 modal-desc-box">
+                <h6 class="fw-bold text-dark mb-2"><i class="fas fa-notes-medical text-primary me-2"></i>Acciones & Usos:</h6>
+                <p class="small text-secondary mb-0" id="modalVerMasDesc" style="line-height: 1.65;"></p>
+              </div>
+
+              <div class="mb-3 modal-specs-box">
+                <div class="small text-muted mb-2">
+                  <strong class="text-dark"><i class="fas fa-vial text-primary me-1"></i> Principios Activos:</strong>
+                  <span id="modalVerMasActives" class="d-block text-secondary mt-1"></span>
+                </div>
+                <div class="small text-muted">
+                  <strong class="text-dark"><i class="fas fa-box text-success me-1"></i> Presentación:</strong>
+                  <span id="modalVerMasPresentation" class="d-block text-secondary mt-1"></span>
+                </div>
+              </div>
+
+              <!-- Botón WhatsApp dentro del modal -->
+              <div class="mt-auto pt-3 border-top">
+                <a href="#" id="modalVerMasWaBtn" target="_blank" rel="noopener noreferrer" class="btn btn-brand-whatsapp w-100 py-2 d-flex align-items-center justify-content-center gap-2">
+                  <i class="fab fa-whatsapp fs-5"></i>
+                  <span>Consultar por este preparado</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pie del Modal: Botón Volver prominente en móviles -->
+        <div class="modal-footer border-top py-2 px-3 justify-content-between modal-ficha-footer">
+          <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">
+            <i class="fas fa-arrow-left me-2"></i> Volver al Catálogo
+          </button>
+          <button type="button" class="btn btn-sm btn-outline-dark rounded-pill px-3" data-bs-dismiss="modal">
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>

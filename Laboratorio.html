@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <title>Laboratorio Magistral & Control de Calidad | Farmacia Vignolo - Santa Fe</title>
+  <meta name="description" content="Laboratorio de formulación magistral en Farmacia Vignolo, Santa Fe. Materias primas certificadas por Farmacopea Argentina, equipamiento de precisión y dirección técnica profesional.">
+  <meta name="keywords" content="laboratorio farmaceutico santa fe, recetas magistrales, control de calidad farmacia, trazabilidad farmaceutica, farmacia vignolo">
+
+  <!-- Favicon Oficial -->
+  <link rel="icon" type="image/png" href="img/logo.png">
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Estilos Personalizados Oficiales -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+  <!-- Barra Superior de Contacto & Horarios -->
+  <div class="top-bar d-flex align-items-center">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-flex align-items-center gap-3">
+        <span class="top-bar-item">
+          <i class="fas fa-clock text-warning"></i>
+          <span>Lun-Vie: 8:00 a 12:30 hs y 16:00 a 20:00 hs | Sáb: 9:00 a 13:00 hs</span>
+        </span>
+      </div>
+      <div class="d-flex align-items-center gap-4">
+        <a href="https://goo.gl/maps/47e7awwFLmwfggTA6" target="_blank" rel="noopener noreferrer" class="top-bar-item hide-mobile">
+          <i class="fas fa-map-marker-alt text-danger"></i>
+          <span>Av. General Paz 4698 - Santa Fe</span>
+        </a>
+        <a href="tel:+5493424538276" class="top-bar-item hide-tablet">
+          <i class="fas fa-phone-alt text-info"></i>
+          <span>(0342) 4538276</span>
+        </a>
+        <div class="social-links d-flex align-items-center gap-2">
+          <a href="https://wa.me/5493424432055" target="_blank" rel="noopener noreferrer" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/farmaciavignolo/" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/Farmacia-Vignolo-252108825503854/" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navegación Principal -->
+  <nav class="navbar navbar-expand-lg main-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/logo.png" alt="Farmacia Vignolo" class="brand-logo">
+      </a>
+      
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbarNav" aria-controls="mainNavbarNav" aria-expanded="false" aria-label="Abrir navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1 mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="Preparados.html" id="dropdownPreparados" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Preparados
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownPreparados">
+              <li><a class="dropdown-item" href="Preparados.html">Ver Todo el Catálogo</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="Preparados.html?cat=magistrales">Recetas Magistrales</a></li>
+              <li><a class="dropdown-item" href="Preparados.html?cat=homeopatia">Homeopatía</a></li>
+              <li><a class="dropdown-item" href="Preparados.html?cat=flores">Flores de Bach</a></li>
+              <li><a class="dropdown-item" href="Preparados.html?cat=fitoterapia">Fitoterapia & Tinturas</a></li>
+              <li><a class="dropdown-item" href="Preparados.html?cat=cosmetica">Dermocosmética Natural</a></li>
+              <li><a class="dropdown-item" href="Preparados.html?cat=suplementos">Suplementos & Vitaminas</a></li>
+              <li><a class="dropdown-item" href="Preparados.html?cat=dolor">Tratamiento del Dolor</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active" href="Laboratorio.html">Laboratorio</a>
+          </li>
+          
+          <li class="nav-item">
+            <a class="nav-link" href="Historia.html">Historia</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="Articulos.html">Salud & FAQ</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#contacto">Contacto</a>
+          </li>
+
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a href="index.html#cotizar-receta" class="btn btn-nav-cta">
+              <i class="fas fa-file-medical"></i>
+              <span>Enviar Receta</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner de Encabezado -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb-custom">
+        <a href="index.html"><i class="fas fa-home me-1"></i> Inicio</a>
+        <span>/</span>
+        <span>Laboratorio Farmacéutico</span>
+      </div>
+      <h1>Laboratorio & Control de Calidad</h1>
+      <p>
+        Ciencia, precisión analítica y más de 70 años de riguroso control técnico en la elaboración de fórmulas farmacéuticas en Santa Fe.
+      </p>
+    </div>
+  </header>
+
+  <!-- Contenido Principal de Laboratorio -->
+  <main class="py-5">
+    <div class="container">
+
+      <!-- Sección 1: Visión y Tecnología -->
+      <div class="row align-items-center g-5 mb-5">
+        <div class="col-lg-6">
+          <span class="section-tag">Rigor & Precisión</span>
+          <h2 class="section-title">El Arte y la Ciencia de la Formulación</h2>
+          <p class="text-secondary mb-3">
+            El laboratorio magistral de <strong>Farmacia Vignolo</strong> es el corazón de nuestra institución. Sostenemos con orgullo el valor de la <strong>terapéutica individualizada</strong>: cada paciente es único y requiere concentraciones, vehículos y sinergias adaptadas exactamente a sus necesidades.
+          </p>
+          <p class="text-secondary mb-4">
+            Operamos bajo los estándares oficiales de la <strong>Farmacopea Argentina</strong>, con habilitación sanitaria permanente y la supervisión de farmacéuticos matriculados. Desde el pesado en balanzas analíticas calibradas hasta el envasado y rotulado final, cada fórmula sigue estrictos procedimientos operativos normalizados.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3">
+            <a href="index.html#cotizar-receta" class="btn btn-brand-primary">
+              <i class="fas fa-file-prescription me-1"></i> Cotizar Receta Magistral
+            </a>
+            <a href="https://wa.me/5493424432055?text=Hola%20Farmacia%20Vignolo,%20quisiera%20hacer%20una%20consulta%20tecnica%20sobre%20una%20formula." target="_blank" class="btn btn-brand-outline">
+              <i class="fab fa-whatsapp me-1"></i> Consulta Profesional
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="hero-arch-container">
+            <span class="hero-arch-tag">Control Analítico</span>
+            <img src="img/lab.JPG" alt="Laboratorio Farmacia Vignolo" class="hero-arch-img">
+            <div class="hero-floating-seal">
+              <i class="fas fa-vial"></i>
+              <div>
+                <h6>Trazabilidad Oficial</h6>
+                <p>Libro recetario y control de lote</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sección 2: Cuatro Pilares de Calidad -->
+      <div class="my-5 py-4">
+        <div class="text-center mb-5">
+          <span class="section-tag">Estándares de Seguridad</span>
+          <h2 class="section-title">Nuestros Cuatro Pilares de Calidad</h2>
+          <p class="section-desc mx-auto">
+            La confianza depositada por médicos clínicos, dermatólogos, pediatras y veterinarios durante más de 7 décadas se sustenta en procesos verificables.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Pilar 1 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="lab-feature-box flex-column text-start">
+              <div class="lab-feature-icon mb-2"><i class="fas fa-check-double"></i></div>
+              <div class="lab-feature-info">
+                <h5>Materias Primas Certificadas</h5>
+                <p>
+                  Principios activos provistos por droguerías autorizadas por ANMAT, acompañados de protocolos de pureza, potencia y ausencia de contaminantes.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pilar 2 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="lab-feature-box flex-column text-start">
+              <div class="lab-feature-icon mb-2"><i class="fas fa-balance-scale"></i></div>
+              <div class="lab-feature-info">
+                <h5>Equipamiento Calibrado</h5>
+                <p>
+                  Balanzas electrónicas de precisión analítica, agitadores magnéticos, mezcladores de polvos y encapsuladoras de acero quirúrgico.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pilar 3 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="lab-feature-box flex-column text-start">
+              <div class="lab-feature-icon mb-2"><i class="fas fa-shield-alt"></i></div>
+              <div class="lab-feature-info">
+                <h5>Áreas Diferenciadas</h5>
+                <p>
+                  Sectores de trabajo separados físicamente para alopatía, homeopatía y dermocosmética, previniendo cualquier tipo de contaminación cruzada.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pilar 4 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="lab-feature-box flex-column text-start">
+              <div class="lab-feature-icon mb-2"><i class="fas fa-clipboard-check"></i></div>
+              <div class="lab-feature-info">
+                <h5>Trazabilidad Registrada</h5>
+                <p>
+                  Cada fórmula se asienta en el Libro Recetario Oficial con número correlativo, paciente, prescriptor, composición, lote y fecha de caducidad clara.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sección 3: Galería Real del Laboratorio -->
+      <div class="my-5">
+        <div class="text-center mb-4">
+          <span class="section-tag">Espacio de Trabajo</span>
+          <h2 class="section-title">Instalaciones de Formulación</h2>
+          <p class="section-desc mx-auto">
+            Fotografías reales de nuestro laboratorio en Av. General Paz 4698, Santa Fe.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="gallery-item">
+              <img src="img/lab.JPG" alt="Bancos de trabajo del laboratorio">
+              <div class="gallery-caption">Mesada analítica de formulación</div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="gallery-item">
+              <img src="img/mortero.JPG" alt="Morteros de porcelana y vidrio">
+              <div class="gallery-caption">Morteros para homogeneización de activos</div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="gallery-item">
+              <img src="img/lab 1.JPG" alt="Equipamiento analítico">
+              <div class="gallery-caption">Pesada analítica y control de calidad</div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="gallery-item" style="height: 260px;">
+              <img src="img/Alcohol.JPG" alt="Materias primas y fraccionamiento">
+              <div class="gallery-caption">Reactivos y alcohol de grado analítico</div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="gallery-item" style="height: 260px;">
+              <img src="img/Fitoredu.JPG" alt="Preparados fitoterapéuticos">
+              <div class="gallery-caption">Acondicionamiento y rotulado reglamentario</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sección 4: Servicio para Médicos Prescriptores -->
+      <div class="mt-5 p-4 p-md-5 rounded-4 bg-white border shadow-sm">
+        <div class="row align-items-center">
+          <div class="col-lg-8">
+            <span class="section-tag">Interconsulta Farmacéutica</span>
+            <h3 class="fw-bold text-secondary mb-2 font-sans">Para Médicos y Profesionales de la Salud</h3>
+            <p class="text-muted mb-3 mb-lg-0">
+              Colaboramos con los prescriptores en la selección de vehículos hipoalergénicos, pH fisiológico, sinergias terapéuticas y disponibilidad de activos descontinuados por la industria.
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="https://wa.me/5493424432055?text=Hola%20Farmacia%20Vignolo,%20soy%20profesional%20de%20la%20salud%20y%20quisiera%20hacer%20una%20consulta%20farmacot%C3%A9cnica." class="btn btn-brand-whatsapp fw-bold px-4 py-3" target="_blank">
+              <i class="fab fa-whatsapp me-2"></i> Contacto Médico Directo
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer Principal -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <img src="img/logo-negativo.png" alt="Farmacia Vignolo" class="footer-logo">
+          <p class="footer-desc">
+            Desde 1951 brindando soluciones de salud individualizadas a la comunidad de Santa Fe. Especialistas en fórmulas magistrales, fitoterapia, homeopatía y cosmética natural.
+          </p>
+          <div class="social-links d-flex gap-2 mt-3">
+            <a href="https://wa.me/5493424432055" target="_blank" rel="noopener noreferrer" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/farmaciavignolo/" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/Farmacia-Vignolo-252108825503854/" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Especialidades</h5>
+          <ul class="footer-links">
+            <li><a href="Preparados.html?cat=magistrales"><i class="fas fa-chevron-right fs-xs"></i> Recetas Magistrales</a></li>
+            <li><a href="Preparados.html?cat=homeopatia"><i class="fas fa-chevron-right fs-xs"></i> Homeopatía</a></li>
+            <li><a href="Preparados.html?cat=flores"><i class="fas fa-chevron-right fs-xs"></i> Flores de Bach</a></li>
+            <li><a href="Preparados.html?cat=fitoterapia"><i class="fas fa-chevron-right fs-xs"></i> Fitoterapia & Tinturas</a></li>
+            <li><a href="Preparados.html?cat=cosmetica"><i class="fas fa-chevron-right fs-xs"></i> Dermocosmética</a></li>
+            <li><a href="Preparados.html?cat=suplementos"><i class="fas fa-chevron-right fs-xs"></i> Suplementos & Vitaminas</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-title">Enlaces</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right fs-xs"></i> Inicio</a></li>
+            <li><a href="Preparados.html"><i class="fas fa-chevron-right fs-xs"></i> Catálogo</a></li>
+            <li><a href="Laboratorio.html"><i class="fas fa-chevron-right fs-xs"></i> Laboratorio</a></li>
+            <li><a href="Historia.html"><i class="fas fa-chevron-right fs-xs"></i> Historia</a></li>
+            <li><a href="Articulos.html"><i class="fas fa-chevron-right fs-xs"></i> Salud & FAQ</a></li>
+            <li><a href="index.html#cotizar-receta"><i class="fas fa-chevron-right fs-xs"></i> Enviar Receta</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Contacto Rápido</h5>
+          <ul class="footer-links">
+            <li><i class="fas fa-map-marker-alt text-warning me-2"></i> Av. General Paz 4698, Santa Fe</li>
+            <li><i class="fas fa-phone-alt text-warning me-2"></i> (0342) 4538276</li>
+            <li><i class="fab fa-whatsapp text-warning me-2"></i> (342) 4432055</li>
+            <li><i class="fas fa-envelope text-warning me-2"></i> farmaciavignolo@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          Farmacia Vignolo ® - Todos los derechos reservados. Santa Fe, Argentina.
+        </div>
+        <div>
+          Dirección Técnica Farmacéutica Profesional | Colegio de Farmacéuticos de Santa Fe
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón Flotante de WhatsApp -->
+  <a href="https://wa.me/5493424432055?text=Hola%20Farmacia%20Vignolo,%20quisiera%20hacer%20una%20consulta%20sobre%20su%20laboratorio." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">¿Consultas sobre el laboratorio?</span>
+  </a>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JavaScript Principal -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>

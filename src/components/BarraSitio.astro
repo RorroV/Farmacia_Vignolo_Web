@@ -1,19 +1,34 @@
 ---
+import type { HorariosSemana } from '../lib/horarios';
+
 interface Props {
   sitio: {
     horariosBarra: string;
+    zonaHoraria: string;
+    horarios: HorariosSemana;
     direccionCorta: string;
     telefonoTel: string;
     telefonoVisible: string;
   };
   turnoUrl: string;
   abiertoEtiqueta: string;
+  cerradoEtiqueta: string;
 }
-const { sitio, turnoUrl, abiertoEtiqueta } = Astro.props;
+const { sitio, turnoUrl, abiertoEtiqueta, cerradoEtiqueta } = Astro.props;
+const configHorario = JSON.stringify({
+  zonaHoraria: sitio.zonaHoraria,
+  horarios: sitio.horarios,
+  abiertoEtiqueta,
+  cerradoEtiqueta,
+});
 ---
 <div class="barra-sitio">
   <div class="barra-sitio-inner">
-    <span class="barra-estado"><span class="barra-punto" aria-hidden="true"></span><strong>{abiertoEtiqueta}</strong> · {sitio.horariosBarra}</span>
+    <span class="barra-estado" data-estado-farmacia>
+      <span class="barra-punto" aria-hidden="true"></span>
+      <strong data-estado-etiqueta>Horario de atención</strong>
+      · {sitio.horariosBarra}
+    </span>
     <span class="barra-datos">
       <a href="/#contacto">{sitio.direccionCorta}</a>
       <a href={`tel:${sitio.telefonoTel}`}>{sitio.telefonoVisible}</a>
@@ -21,3 +36,4 @@ const { sitio, turnoUrl, abiertoEtiqueta } = Astro.props;
     <a class="barra-turno-mobile" href={turnoUrl} target="_blank" rel="noopener noreferrer">De turno ↗</a>
   </div>
 </div>
+<script type="application/json" id="horario-config" set:html={configHorario} />

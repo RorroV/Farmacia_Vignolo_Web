@@ -19,6 +19,7 @@ import videoLibro from '../assets/paginas/video-libro.jpg';
 import fotoLiposomales from '../assets/paginas/melatonina-liposomal.jpg';
 import fotoFitoterapia from '../assets/paginas/fitoterapia-gotero.jpg';
 import { cargarCategoriasOrdenadas, cargarPagina, cargarProductosPublicados, cargarSitio, productosPorIds, urlWhatsapp } from '../lib/catalogo';
+import { textoFranjas } from '../lib/horarios';
 
 const sitio = await cargarSitio();
 const pagina = await cargarPagina('home');
@@ -33,10 +34,9 @@ const productosModal = [...cosmetica, ...vitrina, ...fito]
     id, titulo, subtitulo, descripcion, activos, presentacion, badge, badgeEstilo, imagenFichaSrc,
   }));
 const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
-const [horarioSemana, horarioSabado] = sitio.horariosBarra.split('|').map((parte) => parte.trim());
 ---
 <LayoutHome title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo}>
-  <BarraSitio sitio={sitio} turnoUrl={pagina.turnoUrl} abiertoEtiqueta={pagina.abiertoEtiqueta} />
+  <BarraSitio sitio={sitio} turnoUrl={pagina.turnoUrl} abiertoEtiqueta={pagina.abiertoEtiqueta} cerradoEtiqueta={pagina.cerradoEtiqueta} />
   <section class="hero-d" id="contenido">
     <Image src={heroVidriera} alt="Frente de Farmacia Vignolo con sus vidrieras" class="hero-d-foto" loading="eager" />
     <div class="hero-d-velo" aria-hidden="true"></div>
@@ -82,7 +82,7 @@ const [horarioSemana, horarioSabado] = sitio.horariosBarra.split('|').map((parte
   <section class="receta-d">
     <div class="receta-d-inner">
       <div>
-        <span class="chip-abierto"><span class="barra-punto" aria-hidden="true"></span>{pagina.abiertoEtiqueta}</span>
+        <span class="chip-abierto" data-estado-farmacia><span class="barra-punto" aria-hidden="true"></span><span data-estado-etiqueta>Horario de atención</span></span>
         <h2>{pagina.recetaTitulo}<br /><em>{pagina.recetaTituloEm}</em></h2>
         <p class="receta-texto">{pagina.recetaTexto}</p>
         <div class="hero-ctas">
@@ -270,8 +270,8 @@ const [horarioSemana, horarioSabado] = sitio.horariosBarra.split('|').map((parte
             </div>
             <div class="contact-text">
               <h3>Horarios de Atención</h3>
-              <p><strong>Lunes a Viernes:</strong> {horarioSemana.replace(/^Lun-Vie:\s*/, '')}</p>
-              <p><strong>Sábados:</strong> {horarioSabado.replace(/^Sáb:\s*/, '')}</p>
+              <p><strong>Lunes a Viernes:</strong> {textoFranjas(sitio.horarios.lunes)}</p>
+              <p><strong>Sábados:</strong> {textoFranjas(sitio.horarios.sabado)}</p>
             </div>
           </div>
 

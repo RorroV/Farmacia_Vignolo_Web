@@ -2,6 +2,16 @@
   "nombre": "Farmacia Vignolo",
   "slogan": "Tu farmacia preparadora",
   "horariosBarra": "Lun-Vie: 8:00 a 12:30 hs y 16:00 a 20:00 hs | Sáb: 9:00 a 13:00 hs",
+  "zonaHoraria": "America/Argentina/Buenos_Aires",
+  "horarios": {
+    "lunes": [{ "desde": "08:00", "hasta": "12:30" }, { "desde": "16:00", "hasta": "20:00" }],
+    "martes": [{ "desde": "08:00", "hasta": "12:30" }, { "desde": "16:00", "hasta": "20:00" }],
+    "miercoles": [{ "desde": "08:00", "hasta": "12:30" }, { "desde": "16:00", "hasta": "20:00" }],
+    "jueves": [{ "desde": "08:00", "hasta": "12:30" }, { "desde": "16:00", "hasta": "20:00" }],
+    "viernes": [{ "desde": "08:00", "hasta": "12:30" }, { "desde": "16:00", "hasta": "20:00" }],
+    "sabado": [{ "desde": "09:00", "hasta": "13:00" }],
+    "domingo": []
+  },
   "direccionCorta": "Av. General Paz 4698 - Santa Fe",
   "direccionLarga": "Av. General Paz 4698, Ciudad de Santa Fe",
   "mapsUrl": "https://goo.gl/maps/47e7awwFLmwfggTA6",

@@ -21,7 +21,7 @@ const fotos = { 'lab.jpg': lab, 'mortero.jpg': mortero, 'lab-1.jpg': lab1, 'alco
 type FotoLab = { archivo: keyof typeof fotos; alt: string; caption: string; col: string; alto: string };
 ---
 <LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo}>
-  <BarraSitio sitio={sitio} turnoUrl={home.turnoUrl} abiertoEtiqueta={home.abiertoEtiqueta} />
+  <BarraSitio sitio={sitio} turnoUrl={home.turnoUrl} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} />
   <div class="wrap" style="padding-top:20px">
     <NavSitio activa="laboratorio" turnoUrl={home.turnoUrl} turnoLabel={home.navTurno} />
   </div>

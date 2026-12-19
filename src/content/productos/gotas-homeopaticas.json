@@ -1,0 +1,16 @@
+{
+  "id": "gotas-homeopaticas",
+  "categoria": "homeopatia",
+  "titulo": "Gotas Homeopáticas Sublinguales",
+  "subtitulo": "Absorción Rápida para Cuadros Agudos y Crónicos",
+  "descripcion": "Vehículo líquido hidroalcohólico dinamizado para rápida absorción por la mucosa sublingual. Preparación de cepas individuales o fórmulas magistrales complejas prescriptas por médicos homeópatas.",
+  "activos": "Soluciones dinamizadas Hahnemannianas puras",
+  "presentacion": "Frasco gotero 30ml / 60ml",
+  "badge": "Homeopatía Oficinal",
+  "badgeEstilo": "pill-sage",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/gotas-homeopaticas/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": ""
+}

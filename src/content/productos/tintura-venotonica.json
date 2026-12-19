@@ -1,0 +1,17 @@
+{
+  "id": "tintura-venotonica",
+  "categoria": "fitoterapia",
+  "titulo": "Tintura Venotónica Circulatoria",
+  "subtitulo": "Retorno Venoso & Alivio de Várices",
+  "descripcion": "Sinergia botánica de extractos ricos en escina y bioflavonoides. Alivia la pesadez de piernas, reduce el edema en tobillos y fortalece las paredes venosas de personas con várices.",
+  "activos": "Castaño de Indias, Ginkgo Biloba, Hammamelis virginiana",
+  "presentacion": "Frasco gotero 60ml",
+  "badge": "100% Vegano",
+  "badgeEstilo": "pill-sage",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/tintura-venotonica/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/tintura-venotonica/ficha.png"
+}

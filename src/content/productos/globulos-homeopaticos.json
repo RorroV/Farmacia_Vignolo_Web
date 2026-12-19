@@ -1,0 +1,16 @@
+{
+  "id": "globulos-homeopaticos",
+  "categoria": "homeopatia",
+  "titulo": "Glóbulos Homeopáticos Hahnemannianos",
+  "subtitulo": "Dinamizaciones Centesimales & Decimales",
+  "descripcion": "Elaboración oficinal bajo estrictas normas de Farmacopea Homeopática. Impregnación de cepas dinamizadas (CH, DH, LM) en glóbulos inertes de sacarosa de máxima pureza para tratamientos unicistas.",
+  "activos": "Cepas homeopáticas dinamizadas según prescripción médica",
+  "presentacion": "Tubos oficinales de glóbulos",
+  "badge": "Homeopatía Oficinal",
+  "badgeEstilo": "pill-sage",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/globulos-homeopaticos/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": ""
+}

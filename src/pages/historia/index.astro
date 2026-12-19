@@ -1,0 +1,98 @@
+---
+import LayoutInterna from '../../layouts/LayoutInterna.astro';
+import BarraSitio from '../../components/BarraSitio.astro';
+import NavSitio from '../../components/NavSitio.astro';
+import FooterSitio from '../../components/FooterSitio.astro';
+import WhatsAppFlotante from '../../components/WhatsAppFlotante.astro';
+import MobileNav from '../../islands/MobileNav.tsx';
+import { Image } from 'astro:assets';
+import frenteNoche from '../../assets/paginas/frente-noche.jpg';
+import mortero from '../../assets/paginas/mortero.jpg';
+import puertaDia from '../../assets/paginas/puerta-dia.jpg';
+import lab from '../../assets/paginas/lab.jpg';
+import { cargarPagina, cargarSitio, urlWhatsapp } from '../../lib/catalogo';
+
+const sitio = await cargarSitio();
+const pagina = await cargarPagina('historia');
+const home = await cargarPagina('home');
+const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
+---
+<LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo}>
+  <BarraSitio sitio={sitio} turnoUrl={home.turnoUrl} abiertoEtiqueta={home.abiertoEtiqueta} />
+  <div class="wrap" style="padding-top:20px">
+    <NavSitio activa="historia" turnoUrl={home.turnoUrl} turnoLabel={home.navTurno} />
+  </div>
+  <header class="page-header-d" id="contenido">
+    <div class="wrap">
+      <div class="miga"><a href="/">Inicio</a><span>/</span><span>{pagina.breadcrumb}</span></div>
+      <h1>{pagina.h1}</h1>
+      <p>{pagina.headerTexto}</p>
+    </div>
+  </header>
+  <main class="interna-main">
+    <div class="wrap">
+      <div class="bloque-interno">
+        <div>
+          <p class="pretag">{pagina.s1Tag}</p>
+          <h2 class="titulo-seccion" style="font-size:36px">{pagina.s1Titulo}</h2>
+          <p set:html={pagina.s1p1Html} />
+          <p>{pagina.s1p2}</p>
+          <p class="cita-historia">{pagina.s1Cita}</p>
+        </div>
+        <div class="foto-interna">
+          <p class="pretag">{pagina.s1ArchTag}</p>
+          <Image src={frenteNoche} alt={pagina.s1ImgAlt} />
+          <p><strong>{pagina.s1SelloTitulo}</strong> · {pagina.s1SelloTexto}</p>
+        </div>
+      </div>
+      <div class="bloque-interno">
+        <div class="grid-fotos-historia">
+          <figure class="foto-interna">
+            <Image src={mortero} alt={pagina.s2Foto1Alt} />
+            <figcaption>{pagina.s2Foto1}</figcaption>
+          </figure>
+          <figure class="foto-interna">
+            <Image src={puertaDia} alt={pagina.s2Foto2Alt} />
+            <figcaption>{pagina.s2Foto2}</figcaption>
+          </figure>
+          <figure class="foto-interna foto-ancha-col">
+            <Image src={lab} alt={pagina.s2Foto3Alt} />
+            <figcaption>{pagina.s2Foto3}</figcaption>
+          </figure>
+        </div>
+        <div>
+          <p class="pretag">{pagina.s2Tag}</p>
+          <h2 class="titulo-seccion" style="font-size:36px">{pagina.s2Titulo}</h2>
+          <p set:html={pagina.s2p1Html} />
+          <p>{pagina.s2p2}</p>
+          <a class="btn-oliva" href="/laboratorio/">{pagina.s2Cta}</a>
+        </div>
+      </div>
+      <div class="seccion-centro">
+        <p class="pretag">{pagina.s3Tag}</p>
+        <h2 class="titulo-seccion">{pagina.s3Titulo}</h2>
+        <p>{pagina.s3Desc}</p>
+      </div>
+      <div class="grid-valores">
+        {pagina.valores.map((valor: { icono: string; titulo: string; texto: string }) => (
+          <article class="caja-valor">
+            <h3>{valor.titulo}</h3>
+            <p>{valor.texto}</p>
+          </article>
+        ))}
+      </div>
+      <div class="banner-receta">
+        <h2>{pagina.bannerTitulo}</h2>
+        <p>{pagina.bannerTexto}</p>
+        <div class="cta-fila">
+          <a class="btn-oliva" href={recetaHref} target="_blank" rel="noopener noreferrer">{pagina.bannerCtaReceta}</a>
+          <a class="btn-wa" href={`https://wa.me/${sitio.whatsappNumero}`} target="_blank" rel="noopener noreferrer">{pagina.bannerCtaWhatsapp}</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <FooterSitio sitio={sitio} especialidades={home.footerEspecialidades} copy={home.footerCopy} aviso={home.footerAviso} sloganFooter={home.footerSlogan} />
+  <WhatsAppFlotante sitio={sitio} texto={pagina.whatsappFloatTexto} tooltip={pagina.whatsappTooltip} />
+  <MobileNav client:load />
+  <script src="../../scripts/sitio.ts"></script>
+</LayoutInterna>

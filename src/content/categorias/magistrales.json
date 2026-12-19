@@ -1,0 +1,9 @@
+{
+  "slug": "magistrales",
+  "nombreBurbuja": "Fórmulas Mag.",
+  "nombreFiltroHome": "Fórmulas Mag.",
+  "nombreFiltroPreparados": "Recetas Magistrales",
+  "nombreMenu": "Recetas Magistrales",
+  "icono": "fas fa-mortar-pestle",
+  "orden": 3
+}

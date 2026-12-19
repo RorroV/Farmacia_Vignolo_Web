@@ -1,0 +1,17 @@
+{
+  "id": "locion-calaguala",
+  "categoria": "cosmetica",
+  "titulo": "Loción de Calaguala (Vitiligo & Psoriasis)",
+  "subtitulo": "Inmunomodulador Cutáneo Natural",
+  "descripcion": "Extracto concentrado de Polypodium leucotomos. Estimula la repigmentación y modula la reactividad inmunitaria dérmica en pacientes con vitiligo, eccemas crónicos o placas de psoriasis.",
+  "activos": "Extracto de Calaguala (Polypodium leucotomos) puro",
+  "presentacion": "Frasco loción 100ml",
+  "badge": "Dermatológica",
+  "badgeEstilo": "pill-terracotta",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/locion-calaguala/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/locion-calaguala/ficha.png"
+}

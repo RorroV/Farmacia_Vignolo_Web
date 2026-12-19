@@ -1,0 +1,23 @@
+---
+interface Props {
+  sitio: {
+    horariosBarra: string;
+    direccionCorta: string;
+    telefonoTel: string;
+    telefonoVisible: string;
+  };
+  turnoUrl: string;
+  abiertoEtiqueta: string;
+}
+const { sitio, turnoUrl, abiertoEtiqueta } = Astro.props;
+---
+<div class="barra-sitio">
+  <div class="barra-sitio-inner">
+    <span class="barra-estado"><span class="barra-punto" aria-hidden="true"></span><strong>{abiertoEtiqueta}</strong> · {sitio.horariosBarra}</span>
+    <span class="barra-datos">
+      <a href="/#contacto">{sitio.direccionCorta}</a>
+      <a href={`tel:${sitio.telefonoTel}`}>{sitio.telefonoVisible}</a>
+    </span>
+    <a class="barra-turno-mobile" href={turnoUrl} target="_blank" rel="noopener noreferrer">De turno ↗</a>
+  </div>
+</div>

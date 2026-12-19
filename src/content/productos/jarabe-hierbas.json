@@ -1,0 +1,17 @@
+{
+  "id": "jarabe-hierbas",
+  "categoria": "fitoterapia",
+  "titulo": "Jarabe de Hierbas para Vías Respiratorias",
+  "subtitulo": "Antitusivo, Expectorante & Mucolítico",
+  "descripcion": "Fórmula tradicional de hierbas expectorantes y antiespasmódicas. Suaviza cuerdas vocales, alivia la tos seca o con flema y descongestiona los bronquios sin aditivos sintéticos.",
+  "activos": "Ambay, Chañar, Tomillo, Eucalipto, Miel botánica pura",
+  "presentacion": "Frasco jarabe 125ml",
+  "badge": "Vías Respiratorias",
+  "badgeEstilo": "pill-sage",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/jarabe-hierbas/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/jarabe-hierbas/ficha.png"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "capsulas-medida",
+  "categoria": "magistrales",
+  "titulo": "Cápsulas Magistrales Personalizadas a Medida",
+  "subtitulo": "Dosificación Milimétrica con Prescripción",
+  "descripcion": "Elaboración de fórmulas individuales cumpliendo con exactitud la prescripción de tu médico especialista. Opciones libres de gluten, lactosa y colorantes para pacientes sensibles o veterinaria.",
+  "activos": "Monofármacos o asociaciones magistrales según receta",
+  "presentacion": "Frasco cápsulas rotulado bajo normas GMP",
+  "badge": "Fórmula Magistral",
+  "badgeEstilo": "pill-gold",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/capsulas-medida/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/capsulas-medida/ficha.png"
+}

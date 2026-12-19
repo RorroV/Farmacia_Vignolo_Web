@@ -1,0 +1,17 @@
+{
+  "id": "vitamina-k2",
+  "categoria": "suplementos",
+  "titulo": "Vitamina K2 (Menaquinona MK-7)",
+  "subtitulo": "Fijación de Calcio en Huesos & Salud Arterial",
+  "descripcion": "Dirige y fija el calcio directamente en el tejido óseo impidiendo su depósito patológico en paredes arteriales. Previene la osteoporosis, la calcificación vascular y cuida la salud cardiovascular.",
+  "activos": "Vitamina K2 natural (MK-7 trans) 100mcg",
+  "presentacion": "Frasco x 60 cápsulas vegetales",
+  "badge": "100% Vegano",
+  "badgeEstilo": "pill-mustard",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/vitamina-k2/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/vitamina-k2/ficha.png"
+}

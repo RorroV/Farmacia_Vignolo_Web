@@ -1,0 +1,17 @@
+{
+  "id": "vinagre-manzana",
+  "categoria": "fitoterapia",
+  "titulo": "Vinagre de Manzana en Cápsulas (Probiótico)",
+  "subtitulo": "Digestión, Glucosa & Control Lipídico",
+  "descripcion": "Aporta los beneficios enzimáticos y probióticos del vinagre de manzana orgánico con 'la madre'. Favorece la digestión gástrica, equilibra la glucosa y lípidos sin dañar el esmalte dental.",
+  "activos": "Vinagre de manzana fermentado orgánico micronizado",
+  "presentacion": "Frasco x 60 cápsulas vegetales",
+  "badge": "100% Vegano",
+  "badgeEstilo": "pill-sage",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/vinagre-manzana/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/vinagre-manzana/ficha.png"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "serum-arbutina",
+  "categoria": "cosmetica",
+  "titulo": "Serum Arbutina Liposomal Blanqueador",
+  "subtitulo": "Despigmentante & Regenerador Cutáneo",
+  "descripcion": "Inhibe la tirosinasa para regular la síntesis de melanina sin irritar. Aclara eficazmente manchas solares, melasma post-embarazo y secuelas hiperpigmentadas post-acné.",
+  "activos": "Alfa-Arbutina Liposomal, Vitamina C, Ácido Kójico suave",
+  "presentacion": "Frasco gotero 30ml",
+  "badge": "Antimanchas",
+  "badgeEstilo": "pill-terracotta",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/serum-arbutina/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/serum-arbutina/ficha.png"
+}

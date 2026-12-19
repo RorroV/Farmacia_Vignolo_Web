@@ -1,0 +1,68 @@
+---
+import { Image } from 'astro:assets';
+import logoNegativo from '../assets/marca/logo-negativo.png';
+import { urlWhatsapp } from '../lib/catalogo';
+
+interface Props {
+  sitio: {
+    whatsappNumero: string;
+    instagram: string;
+    facebookInternas: string;
+    telefonoVisible: string;
+    email: string;
+    recetaWhatsappTexto: string;
+  };
+}
+const { sitio } = Astro.props;
+const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
+---
+<footer class="main-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <Image src={logoNegativo} alt="Farmacia Vignolo" class="footer-logo" loading="eager" />
+        <p class="footer-desc">Desde 1951 brindando soluciones de salud individualizadas a la comunidad de Santa Fe. Especialistas en fórmulas magistrales, fitoterapia, homeopatía y cosmética natural.</p>
+        <div class="social-links d-flex gap-2 mt-3">
+          <a href={`https://wa.me/${sitio.whatsappNumero}`} target="_blank" rel="noopener noreferrer" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href={sitio.instagram} target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href={sitio.facebookInternas} target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h5 class="footer-title">Especialidades</h5>
+        <ul class="footer-links">
+          <li><a href="/preparados/?cat=magistrales"><i class="fas fa-chevron-right fs-xs"></i> Recetas Magistrales</a></li>
+          <li><a href="/preparados/?cat=homeopatia"><i class="fas fa-chevron-right fs-xs"></i> Homeopatía</a></li>
+          <li><a href="/preparados/?cat=flores"><i class="fas fa-chevron-right fs-xs"></i> Flores de Bach</a></li>
+          <li><a href="/preparados/?cat=fitoterapia"><i class="fas fa-chevron-right fs-xs"></i> Fitoterapia & Tinturas</a></li>
+          <li><a href="/preparados/?cat=cosmetica"><i class="fas fa-chevron-right fs-xs"></i> Dermocosmética</a></li>
+          <li><a href="/preparados/?cat=suplementos"><i class="fas fa-chevron-right fs-xs"></i> Suplementos & Vitaminas</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h5 class="footer-title">Enlaces</h5>
+        <ul class="footer-links">
+          <li><a href="/"><i class="fas fa-chevron-right fs-xs"></i> Inicio</a></li>
+          <li><a href="/preparados/"><i class="fas fa-chevron-right fs-xs"></i> Catálogo</a></li>
+          <li><a href="/laboratorio/"><i class="fas fa-chevron-right fs-xs"></i> Laboratorio</a></li>
+          <li><a href="/historia/"><i class="fas fa-chevron-right fs-xs"></i> Historia</a></li>
+          <li><a href="/articulos/"><i class="fas fa-chevron-right fs-xs"></i> Salud & FAQ</a></li>
+          <li><a href={recetaHref} target="_blank" rel="noopener noreferrer"><i class="fas fa-chevron-right fs-xs"></i> Enviar Receta</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h5 class="footer-title">Contacto Rápido</h5>
+        <ul class="footer-links">
+          <li><i class="fas fa-map-marker-alt text-warning me-2"></i> Av. General Paz 4698, Santa Fe</li>
+          <li><i class="fas fa-phone-alt text-warning me-2"></i> {sitio.telefonoVisible}</li>
+          <li><i class="fab fa-whatsapp text-warning me-2"></i> (342) 4432055</li>
+          <li><i class="fas fa-envelope text-warning me-2"></i> {sitio.email}</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>Farmacia Vignolo ® - Todos los derechos reservados. Santa Fe, Argentina.</div>
+      <div>Dirección Técnica Farmacéutica Profesional | Colegio de Farmacéuticos de Santa Fe</div>
+    </div>
+  </div>
+</footer>

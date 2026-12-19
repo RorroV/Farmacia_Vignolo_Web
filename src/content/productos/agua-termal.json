@@ -1,0 +1,17 @@
+{
+  "id": "agua-termal",
+  "categoria": "cosmetica",
+  "titulo": "Agua Termal Cosmética Facial",
+  "subtitulo": "Minerales Calmantes & Hidratantes",
+  "descripcion": "Rica en oligoelementos esenciales. Brinda una bruma refrescante que descongestiona rojeces, calma la piel tras la limpieza, el afeitado o la exposición solar y fija el maquillaje.",
+  "activos": "Agua termal pura rica en silicio, magnesio, calcio y zinc",
+  "presentacion": "Frasco spray 125ml",
+  "badge": "Descongestiva",
+  "badgeEstilo": "pill-terracotta",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/agua-termal/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/agua-termal/ficha.png"
+}

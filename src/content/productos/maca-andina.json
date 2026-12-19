@@ -1,0 +1,17 @@
+{
+  "id": "maca-andina",
+  "categoria": "suplementos",
+  "titulo": "Maca Peruana Energizante Natural",
+  "subtitulo": "Vigorizante Físico, Vitalidad & Fertilidad",
+  "descripcion": "Reconstituyente psicofísico adaptógeno para ambos sexos. Estimula la vitalidad y energía diaria, combate el agotamiento físico y mental y equilibra el sistema hormonal y reproductivo.",
+  "activos": "Lepidium meyenii raíz gelatinizada peruana pura",
+  "presentacion": "Frasco x 60 cápsulas vegetales",
+  "badge": "100% Vegano",
+  "badgeEstilo": "pill-mustard",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/maca-andina/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/maca-andina/ficha.png"
+}

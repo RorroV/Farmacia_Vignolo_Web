@@ -1,0 +1,17 @@
+{
+  "id": "zinc-quelatado",
+  "categoria": "suplementos",
+  "titulo": "Zinc Quelatado Mineral Esencial",
+  "subtitulo": "Defensas Inmunes, Piel & Cicatrización",
+  "descripcion": "Equilibra y refuerza el sistema inmunológico, interviene en la síntesis de colágeno y cicatrización cutánea, regula la producción de grasa facial y fortalece cabello y uñas quebradizas.",
+  "activos": "Bisglicinato de Zinc quelatado de alta absorción",
+  "presentacion": "Frasco x 60 cápsulas vegetales",
+  "badge": "100% Vegano",
+  "badgeEstilo": "pill-mustard",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/zinc-quelatado/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/zinc-quelatado/ficha.png"
+}

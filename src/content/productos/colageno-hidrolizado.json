@@ -1,0 +1,17 @@
+{
+  "id": "colageno-hidrolizado",
+  "categoria": "suplementos",
+  "titulo": "Colágeno Hidrolizado Compuesto (Magnesio + Vit C)",
+  "subtitulo": "Reconstituyente Articular & Firmeza Dérmica",
+  "descripcion": "Péptidos bioactivos de colágeno potenciados con citrato de magnesio y vitamina C. Disminuye la rigidez y dolor articular, nutre ligamentos y tendones, y devuelve elasticidad a la piel.",
+  "activos": "Colágeno hidrolizado puro, Magnesio asimilable, Ácido Ascórbico",
+  "presentacion": "Pote 300g polvo soluble / Cápsulas",
+  "badge": "Articulaciones",
+  "badgeEstilo": "pill-mustard",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/colageno-hidrolizado/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/colageno-hidrolizado/ficha.png"
+}

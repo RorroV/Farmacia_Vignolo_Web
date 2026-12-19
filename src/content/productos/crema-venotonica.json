@@ -1,0 +1,17 @@
+{
+  "id": "crema-venotonica",
+  "categoria": "cosmetica",
+  "titulo": "Crema Venotónica Vasculoprotectora",
+  "subtitulo": "Alivio de Pesadez, Várices y Edemas",
+  "descripcion": "Acción venotónica, vasoprotectora y descongestiva inmediata. Tonifica el tono venoso de los miembros inferiores, alivia el ardor y la pesadez en piernas y atenúa la apariencia de arañitas.",
+  "activos": "Castaño de Indias, Ginkgo Biloba, Hammamelis, Ruscus, Árnica",
+  "presentacion": "Frasco pump 200ml",
+  "badge": "Piernas Cansadas",
+  "badgeEstilo": "pill-terracotta",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/crema-venotonica/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/crema-venotonica/ficha.png"
+}

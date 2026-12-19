@@ -1,0 +1,17 @@
+{
+  "id": "aceite-menta",
+  "categoria": "fitoterapia",
+  "titulo": "Aceite de Menta Piperita Destilada",
+  "subtitulo": "Digestivo, Antiespasmódico & Cefaleas",
+  "descripcion": "Tónico digestivo contra náuseas, pesadez y flatulencias. Aplicado tópicamente en sienes y nuca ofrece un alivio vasoconstrictor refrescante frente a jaquecas tensionales.",
+  "activos": "Mentha piperita aceite esencial 100% puro",
+  "presentacion": "Frasco gotero 15ml / 30ml",
+  "badge": "100% Vegano",
+  "badgeEstilo": "pill-sage",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/aceite-menta/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/aceite-menta/ficha.png"
+}

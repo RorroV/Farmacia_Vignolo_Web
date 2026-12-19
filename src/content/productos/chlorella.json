@@ -1,0 +1,17 @@
+{
+  "id": "chlorella",
+  "categoria": "fitoterapia",
+  "titulo": "Chlorella Alga Desintoxicante",
+  "subtitulo": "Eliminación de Metales Pesados & Detox Hepático",
+  "descripcion": "Alga unicelular de pared celular abierta. Actúa como quelante natural absorbiendo toxinas y metales pesados en el intestino, purificando la sangre y apoyando la función hepática.",
+  "activos": "Chlorella pyrenoidosa pura 100% microalgas",
+  "presentacion": "Frasco x 60 cápsulas vegetales",
+  "badge": "100% Vegano",
+  "badgeEstilo": "pill-sage",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/chlorella/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/chlorella/ficha.png"
+}

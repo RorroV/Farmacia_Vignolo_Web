@@ -1,0 +1,17 @@
+{
+  "id": "glutation-liposomal",
+  "categoria": "liposomales",
+  "titulo": "Glutatión Liposomal (Antioxidante Maestro)",
+  "subtitulo": "Neutraliza Radicales Libres & Detox Hepático",
+  "descripcion": "El mayor antioxidante intracelular humano en formato liposomal. Desintoxica metales pesados en el hígado, fortalece la función inmune celular y combate el daño mitocondrial del envejecimiento.",
+  "activos": "L-Glutatión Reducido (GSH) en nanosferas liposomales",
+  "presentacion": "Frasco 150ml suspensión oral líquida",
+  "badge": "Liposomales",
+  "badgeEstilo": "pill-aqua",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/glutation-liposomal/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/glutation-liposomal/ficha.png"
+}

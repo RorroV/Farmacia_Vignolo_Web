@@ -1,0 +1,53 @@
+---
+import { Image } from 'astro:assets';
+import logoPositivo from '../assets/marca/logo-positivo.png';
+
+interface Props {
+  sitio: {
+    slogan: string;
+    matricula: string;
+    whatsappNumero: string;
+    instagram: string;
+    facebookHome: string;
+  };
+  especialidades: string[];
+  copy: string;
+  sloganFooter: string;
+}
+const { sitio, especialidades, copy, sloganFooter } = Astro.props;
+---
+<footer class="main-footer">
+  <div class="container">
+    <div class="row g-4 justify-content-between align-items-start">
+      <div class="col-lg-7 col-md-7">
+        <div class="footer-brand-wrap mb-3">
+          <Image src={logoPositivo} alt="Farmacia Vignolo" class="footer-logo" loading="eager" />
+          <h4 class="footer-brand-title">Farmacia Vignolo</h4>
+          <p class="footer-tagline-text">{sitio.slogan}</p>
+        </div>
+        <div class="d-flex align-items-center gap-2 mb-1">
+          <i class="fas fa-user-md text-warning"></i>
+          <span class="fw-semibold text-white">Dirección Técnica</span>
+        </div>
+        <p class="mb-0 fs-xs text-light-muted">{sitio.matricula}</p>
+        <div class="social-links-footer d-flex gap-2 mt-3">
+          <a href={`https://wa.me/${sitio.whatsappNumero}`} target="_blank" rel="noopener noreferrer" class="social-btn-footer" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href={sitio.instagram} target="_blank" rel="noopener noreferrer" class="social-btn-footer" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href={sitio.facebookHome} target="_blank" rel="noopener noreferrer" class="social-btn-footer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-4 offset-lg-1 col-md-5">
+        <h5 class="footer-title">Especialidades</h5>
+        <ul class="footer-links">
+          {especialidades.map((nombre) => (
+            <li><a href="/#catalogo"><i class="fas fa-chevron-right fs-xs"></i> {nombre}</a></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>{copy}</div>
+      <div class="footer-bottom-slogan">{sloganFooter}</div>
+    </div>
+  </div>
+</footer>

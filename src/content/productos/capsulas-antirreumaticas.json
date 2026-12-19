@@ -1,0 +1,17 @@
+{
+  "id": "capsulas-antirreumaticas",
+  "categoria": "dolor",
+  "titulo": "Cápsulas Antirreumáticas Magistrales",
+  "subtitulo": "Patologías Osteoarticulares & Dolor Crónico",
+  "descripcion": "Formulaciones personalizadas antiinflamatorias y analgésicas prescritas para artritis, artrosis degenerativa y afecciones reumáticas crónicas, preservando la movilidad articular.",
+  "activos": "Glucosamina, Condroitín, Harpagofito, Cúrcuma según prescripción",
+  "presentacion": "Frasco x 60 cápsulas magistrales",
+  "badge": "Alivio del Dolor",
+  "badgeEstilo": "pill-aqua",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/capsulas-antirreumaticas/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/capsulas-antirreumaticas/ficha.png"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dhea-juventud",
+  "categoria": "magistrales",
+  "titulo": "DHEA (Hormona de la Juventud)",
+  "subtitulo": "Suplemento Antiedad & Vitalidad",
+  "descripcion": "Precursor hormonal dehidroepiandrosterona formulado con pureza analítica. Preserva la masa muscular y ósea, incrementa la energía psicofísica diaria, modula la insulina y mejora la vitalidad general.",
+  "activos": "Prasterona (DHEA) grado farmacéutico 25mg / 50mg",
+  "presentacion": "Frasco x 30/60 cápsulas magistrales",
+  "badge": "Fórmula Magistral",
+  "badgeEstilo": "pill-gold",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/dhea-juventud/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/dhea-juventud/ficha.png"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "crema-corporal-reductora",
+  "categoria": "cosmetica",
+  "titulo": "Crema Corporal Reductora Anticelulitis",
+  "subtitulo": "Acción Termogénica & Drenaje Linfático",
+  "descripcion": "Favorece la movilización de grasas localizadas y el drenaje de líquidos retenidos. Mejora visiblemente la textura de piel de naranja, dejando la piel más firme, elástica y tonificada.",
+  "activos": "Pimienta de Cayena, Centella Asiática, Jengibre, Ginkgo, L-Carnitina, Cafeína",
+  "presentacion": "Pote 200g",
+  "badge": "Modeladora",
+  "badgeEstilo": "pill-terracotta",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/crema-corporal-reductora/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/crema-corporal-reductora/ficha.png"
+}

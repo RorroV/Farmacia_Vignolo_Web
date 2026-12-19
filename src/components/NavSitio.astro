@@ -1,0 +1,24 @@
+---
+interface Props {
+  activa?: 'inicio' | 'preparados' | 'laboratorio' | 'historia' | 'articulos';
+  turnoUrl: string;
+  turnoLabel: string;
+}
+const { activa, turnoUrl, turnoLabel } = Astro.props;
+---
+<nav class="nav-sitio" aria-label="Principal">
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navPanel" aria-label="Abrir menú">
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F2B22" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h16"></path></svg>
+  </button>
+  <div class="nav-panel" id="navPanel">
+    <div class="nav-pildora">
+      <a href="/" aria-current={activa === 'inicio' ? 'page' : undefined}>Inicio</a>
+      <a href="/preparados/" aria-current={activa === 'preparados' ? 'page' : undefined}>Preparados</a>
+      <a href="/laboratorio/" aria-current={activa === 'laboratorio' ? 'page' : undefined}>Laboratorio</a>
+      <a href="/historia/" aria-current={activa === 'historia' ? 'page' : undefined}>Historia</a>
+      <a href="/articulos/" aria-current={activa === 'articulos' ? 'page' : undefined}>Preguntas</a>
+      <a href="/#contacto">Contacto</a>
+    </div>
+    <a class="btn-turno" href={turnoUrl} target="_blank" rel="noopener noreferrer"><span aria-hidden="true" style="width:7px;height:7px;border-radius:50%;background:#fff"></span>{turnoLabel}</a>
+  </div>
+</nav>

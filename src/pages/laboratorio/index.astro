@@ -1,0 +1,94 @@
+---
+import LayoutInterna from '../../layouts/LayoutInterna.astro';
+import BarraSitio from '../../components/BarraSitio.astro';
+import NavSitio from '../../components/NavSitio.astro';
+import FooterSitio from '../../components/FooterSitio.astro';
+import WhatsAppFlotante from '../../components/WhatsAppFlotante.astro';
+import MobileNav from '../../islands/MobileNav.tsx';
+import { Image } from 'astro:assets';
+import lab from '../../assets/paginas/lab.jpg';
+import mortero from '../../assets/paginas/mortero.jpg';
+import lab1 from '../../assets/paginas/lab-1.jpg';
+import alcohol from '../../assets/paginas/alcohol.jpg';
+import fitoredu from '../../assets/paginas/fitoredu.jpg';
+import { cargarPagina, cargarSitio, urlWhatsapp } from '../../lib/catalogo';
+
+const sitio = await cargarSitio();
+const pagina = await cargarPagina('laboratorio');
+const home = await cargarPagina('home');
+const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
+const fotos = { 'lab.jpg': lab, 'mortero.jpg': mortero, 'lab-1.jpg': lab1, 'alcohol.jpg': alcohol, 'fitoredu.jpg': fitoredu };
+type FotoLab = { archivo: keyof typeof fotos; alt: string; caption: string; col: string; alto: string };
+---
+<LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo}>
+  <BarraSitio sitio={sitio} turnoUrl={home.turnoUrl} abiertoEtiqueta={home.abiertoEtiqueta} />
+  <div class="wrap" style="padding-top:20px">
+    <NavSitio activa="laboratorio" turnoUrl={home.turnoUrl} turnoLabel={home.navTurno} />
+  </div>
+  <header class="page-header-d" id="contenido">
+    <div class="wrap">
+      <div class="miga"><a href="/">Inicio</a><span>/</span><span>{pagina.breadcrumb}</span></div>
+      <h1>{pagina.h1}</h1>
+      <p>{pagina.headerTexto}</p>
+    </div>
+  </header>
+  <main class="interna-main">
+    <div class="wrap">
+      <div class="bloque-interno">
+        <div>
+          <p class="pretag">{pagina.s1Tag}</p>
+          <h2 class="titulo-seccion" style="font-size:36px">{pagina.s1Titulo}</h2>
+          <p set:html={pagina.s1p1Html} />
+          <p set:html={pagina.s1p2Html} />
+          <div class="cta-fila" style="justify-content:flex-start">
+            <a class="btn-oliva" href={recetaHref} target="_blank" rel="noopener noreferrer">{pagina.s1CtaReceta}</a>
+            <a class="btn-linea" href={`https://wa.me/${sitio.whatsappNumero}?text=${encodeURIComponent(pagina.s1CtaConsultaTexto)}`} target="_blank" rel="noopener noreferrer">{pagina.s1CtaConsulta}</a>
+          </div>
+        </div>
+        <div class="foto-interna">
+          <p class="pretag">{pagina.s1ArchTag}</p>
+          <Image src={lab} alt={pagina.s1ImgAlt} />
+          <p><strong>{pagina.s1SelloTitulo}</strong> · {pagina.s1SelloTexto}</p>
+        </div>
+      </div>
+      <div class="seccion-centro">
+        <p class="pretag">{pagina.s2Tag}</p>
+        <h2 class="titulo-seccion">{pagina.s2Titulo}</h2>
+        <p>{pagina.s2Desc}</p>
+      </div>
+      <div class="grid-pilares">
+        {pagina.pilares.map((pilar: { icono: string; titulo: string; texto: string }) => (
+          <article class="caja-pilar">
+            <h3>{pilar.titulo}</h3>
+            <p>{pilar.texto}</p>
+          </article>
+        ))}
+      </div>
+      <div class="seccion-centro">
+        <p class="pretag">{pagina.s3Tag}</p>
+        <h2 class="titulo-seccion">{pagina.s3Titulo}</h2>
+        <p>{pagina.s3Desc}</p>
+      </div>
+      <div class="galeria-lab">
+        {pagina.galeria.map((foto: FotoLab) => (
+          <figure>
+            <Image src={fotos[foto.archivo]} alt={foto.alt} />
+            <figcaption>{foto.caption}</figcaption>
+          </figure>
+        ))}
+      </div>
+      <div class="bloque-medico">
+        <div>
+          <p class="pretag">{pagina.s4Tag}</p>
+          <h2 class="titulo-seccion" style="font-size:32px">{pagina.s4Titulo}</h2>
+          <p>{pagina.s4Texto}</p>
+        </div>
+        <a class="btn-wa" href={`https://wa.me/${sitio.whatsappNumero}?text=${encodeURIComponent(pagina.s4Whatsapp)}`} target="_blank" rel="noopener noreferrer">{pagina.s4Cta}</a>
+      </div>
+    </div>
+  </main>
+  <FooterSitio sitio={sitio} especialidades={home.footerEspecialidades} copy={home.footerCopy} aviso={home.footerAviso} sloganFooter={home.footerSlogan} />
+  <WhatsAppFlotante sitio={sitio} texto={pagina.whatsappFloatTexto} tooltip={pagina.whatsappTooltip} />
+  <MobileNav client:load />
+  <script src="../../scripts/sitio.ts"></script>
+</LayoutInterna>

@@ -1,0 +1,12 @@
+---
+interface Props {
+  sitio: { whatsappNumero: string };
+  texto: string;
+  tooltip: string;
+}
+const { sitio, texto, tooltip } = Astro.props;
+---
+<a href={`https://wa.me/${sitio.whatsappNumero}?text=${encodeURIComponent(texto)}`} class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+  <span class="whatsapp-tooltip">{tooltip}</span>
+</a>

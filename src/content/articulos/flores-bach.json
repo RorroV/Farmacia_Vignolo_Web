@@ -1,0 +1,12 @@
+{
+  "id": "flores-bach",
+  "titulo": "¿Estrés, cansancio y falta de energía? Las Flores de Bach",
+  "descripcion": "Desarrolladas por el Dr. Edward Bach, las 38 esencias florales actúan armonizando estados emocionales como el miedo, la ansiedad o el agotamiento mental, sin generar adicción ni interactuar negativamente con otros tratamientos médicos.",
+  "imagen": "../../assets/paginas/textura1.jpg",
+  "imagenAlt": "Flores de Bach",
+  "badge": "Terapia Floral",
+  "badgeEstilo": "pill-lilac",
+  "lectura": "5 min de lectura",
+  "whatsappTexto": "Hola Farmacia Vignolo, quisiera asesoramiento sobre Flores de Bach.",
+  "orden": 2
+}

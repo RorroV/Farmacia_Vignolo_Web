@@ -1,0 +1,17 @@
+{
+  "id": "crema-flor-de-loto",
+  "categoria": "cosmetica",
+  "titulo": "Crema Regeneradora con Flor de Loto",
+  "subtitulo": "Nutrición Celular & Reparación Dérmica",
+  "descripcion": "Extracto botánico de flor de loto combinado con provitamina B5. Nutre intensamente, favorece la regeneración de la piel agredida por cambios climáticos y atenúa signos de cansancio facial.",
+  "activos": "Extracto de Flor de Loto, Provitamina B5 (Pantenol), Vitamina E",
+  "presentacion": "Pote 50g",
+  "badge": "Regeneradora",
+  "badgeEstilo": "pill-terracotta",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/crema-flor-de-loto/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/crema-flor-de-loto/ficha.png"
+}

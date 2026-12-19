@@ -1,0 +1,383 @@
+---
+import LayoutHome from '../layouts/LayoutHome.astro';
+import BarraSitio from '../components/BarraSitio.astro';
+import NavSitio from '../components/NavSitio.astro';
+import FooterSitio from '../components/FooterSitio.astro';
+import WhatsAppFlotante from '../components/WhatsAppFlotante.astro';
+import IconoLinea from '../components/IconoLinea.astro';
+import TarjetaInicio from '../components/TarjetaInicio.astro';
+import ModalVerMas from '../components/ModalVerMas.astro';
+import VerMasModal from '../islands/VerMasModal.tsx';
+import WhatsAppConsult from '../islands/WhatsAppConsult.tsx';
+import MobileNav from '../islands/MobileNav.tsx';
+import { Image } from 'astro:assets';
+import logo from '../assets/marca/logo.png';
+import heroVidriera from '../assets/paginas/hero-vidriera.jpg';
+import lineaCosmetica from '../assets/paginas/linea-cosmetica.jpg';
+import redondaNoche from '../assets/paginas/redonda-noche-d.jpg';
+import videoLibro from '../assets/paginas/video-libro.jpg';
+import fotoLiposomales from '../assets/paginas/melatonina-liposomal.jpg';
+import fotoFitoterapia from '../assets/paginas/fitoterapia-gotero.jpg';
+import { cargarCategoriasOrdenadas, cargarPagina, cargarProductosPublicados, cargarSitio, productosPorIds, urlWhatsapp } from '../lib/catalogo';
+
+const sitio = await cargarSitio();
+const pagina = await cargarPagina('home');
+const categorias = await cargarCategoriasOrdenadas();
+const publicados = await cargarProductosPublicados();
+const cosmetica = productosPorIds(publicados, pagina.idsCosmetica);
+const vitrina = productosPorIds(publicados, pagina.idsVitrina);
+const fito = productosPorIds(publicados, pagina.idsFito);
+const productosModal = [...cosmetica, ...vitrina, ...fito]
+  .filter((producto, index, lista) => lista.findIndex((item) => item.id === producto.id) === index)
+  .map(({ id, titulo, subtitulo, descripcion, activos, presentacion, badge, badgeEstilo, imagenFichaSrc }) => ({
+    id, titulo, subtitulo, descripcion, activos, presentacion, badge, badgeEstilo, imagenFichaSrc,
+  }));
+const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
+const [horarioSemana, horarioSabado] = sitio.horariosBarra.split('|').map((parte) => parte.trim());
+---
+<LayoutHome title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo}>
+  <BarraSitio sitio={sitio} turnoUrl={pagina.turnoUrl} abiertoEtiqueta={pagina.abiertoEtiqueta} />
+  <section class="hero-d" id="contenido">
+    <Image src={heroVidriera} alt="Frente de Farmacia Vignolo con sus vidrieras" class="hero-d-foto" loading="eager" />
+    <div class="hero-d-velo" aria-hidden="true"></div>
+    <div class="hero-d-nav">
+      <NavSitio activa="inicio" turnoUrl={pagina.turnoUrl} turnoLabel={pagina.navTurno} />
+    </div>
+    <div class="hero-d-copy">
+      <div class="hero-marca">
+        <Image src={logo} alt={pagina.heroLogoAlt} class="hero-logo" loading="eager" />
+        <h1>{pagina.heroPalabraTop}<br />{pagina.heroPalabraBottom}</h1>
+      </div>
+      <p class="hero-slogan">{pagina.heroSlogan}</p>
+      <p class="hero-meta">{pagina.heroMeta}</p>
+      <div class="hero-ctas">
+        <a class="btn-oliva" href={recetaHref} target="_blank" rel="noopener noreferrer">{pagina.heroCtaReceta}</a>
+        <a class="btn-linea" href="/preparados/">{pagina.heroCtaCatalogo}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="lineas-d" id="lineas">
+    <div class="lineas-d-inner">
+      <p class="pretag">{pagina.burbujasPretag}</p>
+      <div class="lineas-grid">
+        {categorias.map((categoria) => (
+          <a class="linea-item" href={`/preparados/?cat=${categoria.slug}`}>
+            <span class="linea-circulo"><IconoLinea slug={categoria.slug} /></span>
+            <span>{categoria.nombreBurbuja}</span>
+          </a>
+        ))}
+      </div>
+      <div class="cifras-d">
+        {pagina.metricas.map((metrica: { valor: string; label: string }) => (
+          <div>
+            <p class="cifra-valor">{metrica.valor}</p>
+            <p class="cifra-label">{metrica.label}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="receta-d">
+    <div class="receta-d-inner">
+      <div>
+        <span class="chip-abierto"><span class="barra-punto" aria-hidden="true"></span>{pagina.abiertoEtiqueta}</span>
+        <h2>{pagina.recetaTitulo}<br /><em>{pagina.recetaTituloEm}</em></h2>
+        <p class="receta-texto">{pagina.recetaTexto}</p>
+        <div class="hero-ctas">
+          <a class="btn-wa" href={recetaHref} target="_blank" rel="noopener noreferrer">{pagina.recetaCta}</a>
+          <a href="#como">{pagina.recetaComo}</a>
+        </div>
+        <form class="buscador-caja" role="search" action="/preparados/" method="get">
+          <label for="q-home">{pagina.buscadorLabel}</label>
+          <div class="buscador-fila">
+            <input id="q-home" type="search" name="q" placeholder={pagina.buscadorPlaceholder} />
+            <button type="submit">{pagina.buscadorCta}</button>
+          </div>
+          <div class="atajos">
+            {pagina.buscadorAtajos.map((atajo: { texto: string; q?: string; cat?: string }) => (
+              <a class="atajo" href={atajo.cat ? `/preparados/?cat=${atajo.cat}` : `/preparados/?q=${encodeURIComponent(atajo.q || '')}`}>{atajo.texto}</a>
+            ))}
+          </div>
+        </form>
+      </div>
+      <aside class="como-caja" id="como">
+        <p class="pretag" style="color:#D9B866">{pagina.comoTitulo}</p>
+        <ol>
+          {pagina.comoPasos.map((paso: { n: string; titulo: string; texto: string }) => (
+            <li>
+              <span class="como-n">{paso.n}</span>
+              <span><strong style="display:block;color:#fff">{paso.titulo}</strong>{paso.texto}</span>
+            </li>
+          ))}
+        </ol>
+        <div class="como-foto">
+          <Image src={heroVidriera} alt="Frente de Farmacia Vignolo" />
+          <div class="como-horario"><strong style="color:#fff">Horarios</strong><br />{sitio.horariosBarra}</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="bloque-cosmetica" id="preparados">
+    <div class="bloque-cosmetica-inner">
+      <div class="cosmetica-top">
+        <div>
+          <p class="pretag">{pagina.cosmeticaPretag}</p>
+          <h2 class="titulo-seccion">{pagina.cosmeticaTitulo}</h2>
+          <div class="raya" aria-hidden="true"></div>
+          <p class="texto-alegreya">{pagina.cosmeticaTexto}</p>
+          <a href="/preparados/?cat=cosmetica">{pagina.cosmeticaCta}</a>
+        </div>
+        <div class="foto-ancha">
+          <Image src={lineaCosmetica} alt="Productos de la línea cosmética con etiqueta Farmacia Vignolo" />
+        </div>
+      </div>
+      <div class="grid-cosmetica">
+        {cosmetica.map((producto) => <TarjetaInicio producto={producto} pie={pagina.cosmeticaPie} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque-vitrina" id="vitrina">
+    <div class="bloque-vitrina-inner">
+      <div class="vitrina-head">
+        <div>
+          <p class="pretag">{pagina.vitrinaPretag}</p>
+          <h2 class="titulo-seccion">{pagina.vitrinaTitulo}</h2>
+        </div>
+        <div class="atajos">
+          {pagina.vitrinaFiltros.map((filtro: { texto: string; href: string }) => (
+            <a class="atajo" href={filtro.href}>{filtro.texto}</a>
+          ))}
+        </div>
+      </div>
+      <div class="vitrina-grid">
+        {vitrina.map((producto) => (
+          <button type="button" class="vitrina-item btn-ver-mas" data-id={producto.id} data-slide={producto.imagenFichaSrc} aria-label={producto.titulo}>
+            <Image src={producto.imagenTarjeta} alt={producto.titulo} />
+          </button>
+        ))}
+      </div>
+      <div class="estante" aria-hidden="true"></div>
+      <div class="vitrina-nombres">
+        {vitrina.map((producto) => (
+          <div>
+            <strong>{producto.titulo}</strong>
+            <span>{producto.subtitulo}</span>
+          </div>
+        ))}
+      </div>
+      <div class="vitrina-scroll">
+        {vitrina.map((producto) => (
+          <button type="button" class="vitrina-item vitrina-item-mobile btn-ver-mas" data-id={producto.id} data-slide={producto.imagenFichaSrc} aria-label={producto.titulo}>
+            <Image src={producto.imagenTarjeta} alt={producto.titulo} />
+            <strong>{producto.titulo}</strong>
+            <span>{producto.subtitulo}</span>
+          </button>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque-doble" id="liposomales-fito">
+    <div class="bloque-doble-inner">
+      <div class="doble-grid">
+        <article class="tarjeta-linea">
+          <div class="tarjeta-linea-foto"><Image src={fotoLiposomales} alt="Sérum y crema de Melatonina liposomal con etiqueta Vignolo" /></div>
+          <div class="tarjeta-linea-cuerpo">
+            <p class="pretag">{pagina.liposomalesPretag}</p>
+            <h2 class="titulo-seccion" style="font-size:36px">{pagina.liposomalesTitulo}</h2>
+            <p>{pagina.liposomalesTexto}</p>
+            <ul class="chips">
+              {pagina.liposomalesChips.map((chip: { texto: string; q: string }) => (
+                <li><a href={`/preparados/?q=${encodeURIComponent(chip.q)}`}>{chip.texto}</a></li>
+              ))}
+            </ul>
+            <a href="/preparados/?cat=liposomales">{pagina.liposomalesCta}</a>
+          </div>
+        </article>
+        <article class="tarjeta-linea">
+          <div class="tarjeta-linea-foto"><Image src={fotoFitoterapia} alt="Frasco gotero con tintura junto a hierbas secas y una planta" /></div>
+          <div class="tarjeta-linea-cuerpo">
+            <p class="pretag" style="color:#4E6B3A">{pagina.fitoPretag}</p>
+            <h2 class="titulo-seccion" style="font-size:36px">{pagina.fitoTitulo}</h2>
+            <div class="fito-mini">
+              {fito.map((producto) => (
+                <a href={`/preparados/?q=${encodeURIComponent(producto.titulo)}`}>
+                  <Image src={producto.imagenTarjeta} alt="" />
+                  <span><strong>{producto.titulo}</strong><span>{producto.subtitulo}</span></span>
+                </a>
+              ))}
+            </div>
+            <p>{pagina.fitoAviso}</p>
+            <a href="/preparados/?cat=fitoterapia">{pagina.fitoCta}</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="historia-d" id="historia">
+    <div class="historia-d-inner">
+      <div class="historia-foto">
+        <Image src={redondaNoche} alt="La Redonda de noche: el local circular de Farmacia Vignolo iluminado" />
+      </div>
+      <div>
+        <p class="pretag" style="color:#E9A964">{pagina.barrioPretag}</p>
+        <h2>{pagina.barrioTitulo}</h2>
+        <p class="historia-lead">{pagina.barrioLead}</p>
+        <ul class="chips">
+          {pagina.barrioAtributos.map((atributo: string) => <li><span>{atributo}</span></li>)}
+        </ul>
+        <p><a class="btn-claro" href="/historia/">{pagina.historiaCta}</a></p>
+        <a class="video-card" href={`https://www.youtube.com/watch?v=${pagina.youtubeId}`} target="_blank" rel="noopener noreferrer" aria-label={pagina.youtubeTitle}>
+          <Image src={videoLibro} alt="" />
+          <span>
+            <span class="pretag" style="color:#E9A964">{pagina.videoEtiqueta}</span>
+            <strong style="display:block;font-family:var(--font-serif);font-size:20px;color:#FBF5EA">{pagina.videoTitulo}</strong>
+            <span>{pagina.videoMeta}</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contacto">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <h2>{pagina.contactoTitulo}</h2>
+
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>
+            </div>
+            <div class="contact-text">
+              <h3>Dirección</h3>
+              <p>{sitio.direccionLarga}</p>
+              <a class="contact-maps" href={sitio.mapsUrl} target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 4.5 20.3l.7.7L12 18l6.8 3 .7-.7L12 2z"/></svg>
+                Cómo llegar en Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 11H7v-2h4V6h2v7z"/></svg>
+            </div>
+            <div class="contact-text">
+              <h3>Horarios de Atención</h3>
+              <p><strong>Lunes a Viernes:</strong> {horarioSemana.replace(/^Lun-Vie:\s*/, '')}</p>
+              <p><strong>Sábados:</strong> {horarioSabado.replace(/^Sáb:\s*/, '')}</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>
+            </div>
+            <div class="contact-text">
+              <h3>Teléfono</h3>
+              <p><a href={`tel:${sitio.telefonoTel}`}>{sitio.telefonoVisible}</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.15 6.4 2.15 11.83c0 1.74.46 3.44 1.34 4.94L2 22l5.39-1.41a10 10 0 0 0 4.65 1.18h.01c5.46 0 9.89-4.4 9.89-9.83C21.94 6.4 17.5 2 12.04 2zm5.76 13.99c-.24.68-1.4 1.25-1.94 1.33-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.26-4.79-4.2-4.93-4.39-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.57-.36.76-.36h.55c.17 0 .41-.07.64.49.24.58.81 2 .88 2.14.07.15.12.32.02.51-.1.2-.14.32-.28.49-.14.17-.3.38-.42.51-.14.14-.29.29-.12.56.16.28.73 1.2 1.56 1.95 1.08.96 1.98 1.26 2.26 1.4.28.14.44.12.6-.07.17-.2.7-.81.89-1.09.19-.28.37-.23.63-.14.26.1 1.64.77 1.92.91.28.14.47.21.54.33.07.12.07.68-.17 1.36z"/></svg>
+            </div>
+            <div class="contact-text">
+              <h3>WhatsApp</h3>
+              <p><a href={`https://wa.me/${sitio.whatsappNumero}`} target="_blank" rel="noopener noreferrer">{sitio.whatsappVisible}</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5L4 8V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div class="contact-text">
+              <h3>Correo Electrónico</h3>
+              <p><a href={`mailto:${sitio.email}`}>{sitio.email}</a></p>
+            </div>
+          </div>
+
+          <div class="contact-turno-wrap">
+            <a href={pagina.turnoUrl} target="_blank" rel="noopener noreferrer" class="btn-farmacias-turno">
+              VER FARMACIAS DE TURNO HOY
+            </a>
+          </div>
+        </div>
+
+        <div class="map-container">
+          <iframe
+            src={sitio.mapsEmbed}
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación Farmacia Vignolo en Google Maps">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="publicaciones" class="instagram-posts-section">
+    <div class="wrap">
+      <h2 class="redes-titulo">¡Seguinos en nuestras redes!</h2>
+      <div class="redes-banners">
+        <div class="instagram-profile-banner">
+          <div class="redes-perfil">
+            <div class="ig-avatar-ring">
+              <Image src={logo} alt="Farmacia Vignolo en Instagram" class="ig-avatar-img" />
+            </div>
+            <div>
+              <div class="redes-nombre">
+                <span class="ig-account-handle">@farmaciavignolo</span>
+                <span class="ig-verified-badge" title="Cuenta Oficial">
+                  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9.2 4.2 5.7 4l-.8 3.4L2 9.2 3.4 12 2 14.8l2.9 1.8.8 3.4 3.5-.2L12 22l2.8-2.2 3.5.2.8-3.4 2.9-1.8L20.6 12 22 9.2l-2.9-1.8L18.3 4l-3.5.2L12 2zm-1.1 13.3-3.2-3.2 1.4-1.4 1.8 1.8 4.2-4.2 1.4 1.4-5.6 5.6z"/></svg>
+                </span>
+              </div>
+              <p class="ig-account-meta">Prep. magistrales | Cosmética natural | Fitoterapia | Flores de Bach</p>
+            </div>
+          </div>
+          <a href={sitio.instagram} target="_blank" rel="noopener noreferrer" class="btn-instagram-follow">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm5 4.5A4.5 4.5 0 1 0 16.5 12 4.5 4.5 0 0 0 12 7.5zm0 7.4A2.9 2.9 0 1 1 14.9 12 2.9 2.9 0 0 1 12 14.9zM17.7 6.3a1 1 0 1 0 1 1 1 1 0 0 0-1-1z"/></svg>
+            <span>Seguir</span>
+          </a>
+        </div>
+
+        <div class="facebook-profile-banner">
+          <div class="redes-perfil">
+            <div class="fb-avatar-ring">
+              <Image src={logo} alt="Farmacia Vignolo en Facebook" class="fb-avatar-img" />
+            </div>
+            <div>
+              <div class="redes-nombre">
+                <span class="fb-account-name">Farmacia Vignolo</span>
+                <span class="fb-verified-badge" title="Página Oficial">
+                  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9.2 4.2 5.7 4l-.8 3.4L2 9.2 3.4 12 2 14.8l2.9 1.8.8 3.4 3.5-.2L12 22l2.8-2.2 3.5.2.8-3.4 2.9-1.8L20.6 12 22 9.2l-2.9-1.8L18.3 4l-3.5.2L12 2zm-1.1 13.3-3.2-3.2 1.4-1.4 1.8 1.8 4.2-4.2 1.4 1.4-5.6 5.6z"/></svg>
+                </span>
+              </div>
+              <p class="fb-account-meta">▪️Preparados magistrales ▪️Línea cosmética natural ▪️Fitoterapia ▪️Flores de Bach.</p>
+            </div>
+          </div>
+          <a href={sitio.facebookHome} target="_blank" rel="noopener noreferrer" class="btn-facebook-follow">
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"/></svg>
+            <span>Seguir</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <FooterSitio sitio={sitio} especialidades={pagina.footerEspecialidades} copy={pagina.footerCopy} aviso={pagina.footerAviso} sloganFooter={pagina.footerSlogan} />
+  <WhatsAppFlotante sitio={sitio} texto={pagina.whatsappFloatTexto} tooltip={pagina.whatsappTooltip} />
+  <ModalVerMas />
+  <VerMasModal client:load productos={productosModal} whatsappNumero={sitio.whatsappNumero} />
+  <WhatsAppConsult client:load whatsappNumero={sitio.whatsappNumero} />
+  <MobileNav client:load />
+  <script src="../scripts/sitio.ts"></script>
+</LayoutHome>

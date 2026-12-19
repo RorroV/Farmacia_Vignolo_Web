@@ -1,0 +1,30 @@
+{
+  "id": "articulos",
+  "tituloSeo": "Artículos de Salud & Preguntas Frecuentes | Farmacia Vignolo - Santa Fe",
+  "descripcionSeo": "Consejos de educación farmacéutica, guías sobre preparados magistrales, flores de Bach, fitoterapia, dermocosmética y preguntas frecuentes en Farmacia Vignolo, Santa Fe.",
+  "keywordsSeo": "articulos salud farmacia, guia flores de bach, preguntas frecuentes recetas magistrales, fitoterapia explicacion, farmacia vignolo santa fe",
+  "breadcrumb": "Salud & FAQ",
+  "h1": "Artículos de Salud & Preguntas Frecuentes",
+  "headerTexto": "Consejos de educación farmacéutica, guías sobre medicina individualizada y respuestas claras a las consultas más habituales de nuestros pacientes.",
+  "articulosTag": "Educación & Bienestar",
+  "articulosTitulo": "Consejos Farmacéuticos para tu Día a Día",
+  "articulosDesc": "Compartimos información respaldada por la ciencia farmacéutica y la botánica para acompañarte en tus decisiones de salud.",
+  "faqTag": "Resolución de Dudas",
+  "faqTitulo": "Preguntas Frecuentes",
+  "faqDesc": "Hacé clic sobre cada pregunta para ver la respuesta detallada de nuestro equipo farmacéutico.",
+  "faq": [
+    { "pregunta": "¿Qué datos debe contener la receta médica para encargar un preparado?", "respuestaHtml": "Toda receta médica para preparados magistrales debe incluir de manera legible:<ul class=\"mt-2 mb-0\"><li>Nombre y apellido del paciente.</li><li>Nombre de los principios activos con su concentración o dosis exacta.</li><li>Forma farmacéutica deseada (cápsulas, crema, jarabe, loción, gotas, etc.).</li><li>Cantidad total a preparar (ej: 60 cápsulas, 100g de crema, 50ml de solución).</li><li>Firma, sello con número de matrícula profesional y fecha emitida por el médico.</li></ul>" },
+    { "pregunta": "¿Cuánto tiempo demora la elaboración de una fórmula magistral?", "respuestaHtml": "El tiempo estándar de preparación es de <strong>24 a 48 horas hábiles</strong>. Fórmulas de homeopatía o flores de Bach suelen estar listas en 24 horas. En caso de fórmulas complejas que requieran ensayos específicos o adquisición de materias primas especiales, te informamos con precisión el plazo al confirmar la cotización." },
+    { "pregunta": "¿Cómo conservo adecuadamente mis cápsulas, gotas o cremas?", "respuestaHtml": "La pauta general es conservarlas en un <strong>lugar fresco, seco y protegido de la luz solar directa</strong> (evitar botiquines de baño donde haya humedad constante). Ciertas formulaciones dermatológicas (por ejemplo con vitamina C pura o ciertos antibióticos) requieren <strong>refrigeración entre 4°C y 8°C</strong>, lo cual viene indicado expresamente en el rótulo del medicamento." },
+    { "pregunta": "¿Realizan envíos a domicilio en Santa Fe y alrededores?", "respuestaHtml": "Sí. Brindamos servicio de entrega a domicilio en toda la ciudad de Santa Fe, Santo Tomé y zonas aledañas. Podés abonar tu pedido contra entrega o mediante transferencia bancaria y medios electrónicos. Al momento de cotizarte por WhatsApp coordinamos la franja horaria más conveniente." },
+    { "pregunta": "¿Qué ocurre si un medicamento comercial está en falta o discontinuado?", "respuestaHtml": "En muchos casos, la industria farmacéutica discontinúa presentaciones o dosis específicas de principios activos necesarios. En nuestro laboratorio podemos elaborar la fórmula magistral con el principio activo idéntico y la concentración justa prescrita por tu médico, asegurando la continuidad de tu tratamiento." },
+    { "pregunta": "¿Cómo se toman las Flores de Bach?", "respuestaHtml": "La dosificación estándar y recomendada para adultos y niños es de <strong>4 gotas sublinguales, 4 veces al día</strong> (al despertar, antes del almuerzo, a media tarde y antes de dormir). En momentos de crisis emocional aguda (ansiedad o shock), pueden tomarse 4 gotas cada 10 o 15 minutos hasta recuperar la calma." },
+    { "pregunta": "¿Las fórmulas magistrales tienen fecha de vencimiento?", "respuestaHtml": "Sí. Al elaborarse de manera individualizada y con menor cantidad de conservantes industriales, cada preparado tiene una vida útil calculada según el principio activo y la forma galénica (generalmente entre 30 y 90 días). La fecha de caducidad siempre figura impresa en el rótulo de tu envase." }
+  ],
+  "bannerTitulo": "¿Tenés una receta médica o alguna consulta específica?",
+  "bannerTexto": "Podés enviárnosla a través de nuestro formulario online o escribirnos directamente por WhatsApp.",
+  "bannerCtaReceta": "Enviar Receta Online",
+  "bannerCtaWhatsapp": "Escribir a WhatsApp",
+  "whatsappFloatTexto": "Hola Farmacia Vignolo, quisiera hacer una consulta.",
+  "whatsappTooltip": "¿Tenés una consulta? ¡Escribinos!"
+}

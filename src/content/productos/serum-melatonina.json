@@ -1,0 +1,17 @@
+{
+  "id": "serum-melatonina",
+  "categoria": "cosmetica",
+  "titulo": "Serum Melatonina Liposomal Nocturno",
+  "subtitulo": "Antioxidante & Regenerador Celular",
+  "descripcion": "Activa las defensas antioxidantes enzimáticas endógenas mientras descansás. Repara el daño celular acumulado por el estrés ambiental y radiación, despertando una piel descansada y elástica.",
+  "activos": "Melatonina Liposomal pura, Vitamina E vegetal",
+  "presentacion": "Frasco gotero 30ml",
+  "badge": "Reparador Nocturno",
+  "badgeEstilo": "pill-terracotta",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/serum-melatonina/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/serum-melatonina/ficha.png"
+}

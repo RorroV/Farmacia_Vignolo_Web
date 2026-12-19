@@ -1,0 +1,17 @@
+{
+  "id": "gel-arnica",
+  "categoria": "dolor",
+  "titulo": "Gel Analgésico Árnica & Harpagofito",
+  "subtitulo": "Contracturas Musculares, Golpes & Artrosis",
+  "descripcion": "Fórmula desinflamante y analgésica tópica de absorción ultrarrápida. Alivia dolores de espalda, cuello, contracturas musculares, esguinces y molestias articulares con efecto refrescante.",
+  "activos": "Extracto glicólico de Árnica Montana, Harpagofito, Mentol natural",
+  "presentacion": "Pote 100g / Pomo 100ml",
+  "badge": "Alivio del Dolor",
+  "badgeEstilo": "pill-aqua",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/gel-arnica/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/gel-arnica/ficha.png"
+}

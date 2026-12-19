@@ -1,0 +1,17 @@
+{
+  "id": "serum-hialuronico",
+  "categoria": "cosmetica",
+  "titulo": "Serum Ácido Hialurónico Puro Contorno & Rostro",
+  "subtitulo": "Doble Peso Molecular & Reafirmante",
+  "descripcion": "Hidratante intensivo y antiage de alta penetración dérmica. Previene y rellena arrugas de expresión, descongestiona bolsas y ojeras, y reafirma la estructura cutánea devolviendo elasticidad y tersura natural.",
+  "activos": "Ácido Hialurónico (alto y bajo PM), Ceramidas, Colágeno, Elastina",
+  "presentacion": "Frasco gotero 30ml",
+  "badge": "Dermocosmética",
+  "badgeEstilo": "pill-terracotta",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/serum-hialuronico/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/serum-hialuronico/ficha.png"
+}

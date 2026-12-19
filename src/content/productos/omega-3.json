@@ -1,0 +1,17 @@
+{
+  "id": "omega-3",
+  "categoria": "suplementos",
+  "titulo": "Omega 3 Ácido Graso Esencial EPA/DHA",
+  "subtitulo": "Antiinflamatorio, Salud Cardíaca & Cerebral",
+  "descripcion": "Ácidos grasos poliinsaturados purificados por destilación molecular. Reducen triglicéridos, modulan la inflamación celular crónica y preservan la agilidad mental y salud cardiovascular.",
+  "activos": "Aceite de pescado salvaje purificado (EPA 180mg / DHA 120mg)",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "badge": "Cardioprotector",
+  "badgeEstilo": "pill-mustard",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/omega-3/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/omega-3/ficha.png"
+}

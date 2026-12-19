@@ -1,0 +1,17 @@
+{
+  "id": "complejo-si-liposomal",
+  "categoria": "liposomales",
+  "titulo": "Complejo SI Liposomal (Sistema Inmune Total)",
+  "subtitulo": "Vitaminas C, D, E + Zinc Liposomados",
+  "descripcion": "Fórmula integral de refuerzo inmunitario. La acción conjunta de Vitaminas C, D3, E y Zinc quelatado liposomados blinda al organismo frente a agentes infecciosos y refuerza la respuesta celular.",
+  "activos": "Vitamina C, Vitamina D3, Vitamina E y Zinc Liposomado",
+  "presentacion": "Frasco 150ml suspensión oral líquida",
+  "badge": "Liposomales",
+  "badgeEstilo": "pill-aqua",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/complejo-si-liposomal/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/complejo-si-liposomal/ficha.png"
+}

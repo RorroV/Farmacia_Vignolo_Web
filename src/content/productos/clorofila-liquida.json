@@ -1,0 +1,17 @@
+{
+  "id": "clorofila-liquida",
+  "categoria": "fitoterapia",
+  "titulo": "Clorofila Líquida Liposoluble Suplemento",
+  "subtitulo": "Desintoxicante, Digestivo & Alcalinizante",
+  "descripcion": "Purifica el organismo, alcaliniza los fluidos internos y oxigena las células. Promueve la salud digestiva, estimula la eliminación de toxinas y neutraliza olores corporales de manera natural.",
+  "activos": "Clorofilina vegetal pura hidrosoluble de alfalfa",
+  "presentacion": "Frasco 100ml / Gotas concentradas",
+  "badge": "100% Vegano",
+  "badgeEstilo": "pill-sage",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/clorofila-liquida/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/clorofila-liquida/ficha.png"
+}

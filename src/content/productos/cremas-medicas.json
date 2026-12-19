@@ -1,0 +1,17 @@
+{
+  "id": "cremas-medicas",
+  "categoria": "magistrales",
+  "titulo": "Cremas, Geles & Pomadas Dermatológicas Médicas",
+  "subtitulo": "Terapéutica Cutánea bajo Receta",
+  "descripcion": "Fórmulas dermatológicas con activos puros: tretinoína, hidroquinona, urea al 10/20/40%, corticoides tópicos, ácido glicólico y antimicrobianos en vehículos testeados hipoalergénicos.",
+  "activos": "Vehículos eudérmicos con principios activos certificados",
+  "presentacion": "Potes y pomos de 30g a 250g",
+  "badge": "Dermatología Médica",
+  "badgeEstilo": "pill-gold",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/cremas-medicas/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/cremas-medicas/ficha.png"
+}

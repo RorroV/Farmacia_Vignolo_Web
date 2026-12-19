@@ -1,0 +1,25 @@
+---
+import { Image } from 'astro:assets';
+import type { ProductoPublicado } from '../lib/catalogo';
+
+interface Props {
+  producto: ProductoPublicado;
+  pie: string;
+}
+const { producto, pie } = Astro.props;
+---
+<article class="tarjeta-inicio preparado-item" data-category={producto.categoria}>
+  <div class="tarjeta-inicio-foto">
+    <Image src={producto.imagenTarjeta} alt={producto.titulo} loading="lazy" />
+  </div>
+  <div class="tarjeta-inicio-cuerpo">
+    <h3>{producto.titulo}</h3>
+    <p class="tarjeta-sub">{producto.subtitulo}</p>
+    <p class="tarjeta-activos">{producto.activos}</p>
+    <div class="tarjeta-acciones">
+      <button type="button" class="btn-mini btn-ver-mas" data-id={producto.id} data-slide={producto.imagenFichaSrc}>Ver más</button>
+      <button type="button" class="btn-mini btn-consultar-preparado" data-nombre={producto.titulo} data-categoria={producto.badge}>Consultar</button>
+    </div>
+  </div>
+  <div class="tarjeta-pie">{pie}</div>
+</article>

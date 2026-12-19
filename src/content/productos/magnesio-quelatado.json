@@ -1,0 +1,17 @@
+{
+  "id": "magnesio-quelatado",
+  "categoria": "suplementos",
+  "titulo": "Magnesio Quelatado / Citrato Suplemento",
+  "subtitulo": "Relajación Muscular, Anti-calambres & Energía",
+  "descripcion": "Favorece la relajación muscular previniendo calambres nocturnos y contracturas. Participa en más de 300 reacciones enzimáticas, apoya el metabolismo de carbohidratos y el sistema nervioso.",
+  "activos": "Citrato y Bisglicinato de Magnesio 100% vegano",
+  "presentacion": "Frasco x 60 cápsulas vegetales",
+  "badge": "100% Vegano",
+  "badgeEstilo": "pill-mustard",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/magnesio-quelatado/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/magnesio-quelatado/ficha.png"
+}

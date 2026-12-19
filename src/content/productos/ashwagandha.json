@@ -1,0 +1,17 @@
+{
+  "id": "ashwagandha",
+  "categoria": "suplementos",
+  "titulo": "Ashwagandha KSM-66 (Anti-Estrés)",
+  "subtitulo": "Calma Cerebral, Reduce Cortisol & Fatiga",
+  "descripcion": "Adaptógeno ayurvédico estandarizado. Calma la sobreexcitación del cerebro, modula los niveles de cortisol por estrés prolongado, combate la fatiga suprarrenal y equilibra la presión arterial.",
+  "activos": "Withania somnifera extracto estandarizado al 5% withanólidos",
+  "presentacion": "Frasco x 60 cápsulas vegetales",
+  "badge": "Adaptógeno Natural",
+  "badgeEstilo": "pill-mustard",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/ashwagandha/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/ashwagandha/ficha.png"
+}

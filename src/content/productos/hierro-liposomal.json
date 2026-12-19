@@ -1,0 +1,17 @@
+{
+  "id": "hierro-liposomal",
+  "categoria": "liposomales",
+  "titulo": "Hierro Liposomal (Alta Tolerancia)",
+  "subtitulo": "Glóbulos Rojos sin Estreñimiento ni Acidez",
+  "descripcion": "Hierro microencapsulado que no entra en contacto directo con la mucosa gástrica. Corrige la anemia ferropénica y el cansancio sin provocar malestar estomacal, náuseas ni sabor metálico.",
+  "activos": "Pirofosfato Férrico Liposomal microencapsulado",
+  "presentacion": "Frasco 150ml suspensión oral líquida",
+  "badge": "Liposomales",
+  "badgeEstilo": "pill-aqua",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/hierro-liposomal/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/hierro-liposomal/ficha.png"
+}

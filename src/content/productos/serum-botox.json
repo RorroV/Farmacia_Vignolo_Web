@@ -1,0 +1,17 @@
+{
+  "id": "serum-botox",
+  "categoria": "cosmetica",
+  "titulo": "Serum Efecto Botox Antiage",
+  "subtitulo": "Péptidos Relajantes de Expresión",
+  "descripcion": "Relaja las microcontracciones musculares de expresión emulando el efecto del botox. Disminuye la profundidad de arrugas periorbitales y frontales, estimulando la síntesis fisiológica de colágeno.",
+  "activos": "Argireline, Leuphasyl, Lipomoist",
+  "presentacion": "Frasco gotero 30ml",
+  "badge": "Línea Antiage",
+  "badgeEstilo": "pill-terracotta",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/serum-botox/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/serum-botox/ficha.png"
+}

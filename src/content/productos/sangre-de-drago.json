@@ -1,0 +1,17 @@
+{
+  "id": "sangre-de-drago",
+  "categoria": "fitoterapia",
+  "titulo": "Sangre de Drago (Cicatrizante & Gastroprotector)",
+  "subtitulo": "Regenerador de Mucosa Gástrica e Intestinal",
+  "descripcion": "Resina amazónica pura con acción cicatrizante insuperable. Indicada para gastritis erosiva, úlceras gástricas, colon irritable y Helicobacter pylori, además de regenerar heridas cutáneas.",
+  "activos": "Croton lechleri resina botánica pura 100% (taspina natural)",
+  "presentacion": "Frasco gotero 30ml",
+  "badge": "100% Vegano",
+  "badgeEstilo": "pill-sage",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/sangre-de-drago/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/sangre-de-drago/ficha.png"
+}

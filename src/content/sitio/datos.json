@@ -1,0 +1,20 @@
+{
+  "nombre": "Farmacia Vignolo",
+  "slogan": "Tu farmacia preparadora",
+  "horariosBarra": "Lun-Vie: 8:00 a 12:30 hs y 16:00 a 20:00 hs | Sáb: 9:00 a 13:00 hs",
+  "direccionCorta": "Av. General Paz 4698 - Santa Fe",
+  "direccionLarga": "Av. General Paz 4698, Ciudad de Santa Fe",
+  "mapsUrl": "https://goo.gl/maps/47e7awwFLmwfggTA6",
+  "mapsEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3396.901192842436!2d-60.69315022378964!3d-31.62288340693998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b5a9ec2395fee1%3A0xf8ab340f979f3a47!2sFarmacia%20Vignolo!5e0!3m2!1ses-419!2sar!4v1700000000000!5m2!1ses-419!2sar",
+  "telefonoVisible": "(0342) 4538276",
+  "telefonoTel": "+5493424538276",
+  "whatsappVisible": "+54 9 342 443-2055",
+  "whatsappNumero": "5493424432055",
+  "email": "farmaciavignolo@gmail.com",
+  "instagram": "https://www.instagram.com/farmaciavignolo/",
+  "facebookHome": "https://www.facebook.com/FarmaciaVignolo",
+  "facebookInternas": "https://www.facebook.com/Farmacia-Vignolo-252108825503854/",
+  "matricula": "Farm. Indiana J. Vignolo • Mat. N° 32128",
+  "farmaceutica": "Farm. Indiana J. Vignolo",
+  "recetaWhatsappTexto": "Hola Farmacia Vignolo! Quiero enviar una receta médica para cotización."
+}

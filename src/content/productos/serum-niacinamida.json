@@ -1,0 +1,17 @@
+{
+  "id": "serum-niacinamida",
+  "categoria": "cosmetica",
+  "titulo": "Serum Niacinamida Seborregulador",
+  "subtitulo": "Minimiza Poros & Calma Rojeces",
+  "descripcion": "Regula la producción sebácea, desobstruye y minimiza poros dilatados. Calma rojeces e inflamación, combate brotes de acné y ayuda a uniformar el tono y textura general de la piel.",
+  "activos": "Niacinamida (Vitamina B3 al 10%), Zinc PCA",
+  "presentacion": "Frasco gotero 30ml",
+  "badge": "Piel sin Manchas",
+  "badgeEstilo": "pill-terracotta",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/serum-niacinamida/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/serum-niacinamida/ficha.png"
+}

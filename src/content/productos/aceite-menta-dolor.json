@@ -1,0 +1,17 @@
+{
+  "id": "aceite-menta-dolor",
+  "categoria": "dolor",
+  "titulo": "Aceite Esencial de Menta Tópico Anti-Cefaleas",
+  "subtitulo": "Alivio Inmediato de Jaquecas Tensionales",
+  "descripcion": "Aplicación tópica puntual en sienes, frente y nuca. Su potente efecto mentolado produce una vasoconstricción periférica que calma jaquecas por tensión y contracturas cervicales.",
+  "activos": "Mentha piperita aceite esencial destilado al vapor 100% puro",
+  "presentacion": "Roll-on / Frasco gotero 15ml",
+  "badge": "Alivio del Dolor",
+  "badgeEstilo": "pill-aqua",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/aceite-menta-dolor/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/aceite-menta-dolor/ficha.png"
+}

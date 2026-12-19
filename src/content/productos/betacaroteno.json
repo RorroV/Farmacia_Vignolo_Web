@@ -1,0 +1,17 @@
+{
+  "id": "betacaroteno",
+  "categoria": "suplementos",
+  "titulo": "Betacaroteno Natural Provitamina A",
+  "subtitulo": "Aliado de la Piel, Visión & Antioxidante",
+  "descripcion": "Poderoso antioxidante ocular y protector dérmico frente a la radiación solar. Estimula la melanina cutánea y preserva la salud de la retina y las mucosas de todo el organismo.",
+  "activos": "Betacaroteno natural extraído de microalgas Dunaliella salina",
+  "presentacion": "Frasco x 60 cápsulas",
+  "badge": "Antioxidante",
+  "badgeEstilo": "pill-mustard",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/betacaroteno/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/betacaroteno/ficha.png"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "vitamina-c-liposomal",
+  "categoria": "liposomales",
+  "titulo": "Vitamina C Liposomal (Absorción Celular Plasmática)",
+  "subtitulo": "Máxima Potencia Inmune sin Molestias Gástricas",
+  "descripcion": "Vitamina C que ingresa directamente al torrente sanguíneo a nivel celular sin acidez ni límite de saturación gástrica. Estimula el sistema inmunológico y la biosíntesis fisiológica de colágeno.",
+  "activos": "Ácido L-Ascórbico Liposomal en bicapa fosfolipídica",
+  "presentacion": "Frasco 150ml suspensión oral líquida",
+  "badge": "Liposomales",
+  "badgeEstilo": "pill-aqua",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/vitamina-c-liposomal/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/vitamina-c-liposomal/ficha.png"
+}

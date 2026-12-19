@@ -1,0 +1,17 @@
+{
+  "id": "capsulas-equinacea-vitc",
+  "categoria": "fitoterapia",
+  "titulo": "Cápsulas de Equinácea + Vitamina C",
+  "subtitulo": "Defensa Inmune Celular Reforzada",
+  "descripcion": "Doble acción protectora en cápsulas vegetales. Estimula los glóbulos blancos y la resistencia de las mucosas frente a infecciones virales invernales y cambios de temperatura.",
+  "activos": "Extracto de Equinácea 350mg + Vitamina C pura 500mg",
+  "presentacion": "Frasco x 60 cápsulas vegetales",
+  "badge": "100% Vegano",
+  "badgeEstilo": "pill-sage",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/capsulas-equinacea-vitc/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/capsulas-equinacea-vitc/ficha.png"
+}

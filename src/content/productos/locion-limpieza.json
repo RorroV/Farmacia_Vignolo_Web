@@ -1,0 +1,17 @@
+{
+  "id": "locion-limpieza",
+  "categoria": "cosmetica",
+  "titulo": "Loción de Limpieza Facial Sin Enjuague",
+  "subtitulo": "Extractos Botánicos & Agua Termal",
+  "descripcion": "Limpia y desmaquilla respetando la flora y el manto hidrolipídico. Deja el rostro fresco, purificado y tonificado sin sensación de tirantez ni necesidad de enjuagar con agua calcárea.",
+  "activos": "Aloe Vera, Caléndula, Saponaria, Tomillo, Romero, Agua Termal",
+  "presentacion": "Frasco 125ml",
+  "badge": "Limpieza Facial",
+  "badgeEstilo": "pill-terracotta",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/locion-limpieza/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/locion-limpieza/ficha.png"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "emulsion-hidronutritiva",
+  "categoria": "cosmetica",
+  "titulo": "Emulsión Hidronutritiva Facial",
+  "subtitulo": "Para Pieles Secas, Normales y Mixtas",
+  "descripcion": "Nutre en profundidad restituyendo el equilibrio hídrico. Aporta suavidad inmediata, atenúa la descamación por frío o viento y recupera la luminosidad de pieles desvitalizadas.",
+  "activos": "Factores de Hidratación Natural, Aceite de Jojoba, Vitaminas A y E",
+  "presentacion": "Frasco dosificador 100ml / Pote 50g",
+  "badge": "Nutrición Facial",
+  "badgeEstilo": "pill-terracotta",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/emulsion-hidronutritiva/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/emulsion-hidronutritiva/ficha.png"
+}

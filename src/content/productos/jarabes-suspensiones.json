@@ -1,0 +1,17 @@
+{
+  "id": "jarabes-suspensiones",
+  "categoria": "magistrales",
+  "titulo": "Jarabes & Suspensiones Orales Magistrales",
+  "subtitulo": "Adaptación Pediátrica & Geriátrica",
+  "descripcion": "Soluciones líquidas preparadas a medida para pacientes con problemas de deglución, niños o ancianos. Fórmulas libres de azúcar aptas para diabéticos y saborizadas con aromas agradables.",
+  "activos": "Jarabe simple o aromatizado con fármacos prescritos",
+  "presentacion": "Frasco ámbar 120ml / 250ml con vaso dosificador",
+  "badge": "Líquidos Orales",
+  "badgeEstilo": "pill-gold",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/jarabes-suspensiones/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/jarabes-suspensiones/ficha.png"
+}

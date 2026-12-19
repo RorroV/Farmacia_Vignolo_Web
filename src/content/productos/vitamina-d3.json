@@ -1,0 +1,17 @@
+{
+  "id": "vitamina-d3",
+  "categoria": "suplementos",
+  "titulo": "Vitamina D3 Esencial (Colecalciferol)",
+  "subtitulo": "Metabolismo Óseo, Inmunidad & Músculos",
+  "descripcion": "Nutriente esencial indispensable para la absorción intestinal del calcio y la activación de las defensas inmunes. Esencial para la salud ósea, la prevención de caídas y la fuerza muscular.",
+  "activos": "Vitamina D3 (Colecalciferol) 2000 UI / 5000 UI",
+  "presentacion": "Cápsulas blandas o frasco gotero",
+  "badge": "100% Vegano",
+  "badgeEstilo": "pill-mustard",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/vitamina-d3/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/vitamina-d3/ficha.png"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "agua-de-mar",
+  "categoria": "suplementos",
+  "titulo": "Agua de Mar Isotónica & Hipertónica",
+  "subtitulo": "Bebida Hidratante, 78 Minerales & pH Alcalino",
+  "descripcion": "Agua oceánica pura microfiltrada en frío. Rehidrata y remineraliza el medio intracelular, equilibra el pH orgánico, previene calambres por golpe de calor y facilita la inmunidad celular.",
+  "activos": "Agua de mar microfiltrada con oligoelementos naturales completos",
+  "presentacion": "Botella 500ml / 1 Litro",
+  "badge": "Mineralizante",
+  "badgeEstilo": "pill-mustard",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/agua-de-mar/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/agua-de-mar/ficha.png"
+}

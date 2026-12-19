@@ -1,0 +1,17 @@
+{
+  "id": "bruma-hialuronico",
+  "categoria": "cosmetica",
+  "titulo": "Bruma de Ácido Hialurónico & Agua Termal",
+  "subtitulo": "Hidratación Instantánea & Alivio Dérmico",
+  "descripcion": "Hidratación rápida, descongestión y alivio refrescante para pieles con rosácea, tirantez o calor facial. Puede reaplicarse durante el día incluso sobre el maquillaje para calmar la reactividad dérmica.",
+  "activos": "Ácido Hialurónico, Urea, Alantoína, Agua Termal",
+  "presentacion": "Frasco pulverizador 100ml",
+  "badge": "Calmante Rosácea",
+  "badgeEstilo": "pill-terracotta",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/bruma-hialuronico/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/bruma-hialuronico/ficha.png"
+}

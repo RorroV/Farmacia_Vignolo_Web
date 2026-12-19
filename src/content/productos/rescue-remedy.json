@@ -1,0 +1,16 @@
+{
+  "id": "rescue-remedy",
+  "categoria": "flores",
+  "titulo": "Fórmula de Rescate (Rescue Remedy Dr. Bach)",
+  "subtitulo": "Para Crisis, Pánico, Angustia Aguda & Shock",
+  "descripcion": "La clásica combinación de emergencia formulada por el Dr. Edward Bach. Calma la angustia aguda, disipa el shock emocional, alivia la sensación de opresión y devuelve el equilibrio interior.",
+  "activos": "Cherry Plum, Clematis, Impatiens, Rock Rose, Star of Bethlehem",
+  "presentacion": "Frasco gotero ámbar 30ml",
+  "badge": "Terapia Floral",
+  "badgeEstilo": "pill-lilac",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/rescue-remedy/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": ""
+}

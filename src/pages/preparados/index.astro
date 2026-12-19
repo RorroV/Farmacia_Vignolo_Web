@@ -1,0 +1,70 @@
+---
+import LayoutInterna from '../../layouts/LayoutInterna.astro';
+import BarraSitio from '../../components/BarraSitio.astro';
+import NavSitio from '../../components/NavSitio.astro';
+import FooterSitio from '../../components/FooterSitio.astro';
+import WhatsAppFlotante from '../../components/WhatsAppFlotante.astro';
+import TarjetaPreparado from '../../components/TarjetaPreparado.astro';
+import ModalVerMas from '../../components/ModalVerMas.astro';
+import CatalogFilters from '../../islands/CatalogFilters.tsx';
+import VerMasModal from '../../islands/VerMasModal.tsx';
+import WhatsAppConsult from '../../islands/WhatsAppConsult.tsx';
+import MobileNav from '../../islands/MobileNav.tsx';
+import { cargarCategoriasOrdenadas, cargarPagina, cargarProductosPublicados, cargarSitio, urlWhatsapp } from '../../lib/catalogo';
+
+const sitio = await cargarSitio();
+const pagina = await cargarPagina('preparados');
+const home = await cargarPagina('home');
+const categorias = await cargarCategoriasOrdenadas();
+const productos = await cargarProductosPublicados();
+const productosModal = productos.map(({ id, titulo, subtitulo, descripcion, activos, presentacion, badge, badgeEstilo, imagenFichaSrc }) => ({
+  id, titulo, subtitulo, descripcion, activos, presentacion, badge, badgeEstilo, imagenFichaSrc,
+}));
+const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
+---
+<LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo}>
+  <BarraSitio sitio={sitio} turnoUrl={home.turnoUrl} abiertoEtiqueta={home.abiertoEtiqueta} />
+  <div class="wrap" style="padding-top:20px">
+    <NavSitio activa="preparados" turnoUrl={home.turnoUrl} turnoLabel={home.navTurno} />
+  </div>
+  <header class="page-header-d" id="contenido">
+    <div class="wrap">
+      <div class="miga"><a href="/">Inicio</a><span>/</span><span>{pagina.breadcrumb}</span></div>
+      <h1>{pagina.h1}</h1>
+      <p>{pagina.headerTexto}</p>
+    </div>
+  </header>
+  <main class="interna-main">
+    <div class="wrap">
+      <label class="sr-only" for="searchPreparados">{pagina.buscadorLabel}</label>
+      <input class="buscador-catalogo" type="search" id="searchPreparados" placeholder={pagina.buscadorPlaceholder} />
+      <div class="filtros">
+        <button class="filter-btn active" data-filter="all">{pagina.filtroTodos}</button>
+        {categorias.map((categoria) => (
+          <button class="filter-btn" data-filter={categoria.slug}>{categoria.nombreFiltroPreparados}</button>
+        ))}
+      </div>
+      <div class="grid-catalogo" id="preparadosGrid">
+        {productos.map((producto) => <TarjetaPreparado producto={producto} />)}
+      </div>
+      <div id="noResultsMsg" class="vacio is-hidden">
+        <h2>{pagina.sinResultadosTitulo}</h2>
+        <p>{pagina.sinResultadosTexto}</p>
+        <a class="btn-wa" href={`https://wa.me/${sitio.whatsappNumero}?text=${encodeURIComponent(pagina.sinResultadosWhatsapp)}`} target="_blank" rel="noopener noreferrer">{pagina.sinResultadosCta}</a>
+      </div>
+      <div class="banner-receta">
+        <h2>{pagina.bannerTitulo}</h2>
+        <p>{pagina.bannerTexto}</p>
+        <a class="btn-oliva" href={recetaHref} target="_blank" rel="noopener noreferrer">{pagina.bannerCta}</a>
+      </div>
+    </div>
+  </main>
+  <FooterSitio sitio={sitio} especialidades={home.footerEspecialidades} copy={home.footerCopy} aviso={home.footerAviso} sloganFooter={home.footerSlogan} />
+  <WhatsAppFlotante sitio={sitio} texto={pagina.whatsappFloatTexto} tooltip={pagina.whatsappTooltip} />
+  <ModalVerMas />
+  <CatalogFilters client:load />
+  <VerMasModal client:load productos={productosModal} whatsappNumero={sitio.whatsappNumero} />
+  <WhatsAppConsult client:load whatsappNumero={sitio.whatsappNumero} />
+  <MobileNav client:load />
+  <script src="../../scripts/sitio.ts"></script>
+</LayoutInterna>

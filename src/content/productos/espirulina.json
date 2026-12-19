@@ -1,0 +1,17 @@
+{
+  "id": "espirulina",
+  "categoria": "suplementos",
+  "titulo": "Espirulina Alga Superalimento Celular",
+  "subtitulo": "Aminoácidos Esenciales, Hierro & Vitalidad",
+  "descripcion": "Microalga rica en clorofila, proteínas vegetales completas y micronutrientes. Combate el cansancio y la fatiga mental, promueve la recuperación celular y apoya planes nutricionales.",
+  "activos": "Arthrospira platensis 100% pura certificada",
+  "presentacion": "Frasco x 60 cápsulas vegetales",
+  "badge": "100% Vegano",
+  "badgeEstilo": "pill-mustard",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/espirulina/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/espirulina/ficha.png"
+}

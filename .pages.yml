@@ -1,0 +1,167 @@
+media:
+  - name: productos
+    label: Fotos de productos
+    input: src/assets/productos
+    output: /src/assets/productos
+    categories: [image]
+  - name: paginas
+    label: Fotos de páginas
+    input: src/assets/paginas
+    output: /src/assets/paginas
+    categories: [image]
+  - name: marca
+    label: Logos
+    input: src/assets/marca
+    output: /src/assets/marca
+    categories: [image]
+
+content:
+  - name: productos
+    label: Productos
+    type: collection
+    path: src/content/productos
+    filename: "{id}.json"
+    fields:
+      - name: id
+        type: string
+        required: true
+      - name: categoria
+        type: reference
+        required: true
+        options:
+          collection: categorias
+      - name: titulo
+        type: string
+        required: true
+      - name: subtitulo
+        type: string
+      - name: descripcion
+        type: text
+        required: true
+      - name: activos
+        type: text
+      - name: presentacion
+        type: string
+      - name: badge
+        type: string
+      - name: badgeEstilo
+        type: string
+      - name: destacado
+        type: boolean
+      - name: publicado
+        type: boolean
+      - name: imagenTarjeta
+        type: image
+        required: true
+        options:
+          media: productos
+      - name: imagenFicha
+        type: image
+        options:
+          media: productos
+      - name: seoTitulo
+        type: string
+      - name: seoDescripcion
+        type: text
+
+  - name: categorias
+    label: Categorías
+    type: collection
+    path: src/content/categorias
+    fields:
+      - name: slug
+        type: string
+        required: true
+      - name: nombreBurbuja
+        type: string
+        required: true
+      - name: nombreFiltroHome
+        type: string
+        required: true
+      - name: nombreFiltroPreparados
+        type: string
+        required: true
+      - name: nombreMenu
+        type: string
+      - name: icono
+        type: string
+      - name: orden
+        type: number
+        required: true
+
+  - name: articulos
+    label: Artículos
+    type: collection
+    path: src/content/articulos
+    fields:
+      - name: id
+        type: string
+        required: true
+      - name: titulo
+        type: string
+        required: true
+      - name: descripcion
+        type: text
+        required: true
+      - name: imagen
+        type: image
+        options:
+          media: paginas
+      - name: imagenAlt
+        type: string
+      - name: badge
+        type: string
+      - name: badgeEstilo
+        type: string
+      - name: lectura
+        type: string
+      - name: whatsappTexto
+        type: string
+      - name: orden
+        type: number
+
+  - name: sitio
+    label: Datos del sitio
+    type: file
+    path: src/content/sitio/datos.json
+    fields:
+      - name: nombre
+        type: string
+      - name: slogan
+        type: string
+      - name: horariosBarra
+        type: string
+      - name: direccionCorta
+        type: string
+      - name: direccionLarga
+        type: string
+      - name: mapsUrl
+        type: string
+      - name: telefonoVisible
+        type: string
+      - name: whatsappNumero
+        type: string
+      - name: email
+        type: string
+      - name: instagram
+        type: string
+      - name: facebookHome
+        type: string
+      - name: facebookInternas
+        type: string
+      - name: matricula
+        type: string
+
+  - name: paginas
+    label: Páginas
+    type: collection
+    path: src/content/paginas
+    fields:
+      - name: id
+        type: string
+      - name: tituloSeo
+        type: string
+      - name: descripcionSeo
+        type: text
+      - name: keywordsSeo
+        type: text

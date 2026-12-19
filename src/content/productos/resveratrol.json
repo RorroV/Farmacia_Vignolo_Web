@@ -1,0 +1,17 @@
+{
+  "id": "resveratrol",
+  "categoria": "suplementos",
+  "titulo": "Resveratrol Trans (Fuente de la Juventud)",
+  "subtitulo": "Antioxidante Celular & Salud Vascular",
+  "descripcion": "Polifenol antioxidante que protege las células frente a los radicales libres. Ayuda a inhibir el envejecimiento celular prematuro, apoya el endotelio arterial y reduce el colesterol oxidado.",
+  "activos": "Polygonum cuspidatum extracto estandarizado en trans-resveratrol",
+  "presentacion": "Frasco x 60 cápsulas vegetales",
+  "badge": "100% Vegano",
+  "badgeEstilo": "pill-mustard",
+  "destacado": false,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/resveratrol/tarjeta.JPG",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/resveratrol/ficha.png"
+}

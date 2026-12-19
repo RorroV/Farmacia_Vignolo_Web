@@ -1,0 +1,92 @@
+import { defineCollection, reference } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+const categorias = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/categorias' }),
+  schema: z.object({
+    slug: z.string(),
+    nombreBurbuja: z.string(),
+    nombreFiltroHome: z.string(),
+    nombreFiltroPreparados: z.string(),
+    nombreMenu: z.string().nullable(),
+    icono: z.string(),
+    orden: z.number().int().positive(),
+    descripcion: z.string().optional(),
+  }),
+});
+
+const productos = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/productos' }),
+  schema: ({ image }) =>
+    z.object({
+      id: z.string(),
+      categoria: reference('categorias'),
+      titulo: z.string(),
+      subtitulo: z.string(),
+      descripcion: z.string(),
+      activos: z.string(),
+      presentacion: z.string(),
+      badge: z.string(),
+      badgeEstilo: z.string(),
+      destacado: z.boolean(),
+      publicado: z.boolean(),
+      imagenTarjeta: image(),
+      imagenFicha: image().optional(),
+      seoTitulo: z.string(),
+      seoDescripcion: z.string(),
+    }),
+});
+
+const paginas = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/paginas' }),
+  schema: z.object({
+    id: z.string(),
+    tituloSeo: z.string(),
+    descripcionSeo: z.string(),
+    keywordsSeo: z.string(),
+  }).catchall(z.any()),
+});
+
+const articulos = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/articulos' }),
+  schema: ({ image }) =>
+    z.object({
+      id: z.string(),
+      titulo: z.string(),
+      descripcion: z.string(),
+      imagen: image(),
+      imagenAlt: z.string(),
+      badge: z.string(),
+      badgeEstilo: z.string(),
+      lectura: z.string(),
+      whatsappTexto: z.string(),
+      orden: z.number().int().positive(),
+    }),
+});
+
+const sitio = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/sitio' }),
+  schema: z.object({
+    nombre: z.string(),
+    slogan: z.string(),
+    horariosBarra: z.string(),
+    direccionCorta: z.string(),
+    direccionLarga: z.string(),
+    mapsUrl: z.string(),
+    mapsEmbed: z.string(),
+    telefonoVisible: z.string(),
+    telefonoTel: z.string(),
+    whatsappVisible: z.string(),
+    whatsappNumero: z.string(),
+    email: z.string(),
+    instagram: z.string(),
+    facebookHome: z.string(),
+    facebookInternas: z.string(),
+    matricula: z.string(),
+    farmaceutica: z.string(),
+    recetaWhatsappTexto: z.string(),
+  }),
+});
+
+export const collections = { categorias, productos, paginas, articulos, sitio };

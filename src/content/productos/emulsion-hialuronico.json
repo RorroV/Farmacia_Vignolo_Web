@@ -1,0 +1,17 @@
+{
+  "id": "emulsion-hialuronico",
+  "categoria": "cosmetica",
+  "titulo": "Emulsión con Ácido Hialurónico Reconstituyente",
+  "subtitulo": "Rellena Arrugas & Fortalece Barrera",
+  "descripcion": "Humectación profunda y prolongada en base sedosa. Fortalece la barrera lipídica epidérmica, reconstituye el tejido y suaviza arrugas de expresión dejando un acabado aterciopelado no oleoso.",
+  "activos": "Ácido Hialurónico, Emolientes eudérmicos, Vitamina E",
+  "presentacion": "Pote 50g",
+  "badge": "Hidratación Profunda",
+  "badgeEstilo": "pill-terracotta",
+  "destacado": true,
+  "publicado": true,
+  "imagenTarjeta": "../../assets/productos/emulsion-hialuronico/tarjeta.jpg",
+  "seoTitulo": "",
+  "seoDescripcion": "",
+  "imagenFicha": "../../assets/productos/emulsion-hialuronico/ficha.png"
+}

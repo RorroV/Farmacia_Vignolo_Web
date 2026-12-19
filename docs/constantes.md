@@ -11,7 +11,7 @@ Valores actuales:
 | Clave | Valor |
 | --- | --- |
 | `nombre` | Farmacia Vignolo |
-| `slogan` | Tu farmacia preparadora |
+| `slogan` | La solución magistral |
 | `zonaHoraria` | `America/Argentina/Buenos_Aires` |
 | `horarios.lunes` a `viernes` | 08:00–12:30 y 16:00–20:00 |
 | `horarios.sabado` | 09:00–13:00 |
@@ -99,15 +99,17 @@ Si no hay texto, queda `https://wa.me/<whatsappNumero>`.
 
 ### Farmacias de turno
 
-`turnoUrl` de `datos.json` es la portada de COLFAR. En el build, `src/lib/turno.ts` busca ahí el enlace con `Turnos` o `Afiche` y esa URL queda en los botones. El `Map` en memoria dura solo el proceso de Node. El rebuild del día 1 y del día 3 está en `.github/workflows/rebuild-turno.yml`. El detalle está en [farmacias-de-turno.md](farmacias-de-turno.md).
+`turnoUrl` de `datos.json` es la portada de COLFAR. En el build, `src/lib/turno.ts` busca ahí el enlace con `Turnos` o `Afiche` y esa URL queda en los botones. El `Map` en memoria dura solo el proceso de Node. El rebuild de los días 1, 3, 8 y 15 está en `.github/workflows/rebuild-turno.yml`. El detalle está en [farmacias-de-turno.md](farmacias-de-turno.md).
 
 ### Astro
 
 `astro.config.mjs`:
 
+- `site: 'https://farmaciavignolo.com'`
 - `output: 'static'`
 - `trailingSlash: 'always'`
 - redirecciones de las URL `.html` viejas
+- sitemap, sin las copias `.html`
 
 ### Importador
 
@@ -139,10 +141,11 @@ Si no hay texto, queda `https://wa.me/<whatsappNumero>`.
 | `--max` | `1360px` |
 | `--font-display` | Cinzel, Cinzel Decorative, Playfair Display |
 | `--font-serif` | Playfair Display |
-| `--font-body` / `--font-sans` | Plus Jakarta Sans |
+| `--font-body` | Alegreya |
+| `--font-sans` | Plus Jakarta Sans |
 | `--transicion` | `all 0.3s cubic-bezier(0.16, 1, 0.3, 1)` |
 
-Las fuentes se cargan desde Google Fonts en `LayoutHome.astro` y `LayoutInterna.astro`.
+Las fuentes se descargan en el build con la API de fuentes de Astro y se sirven desde el mismo sitio.
 
 ## 5. Identificadores de listas de la home
 

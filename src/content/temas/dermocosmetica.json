@@ -1,0 +1,53 @@
+{
+  "id": "dermocosmetica",
+  "slug": "dermocosmetica",
+  "orden": 6,
+  "tituloSeo": "Dermocosmética en Santa Fe | Farmacia Vignolo",
+  "descripcionSeo": "Dermocosmética en Farmacia Vignolo, Santa Fe. Sérums de DMAE, vitamina E, retinol, vitamina C, contorno de ojos, ácido hialurónico, limpieza y cremas.",
+  "keywordsSeo": "dermocosmética Santa Fe, dermocosmética, sérum DMAE, ácido hialurónico, retinol, Farmacia Vignolo",
+  "breadcrumb": "Dermocosmética",
+  "h1": "Dermocosmética en Santa Fe",
+  "headerTexto": "En el laboratorio preparamos sérums, geles y cremas: DMAE, vitamina E, retinol, vitamina C, ácido hialurónico, contorno de ojos, limpieza e hidratación.",
+  "imagen": "../../assets/paginas/linea-cosmetica.jpg",
+  "imagenAlt": "Productos de la línea cosmética con etiqueta Farmacia Vignolo",
+  "secciones": [
+    {
+      "titulo": "Lo que sale del laboratorio",
+      "parrafos": [
+        "La dermocosmética de la casa se elabora acá, con la etiqueta de Farmacia Vignolo. Hay sérums, emulsiones, geles y cremas para el rostro. Algunas fórmulas ya están en el catálogo. Otras se pueden pedir o ajustar si hace falta otra textura.",
+        "Se preparan el sérum de DMAE, el de vitamina E, el de retinol, el de vitamina C y el de ácido hialurónico para contorno de ojos y rostro. También el ácido hialurónico en emulgel, el gel de limpieza, la crema hidronutritiva y la crema de ácido mandélico."
+      ]
+    },
+    {
+      "titulo": "Sérums y contorno",
+      "parrafos": [
+        "El DMAE entra en fórmulas de firmeza. El retinol se usa para renovar la piel: conviene empezar de a poco, de noche, y con cuidado si la piel es sensible. La vitamina C se pide cuando se busca más luminosidad. La vitamina E entra en fórmulas antioxidantes.",
+        "El contorno de ojos con ácido hialurónico se usa en poca cantidad, sobre una zona fina. Si hay ardor, se suspende y se consulta. El emulgel de ácido hialurónico es más liviano que una crema, para quien busca hidratación sin tanto cuerpo."
+      ]
+    },
+    {
+      "titulo": "Limpieza, hidronutrición y mandélico",
+      "parrafos": [
+        "El gel de limpieza es el paso de higiene. La crema hidronutritiva se usa cuando la piel pide agua y lípidos a la vez. La crema de ácido mandélico renueva de forma más suave que otros ácidos; igual hay que respetar la frecuencia y usar protector solar de día.",
+        "En el catálogo también hay niacinamida, arbutina, melatonina, coenzima Q10, brumas y emulsiones. Si no encontrás una fórmula, se puede preguntar si el laboratorio la puede preparar."
+      ]
+    }
+  ],
+  "listaTitulo": "Preparados de dermocosmética",
+  "lista": [
+    "Sérum de DMAE",
+    "Sérum de vitamina E",
+    "Sérum de retinol",
+    "Sérum de vitamina C",
+    "Ácido hialurónico para contorno de ojos y rostro",
+    "Ácido hialurónico en emulgel",
+    "Gel de limpieza",
+    "Crema hidronutritiva",
+    "Crema de ácido mandélico",
+    "Otras fórmulas del laboratorio"
+  ],
+  "catalogoHref": "/preparados/?cat=cosmetica",
+  "catalogoCta": "Ver dermocosmética en el catálogo",
+  "aviso": "Si la piel está irritada, lastimada o en tratamiento dermatológico, consultá antes de sumar un sérum o un ácido.",
+  "whatsappTexto": "Hola Farmacia Vignolo, quisiera consultar por un preparado de dermocosmética."
+}

@@ -4,7 +4,7 @@
 
 `astro.config.mjs` fija `output: 'static'`. El resultado de `astro build` es una carpeta `dist/` con HTML, CSS, JS e imágenes. Cualquier hosting de archivos estáticos puede servirla.
 
-En producción no corre Node, Astro ni React en un servidor propio. React solo llega al navegador como JavaScript de las islas.
+En producción no corre Node ni Astro en un servidor propio. El navegador recibe HTML, CSS, imágenes y scripts chicos de interacción.
 
 ```
 Contenido y código
@@ -22,9 +22,13 @@ Contenido y código
 ## Qué entra en `dist/`
 
 - `index.html`, `preparados/index.html`, `laboratorio/index.html`, `historia/index.html`, `articulos/index.html`
+- Una ficha por preparado publicado, por ejemplo `preparados/serum-hialuronico/index.html`
+- Las páginas temáticas
 - Copias de las redirecciones viejas (`Preparados.html/`, etc.)
 - `_astro/` con CSS, JS e imágenes optimizadas
-- Archivos de `public/`: `logo.png`, `img/`, `_redirects`
+- Archivos de `public/`: `logo.png`, `favicon.png`, `img/`, `_redirects`, `robots.txt`
+- `sitemap-index.xml` y `sitemap-0.xml`, armados en el build con `https://farmaciavignolo.com`
+- Fuentes autoalojadas que Astro descarga en el build
 
 `.gitignore` deja fuera `dist/`, `node_modules/` y `.astro/`. El hosting tiene que construir o recibir `dist/` en cada publicación.
 
@@ -33,7 +37,7 @@ Contenido y código
 - Remoto: `https://github.com/RorroV/Farmacia_Vignolo_Web.git`
 - Rama de trabajo: `master`
 
-Hay un workflow de GitHub Actions, `.github/workflows/rebuild-turno.yml`, que reconstruye el sitio el día 1 y el día 3 de cada mes para actualizar el afiche de farmacias de turno. No hay `wrangler.toml`, ni configuración de Netlify o Vercel. El deploy concreto depende del hosting que se conecte a `master`.
+Hay un workflow de GitHub Actions, `.github/workflows/rebuild-turno.yml`, que reconstruye el sitio los días 1, 3, 8 y 15 de cada mes para actualizar el afiche de farmacias de turno. No hay `wrangler.toml`, ni configuración de Netlify o Vercel. El deploy concreto depende del hosting que se conecte a `master`.
 
 ## Encaje con un hosting estático
 
@@ -66,7 +70,7 @@ Astro ya genera esas redirecciones en el build. El archivo de `public/` cubre ho
 | Navegador | Filtros del catálogo, modal de ficha, menú móvil |
 | Navegador | Los botones de WhatsApp y de turno son enlaces normales |
 
-Los botones de farmacias de turno abren la URL del PDF que el build encontró en COLFAR. El día 1 y el día 3 el workflow vuelve a construir para tomar el afiche nuevo. Ver [farmacias-de-turno.md](farmacias-de-turno.md).
+Los botones de farmacias de turno abren la URL del PDF que el build encontró en COLFAR. Los días 1, 3, 8 y 15 el workflow vuelve a construir para tomar el afiche nuevo. Ver [farmacias-de-turno.md](farmacias-de-turno.md).
 
 El estado abierto/cerrado sí cambia solo, porque el sitio es estático y ese cálculo vive en el cliente. Cada 60 segundos `src/scripts/sitio.ts` vuelve a evaluar el horario.
 

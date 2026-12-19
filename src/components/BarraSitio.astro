@@ -26,7 +26,7 @@ const configHorario = JSON.stringify({
 ---
 <div class="barra-sitio">
   <div class="barra-sitio-inner">
-    <span class="barra-estado" data-estado-farmacia>
+    <span class="barra-estado" data-estado-farmacia aria-live="polite">
       <span class="barra-punto" aria-hidden="true"></span>
       <span class="barra-icono-cerrado" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -44,7 +44,7 @@ const configHorario = JSON.stringify({
       <a href="/#contacto">{sitio.direccionCorta}</a>
       <a href={`tel:${sitio.telefonoTel}`}>{sitio.telefonoVisible}</a>
     </span>
-    <a class="barra-turno-mobile" href={aficheUrl} data-farmacias-turno target="_blank" rel="noopener noreferrer">De turno ↗</a>
+    <a class="barra-turno-mobile" href={aficheUrl} data-farmacias-turno target="_blank" rel="noopener noreferrer">De turno ↗<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
   </div>
 </div>
 <script type="application/json" id="horario-config" set:html={configHorario} />

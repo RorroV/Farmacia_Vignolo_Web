@@ -1,6 +1,8 @@
 ---
 import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
 import logoPositivo from '../assets/marca/logo-positivo.png';
+import NuevaPestana from './NuevaPestana.astro';
 import { urlWhatsapp } from '../lib/catalogo';
 
 interface Props {
@@ -24,12 +26,13 @@ interface Props {
 }
 const { sitio, especialidades, copy, aviso, sloganFooter } = Astro.props;
 const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
+const temas = (await getCollection('temas')).sort((a, b) => a.data.orden - b.data.orden);
 ---
 <footer class="footer-d">
   <div class="footer-d-inner">
     <div class="footer-grid">
       <div class="footer-col">
-        <Image src={logoPositivo} alt="Farmacia Vignolo" class="footer-logo" />
+        <Image src={logoPositivo} alt="Farmacia Vignolo" class="footer-logo" width={256} height={256} loading="lazy" />
         <p class="footer-brand-title">Farmacia Vignolo</p>
         <p class="footer-tagline-text">{sloganFooter}</p>
         <p class="footer-tecnica">
@@ -38,13 +41,13 @@ const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
         </p>
         <p class="footer-matricula">{sitio.matricula}</p>
         <div class="social-links-footer">
-          <a href={urlWhatsapp(sitio.whatsappNumero)} target="_blank" rel="noopener noreferrer" class="social-btn-footer" title="WhatsApp" aria-label="WhatsApp">
+          <a href={urlWhatsapp(sitio.whatsappNumero)} target="_blank" rel="noopener noreferrer" class="social-btn-footer" title="WhatsApp" aria-label="WhatsApp, se abre en una pestaña nueva">
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.15 6.4 2.15 11.83c0 1.74.46 3.44 1.34 4.94L2 22l5.39-1.41a10 10 0 0 0 4.65 1.18h.01c5.46 0 9.89-4.4 9.89-9.83C21.94 6.4 17.5 2 12.04 2zm5.76 13.99c-.24.68-1.4 1.25-1.94 1.33-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.26-4.79-4.2-4.93-4.39-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.57-.36.76-.36h.55c.17 0 .41-.07.64.49.24.58.81 2 .88 2.14.07.15.12.32.02.51-.1.2-.14.32-.28.49-.14.17-.3.38-.42.51-.14.14-.29.29-.12.56.16.28.73 1.2 1.56 1.95 1.08.96 1.98 1.26 2.26 1.4.28.14.44.12.6-.07.17-.2.7-.81.89-1.09.19-.28.37-.23.63-.14.26.1 1.64.77 1.92.91.28.14.47.21.54.33.07.12.07.68-.17 1.36z"/></svg>
           </a>
-          <a href={sitio.instagram} target="_blank" rel="noopener noreferrer" class="social-btn-footer" title="Instagram" aria-label="Instagram">
+          <a href={sitio.instagram} target="_blank" rel="noopener noreferrer" class="social-btn-footer" title="Instagram" aria-label="Instagram, se abre en una pestaña nueva">
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm5 4.5A4.5 4.5 0 1 0 16.5 12 4.5 4.5 0 0 0 12 7.5zm0 7.4A2.9 2.9 0 1 1 14.9 12 2.9 2.9 0 0 1 12 14.9zM17.7 6.3a1 1 0 1 0 1 1 1 1 0 0 0-1-1z"/></svg>
           </a>
-          <a href={sitio.facebookHome} target="_blank" rel="noopener noreferrer" class="social-btn-footer" title="Facebook" aria-label="Facebook">
+          <a href={sitio.facebookHome} target="_blank" rel="noopener noreferrer" class="social-btn-footer" title="Facebook" aria-label="Facebook, se abre en una pestaña nueva">
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"/></svg>
           </a>
         </div>
@@ -69,7 +72,25 @@ const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
           <li><a href="/laboratorio/"><svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg> Laboratorio</a></li>
           <li><a href="/historia/"><svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg> Historia</a></li>
           <li><a href="/articulos/"><svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg> Preguntas</a></li>
-          <li><a href={recetaHref} target="_blank" rel="noopener noreferrer"><svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg> Enviar receta</a></li>
+          <li>
+            <details class="footer-temas">
+              <summary>
+                <svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg>
+                Temas
+              </summary>
+              <ul>
+                {temas.map((tema) => (
+                  <li>
+                    <a href={`/${tema.data.slug}/`}>
+                      <svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg>
+                      {tema.data.breadcrumb}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          </li>
+          <li><a href={recetaHref} target="_blank" rel="noopener noreferrer"><svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg> Enviar receta<NuevaPestana /></a></li>
           <li><a href="/#contacto"><svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg> Contacto</a></li>
         </ul>
       </nav>
@@ -86,7 +107,7 @@ const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
           </li>
           <li>
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.15 6.4 2.15 11.83c0 1.74.46 3.44 1.34 4.94L2 22l5.39-1.41a10 10 0 0 0 4.65 1.18h.01c5.46 0 9.89-4.4 9.89-9.83C21.94 6.4 17.5 2 12.04 2zm5.76 13.99c-.24.68-1.4 1.25-1.94 1.33-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.26-4.79-4.2-4.93-4.39-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.57-.36.76-.36h.55c.17 0 .41-.07.64.49.24.58.81 2 .88 2.14.07.15.12.32.02.51-.1.2-.14.32-.28.49-.14.17-.3.38-.42.51-.14.14-.29.29-.12.56.16.28.73 1.2 1.56 1.95 1.08.96 1.98 1.26 2.26 1.4.28.14.44.12.6-.07.17-.2.7-.81.89-1.09.19-.28.37-.23.63-.14.26.1 1.64.77 1.92.91.28.14.47.21.54.33.07.12.07.68-.17 1.36z"/></svg>
-            <a href={urlWhatsapp(sitio.whatsappNumero)}>{sitio.whatsappVisible}</a>
+            <a href={urlWhatsapp(sitio.whatsappNumero)} target="_blank" rel="noopener noreferrer">{sitio.whatsappVisible}<NuevaPestana /></a>
           </li>
           <li>
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5L4 8V6l8 5 8-5v2z"/></svg>

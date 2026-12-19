@@ -1,0 +1,20 @@
+---
+interface Props {
+  actual: string;
+  padres?: { href: string; texto: string }[];
+}
+const { actual, padres = [] } = Astro.props;
+---
+<nav class="miga" aria-label="Miga de pan">
+  <ol>
+    <li><a href="/">Inicio</a></li>
+    {padres.map((padre) => (
+      <>
+        <li aria-hidden="true">/</li>
+        <li><a href={padre.href}>{padre.texto}</a></li>
+      </>
+    ))}
+    <li aria-hidden="true">/</li>
+    <li><span aria-current="page">{actual}</span></li>
+  </ol>
+</nav>

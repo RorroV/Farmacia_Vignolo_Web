@@ -89,6 +89,48 @@ content:
         type: number
         required: true
 
+  - name: temas
+    label: Páginas temáticas
+    type: collection
+    path: src/content/temas
+    fields:
+      - name: id
+        type: string
+        required: true
+      - name: slug
+        type: string
+        required: true
+      - name: orden
+        type: number
+      - name: tituloSeo
+        type: string
+      - name: descripcionSeo
+        type: text
+      - name: keywordsSeo
+        type: text
+      - name: breadcrumb
+        type: string
+      - name: h1
+        type: string
+      - name: headerTexto
+        type: text
+      - name: imagen
+        type: image
+        options:
+          media: paginas
+      - name: imagenAlt
+        type: string
+      - name: listaTitulo
+        type: string
+      - name: catalogoHref
+        type: string
+      - name: catalogoCta
+        type: string
+      - name: aviso
+        type: text
+      - name: whatsappTexto
+        type: text
+
   - name: articulos
     label: Artículos
     type: collection

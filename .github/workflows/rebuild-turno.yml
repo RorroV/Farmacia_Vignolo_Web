@@ -2,8 +2,8 @@ name: Rebuild mensual de farmacias de turno
 
 on:
   schedule:
-    # 08:00 en Argentina (UTC-3), el día 1 y el día 3 de cada mes.
-    - cron: '0 11 1,3 * *'
+    # 08:00 en Argentina (UTC-3), los días 1, 3, 8 y 15 de cada mes.
+    - cron: '0 11 1,3,8,15 * *'
   workflow_dispatch:
 
 permissions:

@@ -1,0 +1,55 @@
+{
+  "id": "medicina-ortomolecular",
+  "slug": "medicina-ortomolecular",
+  "orden": 1,
+  "tituloSeo": "Medicina ortomolecular en Santa Fe | Farmacia Vignolo",
+  "descripcionSeo": "Medicina ortomolecular en Farmacia Vignolo, Santa Fe. Preparados magistrales con testosterona, óvulos, extractos naturales en cápsulas, cimicífuga, salvia y alcachofa.",
+  "keywordsSeo": "medicina ortomolecular Santa Fe, medicina ortomolecular, farmacia magistral Santa Fe, extractos naturales en cápsulas, Farmacia Vignolo",
+  "breadcrumb": "Medicina ortomolecular",
+  "h1": "Medicina ortomolecular en Santa Fe",
+  "headerTexto": "En el laboratorio preparamos fórmulas de medicina ortomolecular: testosterona con receta, óvulos, extractos en cápsulas y combinaciones de plantas.",
+  "imagen": "../../assets/paginas/lab.jpg",
+  "imagenAlt": "Mesada del laboratorio de Farmacia Vignolo",
+  "secciones": [
+    {
+      "titulo": "En el mostrador",
+      "parrafos": [
+        "La medicina ortomolecular usa sustancias que el cuerpo ya conoce: vitaminas, minerales, aminoácidos, hormonas o extractos. En una farmacia preparadora, la dosis y la forma se arman para esa persona. Muchas de esas fórmulas no vienen hechas de fábrica.",
+        "Si traés la receta, la leemos y te decimos si se puede elaborar, en cuánto tiempo y a qué precio."
+      ]
+    },
+    {
+      "titulo": "Lo que más se pide",
+      "parrafos": [
+        "Entre los pedidos frecuentes están las fórmulas con testosterona, los óvulos de ginseng y regaliz, la cimicífuga con salvia, la alcachofa y los extractos naturales en cápsulas.",
+        "La testosterona y otras hormonas se preparan con receta. Los extractos se piden según para qué se van a usar y en qué forma: cápsula, óvulo u otra presentación."
+      ]
+    },
+    {
+      "titulo": "Cápsulas, óvulos y extractos",
+      "parrafos": [
+        "Las cápsulas sirven cuando hay que tomar una dosis pareja todos los días. Los óvulos se usan cuando la vía indicada es vaginal, como en las fórmulas de ginseng y regaliz. La alcachofa suele pedirse sola o combinada, en extracto o en cápsulas.",
+        "Cada frasco sale con la composición, el lote y la fecha."
+      ]
+    },
+    {
+      "titulo": "Para encargar",
+      "parrafos": [
+        "Podés venir a Av. General Paz 4698, en La Redonda, o mandar la receta por WhatsApp. Si todavía no está escrita, contanos qué te indicaron y vemos el paso siguiente. La preparación no reemplaza la consulta médica."
+      ]
+    }
+  ],
+  "listaTitulo": "Lo que preparamos en esta línea",
+  "lista": [
+    "Fórmulas magistrales con testosterona, con receta",
+    "Óvulos de ginseng y regaliz",
+    "Cimicífuga y salvia",
+    "Alcachofa",
+    "Extractos naturales en cápsulas",
+    "Otras asociaciones magistrales según indicación profesional"
+  ],
+  "catalogoHref": "/preparados/?cat=magistrales",
+  "catalogoCta": "Ver recetas magistrales",
+  "aviso": "Estos preparados se usan según indicación profesional. Ante cualquier duda, consultá a tu médica, médico o farmacéutica.",
+  "whatsappTexto": "Hola Farmacia Vignolo, quisiera consultar por un preparado de medicina ortomolecular."
+}

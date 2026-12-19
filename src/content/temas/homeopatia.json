@@ -1,0 +1,48 @@
+{
+  "id": "homeopatia",
+  "slug": "homeopatia",
+  "orden": 5,
+  "tituloSeo": "Homeopatía en Santa Fe | Farmacia Vignolo",
+  "descripcionSeo": "Homeopatía en Farmacia Vignolo, Santa Fe. Se prepara homeopatía completa: glóbulos, gotas y complejos, según la indicación.",
+  "keywordsSeo": "homeopatía Santa Fe, homeopatía, glóbulos homeopáticos, farmacia magistral Santa Fe, Farmacia Vignolo",
+  "breadcrumb": "Homeopatía",
+  "h1": "Homeopatía en Santa Fe",
+  "headerTexto": "Preparamos homeopatía: glóbulos, gotas y complejos, también los que no están armados de antemano en el catálogo.",
+  "imagen": "../../assets/paginas/mortero.jpg",
+  "imagenAlt": "Morteros de porcelana y vidrio del laboratorio",
+  "secciones": [
+    {
+      "titulo": "Receta, nombre y potencia",
+      "parrafos": [
+        "La homeopatía se trabaja con medicamentos diluidos y dinamizados, en glóbulos o en gotas. En la farmacia no hace falta limitarse a lo que ya viene envasado: se puede preparar el medicamento indicado, en la potencia y la forma pedidas.",
+        "Si traés la receta, o el nombre y la potencia, se revisa y se elabora. Si el pedido es un complejo para una consulta frecuente, también se puede orientar en el mostrador."
+      ]
+    },
+    {
+      "titulo": "Glóbulos, gotas y complejos",
+      "parrafos": [
+        "Los glóbulos son la forma más conocida. Las gotas se usan cuando se indica esa presentación. Los complejos juntan varios componentes en una misma fórmula, como los que se consultan por cambios de estación o rinitis.",
+        "El laboratorio tiene un sector aparte para homeopatía, separado de otras preparaciones. Cada frasco sale rotulado."
+      ]
+    },
+    {
+      "titulo": "Cómo encargar",
+      "parrafos": [
+        "Podés venir a Av. General Paz 4698 o mandar por WhatsApp el nombre, la potencia y la forma. Si no tenés esos datos, contá qué te recomendaron y te ayudamos a completar el pedido.",
+        "Si hay fiebre alta, dolor fuerte o un cuadro que empeora, corresponde la consulta médica."
+      ]
+    }
+  ],
+  "listaTitulo": "Qué se prepara",
+  "lista": [
+    "Medicamentos homeopáticos en general",
+    "Glóbulos",
+    "Gotas",
+    "Complejos homeopáticos",
+    "Fórmulas según receta o indicación"
+  ],
+  "catalogoHref": "/preparados/?cat=homeopatia",
+  "catalogoCta": "Ver homeopatía en el catálogo",
+  "aviso": "La homeopatía se usa como complemento. No dejes un tratamiento indicado por tu médica o médico sin consultarlo.",
+  "whatsappTexto": "Hola Farmacia Vignolo, quisiera consultar por un preparado homeopático."
+}

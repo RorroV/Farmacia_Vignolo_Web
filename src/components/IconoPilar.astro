@@ -1,0 +1,23 @@
+---
+interface Props { icono: string }
+const { icono } = Astro.props;
+---
+<span class="icono-pilar" aria-hidden="true">
+  {icono.includes('clipboard') ? (
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6v3H9zM8 5H6v15h12V5h-2"></path><path d="m9 13 2 2 4-4"></path></svg>
+  ) : icono.includes('check') ? (
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7 10 17l-5-5"></path><path d="m16 7 4 4"></path></svg>
+  ) : icono.includes('balance') ? (
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 7h6L7 7zM17 7l-3 7h6l-3-7z"></path></svg>
+  ) : icono.includes('shield') ? (
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3z"></path></svg>
+  ) : icono.includes('award') ? (
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"></circle><path d="m8.5 13.5-1.5 7 5-2.5 5 2.5-1.5-7"></path></svg>
+  ) : icono.includes('heart') ? (
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z"></path></svg>
+  ) : icono.includes('fingerprint') ? (
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11a2 2 0 0 1 2 2c0 3-1 5-1 7M8 13a4 4 0 0 1 8 0c0 2-.4 4-1 6M6 12a6 6 0 0 1 12 0c0 1.5-.2 3-.6 4.5"></path></svg>
+  ) : icono.includes('leaf') ? (
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15M5 19l7-7"></path></svg>
+  ) : null}
+</span>

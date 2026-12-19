@@ -22,9 +22,9 @@ El `Map` de `turno.ts` vive solo en el proceso de Node que arma las páginas. Gu
 
 No hay `localStorage` ni service worker para este enlace. El dato que importa en producción es la URL escrita en el HTML.
 
-## Rebuild del día 1 y del día 3
+## Rebuild de los días 1, 3, 8 y 15
 
-Como el afiche cambia de mes, el HTML publicado tiene que volver a construirse. El workflow `.github/workflows/rebuild-turno.yml` corre a las 08:00 de Argentina el día 1 y el día 3 de cada mes, y también se puede lanzar a mano.
+Como el afiche cambia de mes, el HTML publicado tiene que volver a construirse. El workflow `.github/workflows/rebuild-turno.yml` corre a las 08:00 de Argentina los días 1, 3, 8 y 15 de cada mes, y también se puede lanzar a mano.
 
 En cada corrida:
 
@@ -32,7 +32,7 @@ En cada corrida:
 2. Escribe la fecha y la URL encontrada en `.github/turno-rebuild.txt`.
 3. Hace commit y push a `master`.
 
-El día 3 cubre el caso en que COLFAR publique el afiche nuevo después del día 1.
+Los días 3, 8 y 15 vuelven a buscar el afiche por si COLFAR lo publicó después del día 1, o si el enlace cambió más adelante en el mes.
 
 Ese commit dispara un build nuevo solo si hay un hosting conectado a `master` que publique en cada push. El workflow empieza a correr cuando el archivo ya está en `master`.
 

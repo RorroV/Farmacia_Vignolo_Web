@@ -1,5 +1,6 @@
 ---
 import { Image } from 'astro:assets';
+import EnlaceFicha from './EnlaceFicha.astro';
 import { urlConsultaPreparado, type ProductoPublicado } from '../lib/catalogo';
 
 interface Props {
@@ -11,17 +12,20 @@ const { producto, pie, whatsappNumero } = Astro.props;
 ---
 <article class="tarjeta-inicio preparado-item" data-category={producto.categoria}>
   <div class="tarjeta-inicio-foto">
-    <Image src={producto.imagenTarjeta} alt={producto.titulo} loading="lazy" />
+    <Image src={producto.imagenTarjeta} alt="" loading="lazy" widths={[320, 480, 640]} sizes="(max-width: 820px) 92vw, 360px" />
   </div>
   <div class="tarjeta-inicio-cuerpo">
     <h3>{producto.titulo}</h3>
     <p class="tarjeta-sub">{producto.subtitulo}</p>
     <p class="tarjeta-activos">{producto.activos}</p>
     <div class="tarjeta-acciones">
-      <button type="button" class="btn-mini btn-ver-mas" data-id={producto.id} data-slide={producto.imagenFichaSrc}>Ver más</button>
-      <a class="btn-mini" href={urlConsultaPreparado(whatsappNumero, producto.titulo, producto.badge)} target="_blank" rel="noopener noreferrer">Consultar</a>
+      <button type="button" class="btn-mini btn-ver-mas" data-id={producto.id} data-slide={producto.imagenFichaSrc} aria-label={`Ver más sobre ${producto.titulo}`}>Ver más</button>
+      <a class="btn-mini" href={urlConsultaPreparado(whatsappNumero, producto.titulo, producto.badge)} target="_blank" rel="noopener noreferrer" aria-label={`Consultar por ${producto.titulo} por WhatsApp, se abre en una pestaña nueva`}>Consultar</a>
     </div>
   </div>
-  <div class="tarjeta-pie">{pie}</div>
+  <div class="tarjeta-pie">
+    <span>{pie}</span>
+    <EnlaceFicha id={producto.id} titulo={producto.titulo} />
+  </div>
 </article>
 

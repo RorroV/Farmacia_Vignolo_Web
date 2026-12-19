@@ -1,0 +1,49 @@
+{
+  "id": "suplementos",
+  "slug": "suplementos",
+  "orden": 3,
+  "tituloSeo": "Suplementos naturales en Santa Fe | Farmacia Vignolo",
+  "descripcionSeo": "Suplementos naturales en Farmacia Vignolo, Santa Fe. Vitamina C, magnesio citrato y glicinato, aminoácidos, coenzima Q10, maca y antioxidantes, en cápsulas y polvo.",
+  "keywordsSeo": "suplementos naturales Santa Fe, magnesio citrato, magnesio glicinato, vitamina C, coenzima Q10, maca, Farmacia Vignolo",
+  "breadcrumb": "Suplementos naturales",
+  "h1": "Suplementos naturales en Santa Fe",
+  "headerTexto": "Hay suplementos en cápsulas y en polvo: vitamina C, magnesio, aminoácidos, antioxidantes, coenzima Q10 y maca.",
+  "imagen": "../../assets/paginas/melatonina-liposomal.jpg",
+  "imagenAlt": "Sérum y crema de Melatonina liposomal con etiqueta Vignolo",
+  "secciones": [
+    {
+      "titulo": "Para qué se consultan",
+      "parrafos": [
+        "Un suplemento se usa para completar la alimentación o para un objetivo puntual: energía, piel y cabello, descanso muscular o defensas. En la farmacia hay presentaciones ya armadas y también se pueden preparar cápsulas o polvos cuando hace falta otra dosis o una mezcla.",
+        "Lo que más se nombra es la vitamina C, el magnesio citrato, el magnesio glicinato, los aminoácidos para piel y cabello, la coenzima Q10, la maca y las fórmulas antioxidantes. La maca también se consulta cuando el motivo es el apetito sexual. En ese caso conviene decir qué se busca y si hay otra medicación."
+      ]
+    },
+    {
+      "titulo": "Citrato, glicinato y polvo",
+      "parrafos": [
+        "El magnesio se pide en citrato y en glicinato. El citrato es la forma más habitual. El glicinato se elige cuando se busca una sal que suele caer mejor. Los dos pueden ir en cápsulas o en polvo.",
+        "El polvo sirve cuando la dosis es alta o cuando no se quiere tragar varias cápsulas. El envase sale rotulado, con la composición y la forma de uso."
+      ]
+    },
+    {
+      "titulo": "Antes de llevarte algo",
+      "parrafos": [
+        "No hace falta llevarse todo junto. Contanos para qué lo necesitás, si ya tomás un suplemento y si hay análisis o indicación médica. Con eso se puede elegir mejor entre vitamina C, magnesio, Q10, maca u otra opción del catálogo."
+      ]
+    }
+  ],
+  "listaTitulo": "Suplementos de esta línea",
+  "lista": [
+    "Vitamina C",
+    "Magnesio citrato y magnesio glicinato, en cápsulas y polvo",
+    "Aminoácidos para piel y cabello",
+    "Antioxidantes",
+    "Coenzima Q10",
+    "Maca",
+    "Preparados consultados por apetito sexual"
+  ],
+  "catalogoHref": "/preparados/?cat=suplementos",
+  "catalogoCta": "Ver suplementos en el catálogo",
+  "aviso": "Un suplemento no reemplaza una consulta médica. Si estás embarazada, tomás medicación o tenés una enfermedad diagnosticada, preguntá antes de empezar.",
+  "whatsappTexto": "Hola Farmacia Vignolo, quisiera consultar por suplementos naturales."
+}

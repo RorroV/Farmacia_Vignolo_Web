@@ -38,11 +38,24 @@ export default function VerMasModal({ productos, whatsappNumero }: Props) {
     let focoPrevio: HTMLElement | null = null;
     const modalCerrar = modalEl.querySelector<HTMLButtonElement>('.modal-cerrar');
 
+    const focusables = () =>
+      [...modalEl.querySelectorAll<HTMLElement>('a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])')]
+        .filter((el) => !el.hasAttribute('hidden') && el.getClientRects().length > 0);
+
+    const setFondoInerte = (inerte: boolean) => {
+      [...document.body.children].forEach((nodo) => {
+        if (!(nodo instanceof HTMLElement) || nodo === modalEl || nodo.contains(modalEl)) return;
+        if (inerte) nodo.setAttribute('inert', '');
+        else nodo.removeAttribute('inert');
+      });
+    };
+
     const abrir = () => {
       focoPrevio = document.activeElement instanceof HTMLElement ? document.activeElement : null;
       modalEl.hidden = false;
       modalEl.classList.add('is-open');
       modalEl.removeAttribute('aria-hidden');
+      setFondoInerte(true);
       isBackTriggered = false;
       modalCerrar?.focus();
       try {
@@ -56,6 +69,7 @@ export default function VerMasModal({ productos, whatsappNumero }: Props) {
       modalEl.classList.remove('is-open');
       modalEl.hidden = true;
       modalEl.setAttribute('aria-hidden', 'true');
+      setFondoInerte(false);
       focoPrevio?.focus();
       focoPrevio = null;
       if (!desdePop && !isBackTriggered && history.state && history.state.modalOpen) {
@@ -104,8 +118,28 @@ export default function VerMasModal({ productos, whatsappNumero }: Props) {
     };
 
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape' && modalEl.classList.contains('is-open')) {
+      if (!modalEl.classList.contains('is-open')) return;
+      if (event.key === 'Escape') {
         cerrar(false);
+        return;
+      }
+      if (event.key !== 'Tab') return;
+      const items = focusables();
+      if (items.length === 0) return;
+      const primero = items[0];
+      const ultimo = items[items.length - 1];
+      const activo = document.activeElement;
+      if (!modalEl.contains(activo)) {
+        event.preventDefault();
+        primero.focus();
+        return;
+      }
+      if (event.shiftKey && activo === primero) {
+        event.preventDefault();
+        ultimo.focus();
+      } else if (!event.shiftKey && activo === ultimo) {
+        event.preventDefault();
+        primero.focus();
       }
     };
 

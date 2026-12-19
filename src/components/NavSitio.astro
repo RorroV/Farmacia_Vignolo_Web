@@ -1,15 +1,25 @@
 ---
+import { Image } from 'astro:assets';
+import logo from '../assets/marca/logo.png';
+import NuevaPestana from './NuevaPestana.astro';
 import { urlAficheTurnos } from '../lib/turno';
 
 interface Props {
   activa?: 'inicio' | 'preparados' | 'laboratorio' | 'historia' | 'articulos';
   turnoUrl: string;
   turnoLabel: string;
+  marca?: boolean;
 }
-const { activa, turnoUrl, turnoLabel } = Astro.props;
+const { activa, turnoUrl, turnoLabel, marca = false } = Astro.props;
 const aficheUrl = await urlAficheTurnos(turnoUrl);
 ---
-<nav class="nav-sitio" aria-label="Principal">
+<nav class:list={['nav-sitio', marca && 'nav-sitio-interna']} aria-label="Principal">
+  {marca && (
+    <a class="nav-marca" href="/">
+      <Image src={logo} alt="" width={104} height={104} />
+      <span>Farmacia Vignolo</span>
+    </a>
+  )}
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navPanel" aria-label="Abrir menú">
     <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F2B22" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h16"></path></svg>
   </button>
@@ -22,6 +32,6 @@ const aficheUrl = await urlAficheTurnos(turnoUrl);
       <a href="/articulos/" aria-current={activa === 'articulos' ? 'page' : undefined}>Preguntas</a>
       <a href="/#contacto">Contacto</a>
     </div>
-    <a class="btn-turno" href={aficheUrl} data-farmacias-turno target="_blank" rel="noopener noreferrer"><span aria-hidden="true" style="width:7px;height:7px;border-radius:50%;background:#fff"></span>{turnoLabel}</a>
+    <a class="btn-turno" href={aficheUrl} data-farmacias-turno target="_blank" rel="noopener noreferrer"><span aria-hidden="true" style="width:7px;height:7px;border-radius:50%;background:#fff"></span>{turnoLabel}<NuevaPestana /></a>
   </div>
 </nav>

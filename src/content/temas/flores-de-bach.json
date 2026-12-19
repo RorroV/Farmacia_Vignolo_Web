@@ -1,0 +1,48 @@
+{
+  "id": "flores-de-bach",
+  "slug": "flores-de-bach",
+  "orden": 4,
+  "tituloSeo": "Flores de Bach en Santa Fe | Farmacia Vignolo",
+  "descripcionSeo": "Flores de Bach en Farmacia Vignolo, Santa Fe. Se preparan todas las flores, fórmulas a medida, Rescue Remedy y también sales de Schüssler.",
+  "keywordsSeo": "flores de Bach Santa Fe, flores de Bach, sales de Schüssler, Rescue Remedy, Farmacia Vignolo",
+  "breadcrumb": "Flores de Bach",
+  "h1": "Flores de Bach en Santa Fe",
+  "headerTexto": "Preparamos todas las flores de Bach, fórmulas combinadas, la de rescate y también sales de Schüssler.",
+  "imagen": "../../assets/paginas/textura1.jpg",
+  "imagenAlt": "Textura clara de fondo",
+  "secciones": [
+    {
+      "titulo": "Para qué se usan",
+      "parrafos": [
+        "Las flores de Bach son esencias florales para estados emocionales: miedo, impaciencia, cansancio, falta de concentración o dificultad para dormir. No tratan una enfermedad del cuerpo. Se usan como acompañamiento, y se pueden consultar aunque ya haya otro tratamiento.",
+        "Se puede llevar una sola flor o una fórmula con varias, armada en la consulta. También está la fórmula de rescate, el Rescue Remedy."
+      ]
+    },
+    {
+      "titulo": "El gotero y las tomas",
+      "parrafos": [
+        "La fórmula se entrega en gotero, con las indicaciones. Para adultos y chicos, la pauta habitual es 4 gotas, cuatro veces al día, salvo que se indique otra cosa. En un momento de mucha angustia se puede consultar una toma más seguida.",
+        "Si no sabés qué flor pedir, vení al local o escribinos. Contá qué te está pasando. No hace falta conocer los nombres."
+      ]
+    },
+    {
+      "titulo": "Sales de Schüssler",
+      "parrafos": [
+        "También preparamos sales de Schüssler: sales minerales en dilución. Se pueden pedir solas o junto con una consulta de flores.",
+        "Una flor o una sal no reemplazan un tratamiento médico. Si hay un síntoma nuevo o fuerte, primero corresponde la consulta profesional."
+      ]
+    }
+  ],
+  "listaTitulo": "Qué se puede pedir",
+  "lista": [
+    "Las 38 flores de Bach",
+    "Fórmulas florales a medida",
+    "Fórmula de rescate",
+    "Fórmulas para descanso o concentración",
+    "Sales de Schüssler"
+  ],
+  "catalogoHref": "/preparados/?cat=flores",
+  "catalogoCta": "Ver flores de Bach en el catálogo",
+  "aviso": "Las flores de Bach y las sales de Schüssler no reemplazan un tratamiento médico. Ante cualquier duda, consultá a tu farmacéutica.",
+  "whatsappTexto": "Hola Farmacia Vignolo, quisiera asesoramiento sobre Flores de Bach o sales de Schüssler."
+}

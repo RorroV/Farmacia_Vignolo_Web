@@ -1,18 +1,20 @@
 <div class="modal-ficha" id="modalVerMas" role="dialog" aria-modal="true" aria-labelledby="modalVerMasTitle" hidden>
   <div class="modal-ficha-caja">
-    <button type="button" class="modal-cerrar" data-cerrar-modal aria-label="Cerrar">×</button>
+    <div class="modal-ficha-top">
+      <p id="modalVerMasBadge">Categoría</p>
+      <button type="button" class="modal-cerrar" data-cerrar-modal aria-label="Cerrar">Cerrar</button>
+    </div>
     <div class="modal-ficha-grid">
       <div id="modalSlideCol">
-        <img id="modalVerMasImg" src="" alt="Ficha Oficial" />
+        <img id="modalVerMasImg" src="" alt="" />
       </div>
-      <div>
-        <p id="modalVerMasBadge">Categoría</p>
+      <div class="modal-ficha-datos">
         <h3 id="modalVerMasTitle">Nombre del Preparado</h3>
         <p id="modalVerMasSubtitle">Subtítulo</p>
         <p id="modalVerMasDesc"></p>
         <p><strong>Principios activos:</strong> <span id="modalVerMasActives"></span></p>
         <p><strong>Presentación:</strong> <span id="modalVerMasPresentation"></span></p>
-        <a href="#" id="modalVerMasWaBtn" target="_blank" rel="noopener noreferrer" class="btn-wa">Consultar por este preparado</a>
+        <a href="#" id="modalVerMasWaBtn" target="_blank" rel="noopener noreferrer" class="btn-wa">Consultar por este preparado<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
         <p><button type="button" class="btn-linea" data-cerrar-modal>Volver al catálogo</button></p>
       </div>
     </div>

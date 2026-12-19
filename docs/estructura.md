@@ -42,16 +42,17 @@ src/
   pages/
     index.astro             Inicio          → /
     preparados/index.astro  Catálogo        → /preparados/
+    preparados/[id].astro   Ficha           → /preparados/serum-hialuronico/
     laboratorio/index.astro Laboratorio     → /laboratorio/
     historia/index.astro    Historia        → /historia/
     articulos/index.astro   Preguntas       → /articulos/
+    [tema]/index.astro      Páginas temáticas → /medicina-ortomolecular/, /fitoterapia/, /suplementos/, /flores-de-bach/, /homeopatia/, /dermocosmetica/
   layouts/
     LayoutHome.astro
     LayoutInterna.astro
   components/               Piezas Astro del diseño actual
-  islands/                  Islas React: filtros, modal, menú móvil
   lib/                      Carga de contenido, horarios, WhatsApp, turno
-  scripts/                  JavaScript de cliente: estado abierto/cerrado
+  scripts/                  JavaScript de cliente: horario, menú, filtros y modal
   styles/estilos.css
   assets/
     productos/<id>/         Foto de tarjeta y ficha
@@ -81,6 +82,7 @@ Definidas en `src/content.config.ts`.
 | `categorias` | `src/content/categorias/` | Filtros y nombres de línea |
 | `paginas` | `src/content/paginas/` | Textos de inicio, preparados, laboratorio, historia y artículos |
 | `articulos` | `src/content/articulos/` | Notas de la página de preguntas |
+| `temas` | `src/content/temas/` | Páginas temáticas: ortomolecular, fitoterapia, suplementos, flores, homeopatía y dermocosmética |
 
 Hoy hay 71 productos y 9 categorías: cosmética, fitoterapia, magistrales, femenino, liposomales, suplementos, homeopatía, flores y dolor.
 
@@ -93,13 +95,14 @@ Cada página Astro arma el mismo esqueleto:
 3. Contenido propio de la página.
 4. `FooterSitio`.
 5. `WhatsAppFlotante`.
-6. Islas React según la página: `MobileNav`, `CatalogFilters`, `VerMasModal`.
+6. Scripts de cliente según la página: menú móvil, filtros del catálogo y modal de ficha.
 7. `src/scripts/sitio.ts`, que actualiza el estado de horario.
 
 Piezas del diseño actual:
 
 - `BarraSitio.astro`, `NavSitio.astro`, `FooterSitio.astro`, `WhatsAppFlotante.astro`
-- `TarjetaInicio.astro`, `TarjetaPreparado.astro`, `ModalVerMas.astro`, `IconoLinea.astro`
+- `TarjetaInicio.astro`, `TarjetaPreparado.astro`, `EnlaceFicha.astro`, `ModalVerMas.astro`, `IconoLinea.astro`
+- `FotoHeroInicio.astro`: foto de la vidriera en el inicio. El HTML sale con la versión liviana y, si la conexión es buena, pide la nítida.
 
 Quedan en `src/` componentes del diseño anterior (`TopBar`, `FooterHome`, `WhatsAppHome`, etc.). Las páginas actuales no los importan.
 
@@ -112,15 +115,17 @@ Quedan en `src/` componentes del diseño anterior (`TopBar`, `FooterHome`, `What
 | `src/lib/horarios.ts` | Calcula si la farmacia está abierta y el texto de horarios |
 | `src/lib/turno.ts` | En el build busca en COLFAR el afiche de farmacias de turno |
 
-## Islas React
+## Scripts de cliente
 
 | Archivo | Qué hace en el navegador |
 | --- | --- |
-| `CatalogFilters.tsx` | Filtra el catálogo por categoría y búsqueda |
-| `VerMasModal.tsx` | Abre la ficha y completa el enlace de WhatsApp del preparado |
-| `MobileNav.tsx` | Abre y cierra el menú en pantallas chicas |
+| `src/scripts/filtros-catalogo.ts` | Filtra el catálogo por categoría y búsqueda |
+| `src/scripts/modal-ver-mas.ts` | Abre la ficha y completa el enlace de WhatsApp del preparado |
+| `src/scripts/nav-movil.ts` | Abre y cierra el menú en pantallas chicas |
+| `src/scripts/sitio.ts` | Actualiza abierto/cerrado |
+| Script en `FotoHeroInicio.astro` | En el inicio, pide la foto nítida si la conexión es `4g` |
 
-El HTML de las tarjetas ya sale generado. Esas islas solo agregan interacción.
+El HTML de las tarjetas ya sale generado. Esos scripts solo agregan interacción. No hace falta React en el navegador.
 
 ## Flujo de datos
 
@@ -129,7 +134,7 @@ JSON de contenido
     → colecciones Astro (esquema Zod)
     → páginas .astro
     → HTML estático en dist/
-    → el navegador hidrata islas y el script de horario
+    → el navegador ejecuta los scripts de horario, menú, filtros y modal
 ```
 
 Los productos, textos, teléfonos y horarios visibles salen de JSON. El diseño y el orden interno del catálogo salen del código.

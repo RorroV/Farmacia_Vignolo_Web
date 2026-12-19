@@ -48,6 +48,36 @@ const paginas = defineCollection({
   }).catchall(z.any()),
 });
 
+const temas = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/temas' }),
+  schema: ({ image }) =>
+    z.object({
+      id: z.string(),
+      slug: z.string(),
+      orden: z.number().int().positive(),
+      tituloSeo: z.string(),
+      descripcionSeo: z.string(),
+      keywordsSeo: z.string(),
+      breadcrumb: z.string(),
+      h1: z.string(),
+      headerTexto: z.string(),
+      imagen: image(),
+      imagenAlt: z.string(),
+      secciones: z.array(
+        z.object({
+          titulo: z.string(),
+          parrafos: z.array(z.string()),
+        }),
+      ),
+      listaTitulo: z.string(),
+      lista: z.array(z.string()),
+      catalogoHref: z.string(),
+      catalogoCta: z.string(),
+      aviso: z.string(),
+      whatsappTexto: z.string(),
+    }),
+});
+
 const articulos = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './src/content/articulos' }),
   schema: ({ image }) =>
@@ -99,4 +129,4 @@ const sitio = defineCollection({
   }),
 });
 
-export const collections = { categorias, productos, paginas, articulos, sitio };
+export const collections = { categorias, productos, paginas, articulos, temas, sitio };

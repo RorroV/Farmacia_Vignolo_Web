@@ -21,6 +21,7 @@ export default function CatalogFilters() {
     const cards = document.querySelectorAll<HTMLElement>('.preparado-item');
     const searchInput = document.getElementById('searchPreparados') as HTMLInputElement | null;
     const noResultsMsg = document.getElementById('noResultsMsg');
+    const estado = document.getElementById('catalogoEstado');
 
     if (cards.length === 0) return;
 
@@ -32,31 +33,49 @@ export default function CatalogFilters() {
 
       cards.forEach((card) => {
         const cardCategory = card.getAttribute('data-category') || '';
+        const texto = card.getAttribute('data-busqueda') || card.textContent || '';
         const matchCategory = currentCategory === 'all' || cardCategory === currentCategory;
-        const matchSearch = coincideBusqueda(card.textContent || '', searchQuery);
+        const matchSearch = coincideBusqueda(texto, searchQuery);
 
         if (matchCategory && matchSearch) {
           card.classList.remove('is-hidden');
+          card.hidden = false;
           visibleCount += 1;
         } else {
           card.classList.add('is-hidden');
+          card.hidden = true;
         }
       });
 
       if (noResultsMsg) {
-        noResultsMsg.classList.toggle('is-hidden', visibleCount !== 0);
+        const vacio = visibleCount === 0;
+        noResultsMsg.classList.toggle('is-hidden', !vacio);
+        noResultsMsg.hidden = !vacio;
       }
+      if (estado) {
+        estado.textContent = visibleCount === 1 ? '1 preparado encontrado' : `${visibleCount} preparados encontrados`;
+      }
+    };
+
+    const marcarFiltro = (activo: HTMLButtonElement) => {
+      filterBtns.forEach((btn) => {
+        const seleccionado = btn === activo;
+        btn.classList.toggle('active', seleccionado);
+        btn.setAttribute('aria-pressed', seleccionado ? 'true' : 'false');
+      });
     };
 
     const onFilterClick = (event: Event) => {
       const btn = event.currentTarget as HTMLButtonElement;
-      filterBtns.forEach((b) => b.classList.remove('active'));
-      btn.classList.add('active');
+      marcarFiltro(btn);
       currentCategory = btn.getAttribute('data-filter') || 'all';
       applyFilters();
     };
 
-    filterBtns.forEach((btn) => btn.addEventListener('click', onFilterClick));
+    filterBtns.forEach((btn) => {
+      btn.setAttribute('aria-pressed', btn.classList.contains('active') ? 'true' : 'false');
+      btn.addEventListener('click', onFilterClick);
+    });
 
     const onSearch = (event: Event) => {
       searchQuery = (event.target as HTMLInputElement).value;
@@ -68,14 +87,17 @@ export default function CatalogFilters() {
     const catParam = params.get('cat');
     if (catParam) {
       const targetBtn = document.querySelector<HTMLButtonElement>(`.filter-btn[data-filter="${CSS.escape(catParam)}"]`);
-      targetBtn?.click();
+      if (targetBtn) {
+        marcarFiltro(targetBtn);
+        currentCategory = catParam;
+      }
     }
     const qParam = params.get('q');
     if (qParam && searchInput) {
       searchInput.value = qParam;
       searchQuery = qParam;
-      applyFilters();
     }
+    applyFilters();
 
     return () => {
       filterBtns.forEach((btn) => btn.removeEventListener('click', onFilterClick));

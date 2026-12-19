@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://farmaciavignolo.com/sitemap-index.xml

@@ -7,8 +7,10 @@ Hoy hay 71 productos. Todos tienen `publicado: true`.
 ## Dónde se ven
 
 - `/preparados/`: todas las tarjetas publicadas, con filtro y búsqueda.
+- `/preparados/<id>/`: ficha propia de cada preparado publicado, con JSON-LD `Product`.
 - Inicio: solo los ids listados en `home.json` (`idsCosmetica`, `idsVitrina`, `idsFito`).
-- Modal “Ver más”: ficha con foto, activos, presentación y consulta por WhatsApp.
+- Modal “Ver más”: vista rápida con foto, activos, presentación y consulta por WhatsApp.
+- Icono `>` en la barra inferior de la tarjeta, en la vitrina y en los mini de fitoterapia: abre la ficha. En las tarjetas, el botón principal sigue siendo **Ver más**, que abre el modal.
 - Botón “Consultar”: abre WhatsApp con el nombre y el badge del preparado.
 
 Un producto con `publicado: false` no entra en `cargarProductosPublicados()` y no aparece en el sitio.
@@ -32,8 +34,8 @@ Ejemplo: `src/content/productos/serum-hialuronico.json`.
 | `publicado` | sí | `true` lo muestra; `false` lo oculta |
 | `imagenTarjeta` | sí | Ruta relativa a la foto de la tarjeta |
 | `imagenFicha` | no | Foto grande del modal. Si falta, se usa la de la tarjeta |
-| `seoTitulo` | sí | Reservado; hoy puede ir vacío |
-| `seoDescripcion` | sí | Reservado; hoy puede ir vacío |
+| `seoTitulo` | sí | Título SEO de la ficha. Si está vacío, se usa el nombre del preparado y Farmacia Vignolo |
+| `seoDescripcion` | sí | Descripción SEO de la ficha. Si está vacía, se usa `descripcion` |
 
 La categoría tiene que existir en `src/content/categorias/`. El slug del JSON de categoría es el valor que se escribe en `categoria`.
 
@@ -42,7 +44,7 @@ La categoría tiene que existir en `src/content/categorias/`. El slug del JSON d
 1. Editar `src/content/productos/<id>.json`.
 2. Si cambia la foto, reemplazar el archivo en `src/assets/productos/<id>/` y actualizar `imagenTarjeta` o `imagenFicha` si cambió el nombre o la extensión.
 3. Guardar y recargar `npm run dev`.
-4. Revisar `/preparados/` y, si el id está en la home, también `/`.
+4. Revisar `/preparados/`, la ficha `/preparados/<id>/` y, si el id está en la home, también `/`.
 
 Astro optimiza las fotos a WebP en el build. No hace falta generar el WebP a mano.
 

@@ -1,0 +1,48 @@
+{
+  "id": "fitoterapia",
+  "slug": "fitoterapia",
+  "orden": 2,
+  "tituloSeo": "Fitoterapia y medicamentos naturales | Farmacia Vignolo",
+  "descripcionSeo": "Fitoterapia y medicamentos naturales en Farmacia Vignolo, Santa Fe. Sedante natural, desfatigante, extractos, tinturas y preparados de origen vegetal.",
+  "keywordsSeo": "fitoterapia Santa Fe, medicamentos naturales Santa Fe, sedante natural, desfatigante natural, farmacia magistral Santa Fe, Farmacia Vignolo",
+  "breadcrumb": "Fitoterapia",
+  "h1": "Fitoterapia y medicamentos naturales en Santa Fe",
+  "headerTexto": "Preparamos medicamentos naturales: sedante, desfatigante, tinturas, extractos y cápsulas con plantas.",
+  "imagen": "../../assets/paginas/fitoterapia-gotero.jpg",
+  "imagenAlt": "Frasco gotero con tintura junto a hierbas secas y una planta",
+  "secciones": [
+    {
+      "titulo": "Plantas con un uso concreto",
+      "parrafos": [
+        "En la farmacia, la fitoterapia es trabajar con plantas y extractos para una consulta concreta: el descanso, el cansancio, la digestión u otra cosa que se pregunta en el mostrador. El preparado sale con nombre, cantidad y forma de uso.",
+        "Cuando alguien pide un medicamento natural, muchas veces se refiere a esto. Conviene preguntar antes de empezar, sobre todo si ya hay otra medicación."
+      ]
+    },
+    {
+      "titulo": "Sedante y desfatigante",
+      "parrafos": [
+        "El sedante natural se pide cuando se busca una ayuda de origen vegetal para bajar el ritmo o conciliar el sueño. El desfatigante se consulta cuando el cansancio es físico o mental y se busca una opción de plantas o extractos.",
+        "Las dos se pueden armar en cápsulas u otra forma. Si tomás otra medicación, decilo: algunas plantas no combinan bien con ciertos tratamientos."
+      ]
+    },
+    {
+      "titulo": "Tinturas y fórmulas a medida",
+      "parrafos": [
+        "En el catálogo hay tinturas madre, jarabe de hierbas, equinácea, bardana, cimicífuga y otros preparados vegetales. Si la presentación comercial no alcanza, se puede armar una fórmula distinta.",
+        "Si no ves el nombre en el catálogo, escribinos con la planta o con lo que estás buscando."
+      ]
+    }
+  ],
+  "listaTitulo": "Lo que se consulta en esta línea",
+  "lista": [
+    "Sedante natural",
+    "Desfatigante natural",
+    "Tinturas madre y extractos vegetales",
+    "Cápsulas con plantas o extractos",
+    "Fórmulas de fitoterapia a medida"
+  ],
+  "catalogoHref": "/preparados/?cat=fitoterapia",
+  "catalogoCta": "Ver fitoterapia en el catálogo",
+  "aviso": "Consultá siempre con tu farmacéutica antes de usar un preparado de fitoterapia, sobre todo si tomás otra medicación o estás embarazada.",
+  "whatsappTexto": "Hola Farmacia Vignolo, quisiera consultar por fitoterapia o un medicamento natural."
+}

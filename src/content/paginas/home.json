@@ -1,11 +1,11 @@
 {
   "id": "home",
-  "tituloSeo": "Farmacia Vignolo ",
-  "descripcionSeo": "Farmacia Vignolo en Santa Fe. Desde 1951 tu farmacia de barrio de confianza. Especialistas en medicina personalizada, preparados magistrales, fitoterapia, flores de Bach y dermocosmética.",
-  "keywordsSeo": "Farmacia Vignolo, Farmacia Santa Fe, farmacia de barrio, preparados magistrales, recetas magistrales, fitoterapia, flores de bach, dermocosmética natural, ácido hialurónico, suplementos, sargento cabral",
+  "tituloSeo": "Farmacia Vignolo | Farmacia magistral en Santa Fe",
+  "descripcionSeo": "Farmacia en Santa Fe y farmacia magistral en La Redonda. Farmacia Vignolo prepara recetas magistrales, fitoterapia, flores de Bach, homeopatía, dermocosmética y suplementos naturales.",
+  "keywordsSeo": "farmacia en Santa Fe, farmacia magistral Santa Fe, farmacia preparadora, preparados magistrales Santa Fe, recetas magistrales, laboratorio magistral, fitoterapia Santa Fe, flores de Bach Santa Fe, homeopatía Santa Fe, dermocosmética, La Redonda Santa Fe, medicina ortomolecular Santa Fe, medicamentos naturales Santa Fe, suplementos naturales Santa Fe, Farmacia Vignolo",
   "heroPalabraTop": "FARMACIA",
   "heroPalabraBottom": "VIGNOLO",
-  "heroSlogan": "Tu farmacia preparadora",
+  "heroSlogan": "La solución magistral",
   "heroMeta": "Fórmulas magistrales y medicina personalizada",
   "heroLogoAlt": "Farmacia Vignolo - Est. 1951",
   "heroCtaReceta": "Enviar receta por WhatsApp",
@@ -25,9 +25,9 @@
     { "valor": "+900", "label": "FÓRMULAS DESARROLLADAS" },
     { "valor": "4,5 ★", "label": "EN GOOGLE, 109 RESEÑAS" }
   ],
-  "recetaTitulo": "Mandá tu receta.",
+  "recetaTitulo": "Envianos tu receta.",
   "recetaTituloEm": "La preparamos acá.",
-  "recetaTexto": "Farmacia magistral con laboratorio propio en Santa Fe. Te respondemos por WhatsApp con el precio y el plazo de elaboración.",
+  "recetaTexto": "Farmacia preparadora y laboratorio magistral en Santa Fe. Te respondemos por WhatsApp con el precio y el plazo de elaboración de tu receta magistral.",
   "recetaCta": "Enviar foto de la receta",
   "recetaComo": "¿Cómo funciona?",
   "buscadorLabel": "¿Hacen lo que buscás? Preguntale al catálogo",
@@ -79,7 +79,7 @@
   "idsFito": ["tintura-bardana", "tintura-equinacea"],
   "barrioTitulo": "La Redonda",
   "barrioPretag": "AV. GENERAL PAZ Y L. TORRENT · DESDE 1951",
-  "barrioLead": "Fundada en 1951 en la emblemática esquina de Av. General Paz y L. Torrent, Farmacia Vignolo es parte de la esencia del barrio. Combinamos la tradición de la botica con la innovación de nuestro laboratorio propio. Desde hace tres generaciones nos dedicamos a la salud comunitaria.",
+  "barrioLead": "Farmacia en Santa Fe desde 1951, en La Redonda, esquina de Av. General Paz y L. Torrent. Farmacia Vignolo es parte de la esencia del barrio. Combinamos la tradición de la botica con la innovación de nuestro laboratorio propio. Desde hace tres generaciones nos dedicamos a la salud comunitaria.",
   "barrioAtributos": ["Primer contacto", "Asesoramiento", "Dispensación", "Prevención"],
   "historiaCta": "Conocer nuestra historia",
   "youtubeId": "VjanN5vG_2c",
@@ -104,5 +104,5 @@
   ],
   "footerCopy": "© 1951–2026 Farmacia Vignolo · Santa Fe, Argentina",
   "footerAviso": "Ante cualquier duda, consultá a tu farmacéutico o médico.",
-  "footerSlogan": "Tu farmacia preparadora"
+  "footerSlogan": "La solución magistral"
 }

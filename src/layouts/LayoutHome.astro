@@ -1,28 +1,27 @@
 ---
 import '../styles/estilos.css';
+import EncabezadoSitio from '../components/EncabezadoSitio.astro';
+
+import type { ImageMetadata } from 'astro';
 
 interface Props {
   title: string;
   description: string;
   keywords: string;
+  preloadImagen?: {
+    src: ImageMetadata;
+    widths: number[];
+    sizes: string;
+    quality?: number;
+  };
 }
 
-const { title, description, keywords } = Astro.props;
+const { title, description, keywords, preloadImagen } = Astro.props;
 ---
 <!DOCTYPE html>
 <html lang="es">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <title>{title}</title>
-    <meta name="description" content={description} />
-    <meta name="keywords" content={keywords} />
-    <link rel="icon" type="image/png" href="/logo.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cinzel+Decorative:wght@700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <script is:inline>document.documentElement.classList.add('js-ready');</script>
+    <EncabezadoSitio title={title} description={description} keywords={keywords} preloadImagen={preloadImagen} />
   </head>
   <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>

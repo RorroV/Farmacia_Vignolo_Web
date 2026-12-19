@@ -1,0 +1,69 @@
+---
+import { Font } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import { cargarSitio } from '../lib/catalogo';
+import PreloadImagen from './PreloadImagen.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  keywords: string;
+  preloadImagen?: {
+    src: ImageMetadata;
+    widths: number[];
+    sizes: string;
+    quality?: number;
+  };
+}
+
+const { title, description, keywords, preloadImagen } = Astro.props;
+const sitio = await cargarSitio();
+const titulo = title.trim();
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const imagenAbsoluta = new URL('/logo.png', Astro.site).href;
+const datosEstructurados = {
+  '@context': 'https://schema.org',
+  '@type': 'Pharmacy',
+  name: sitio.nombre,
+  description,
+  url: new URL('/', Astro.site).href,
+  telephone: sitio.telefonoTel,
+  email: sitio.email,
+  image: imagenAbsoluta,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Av. General Paz 4698',
+    addressLocality: 'Santa Fe',
+    addressRegion: 'Santa Fe',
+    addressCountry: 'AR',
+  },
+  sameAs: [sitio.instagram, sitio.facebookHome],
+};
+---
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<title>{titulo}</title>
+<meta name="description" content={description} />
+<meta name="keywords" content={keywords} />
+<meta name="theme-color" content="#F7F3EC" />
+<meta property="og:title" content={titulo} />
+<meta property="og:description" content={description} />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="es_AR" />
+<meta property="og:site_name" content={sitio.nombre} />
+<meta property="og:url" content={canonical} />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content={titulo} />
+<meta name="twitter:description" content={description} />
+<link rel="canonical" href={canonical} />
+<link rel="sitemap" href="/sitemap-index.xml" />
+<link rel="icon" type="image/png" href="/favicon.png" />
+{preloadImagen && <PreloadImagen src={preloadImagen.src} widths={preloadImagen.widths} sizes={preloadImagen.sizes} quality={preloadImagen.quality} />}
+<Font cssVariable="--font-jakarta" preload />
+<Font cssVariable="--font-cinzel" preload />
+<Font cssVariable="--font-playfair" />
+<Font cssVariable="--font-alegreya" />
+<Font cssVariable="--font-cinzel-decorative" />
+<script is:inline>document.documentElement.classList.add('js-ready');</script>
+<script type="application/ld+json" set:html={JSON.stringify(datosEstructurados)} />

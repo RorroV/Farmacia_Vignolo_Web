@@ -56,6 +56,10 @@ En `home.json` también se editan:
 
 Algunos textos de laboratorio, historia y FAQ están en HTML (`s1p1Html`, `respuestaHtml`). Hay que conservar etiquetas válidas.
 
+## Páginas temáticas: `src/content/temas/`
+
+Cada archivo es una página con URL propia, por ejemplo `/fitoterapia/`. Ahí están el título SEO, el `h1`, los párrafos, la lista de lo que se prepara y el enlace al catálogo. Esas páginas se enlazan desde el pie, dentro del ítem **Temas**.
+
 ## Artículos: `src/content/articulos/`
 
 Cada nota tiene título, descripción, imagen, badge, tiempo de lectura, `whatsappTexto` y `orden`. El botón Consultar de esa tarjeta usa `whatsappTexto`.

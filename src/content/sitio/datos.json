@@ -1,6 +1,6 @@
 {
   "nombre": "Farmacia Vignolo",
-  "slogan": "Tu farmacia preparadora",
+  "slogan": "La solución magistral",
   "zonaHoraria": "America/Argentina/Buenos_Aires",
   "horarios": {
     "lunes": [{ "desde": "08:00", "hasta": "12:30" }, { "desde": "16:00", "hasta": "20:00" }],

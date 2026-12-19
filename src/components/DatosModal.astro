@@ -1,0 +1,23 @@
+---
+interface ProductoModal {
+  id: string;
+  titulo: string;
+  subtitulo: string;
+  descripcion: string;
+  activos: string;
+  presentacion: string;
+  badge: string;
+  badgeEstilo: string;
+  imagenFichaSrc: string;
+}
+
+interface Props {
+  productos: ProductoModal[];
+  whatsappNumero: string;
+}
+
+const { productos, whatsappNumero } = Astro.props;
+const json = JSON.stringify({ productos, whatsappNumero }).replace(/</g, '\\u003c');
+---
+<script type="application/json" id="datos-modal-preparados" set:html={json} />
+<script src="../scripts/modal-ver-mas.ts"></script>

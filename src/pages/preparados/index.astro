@@ -8,7 +8,6 @@ import TarjetaPreparado from '../../components/TarjetaPreparado.astro';
 import ModalVerMas from '../../components/ModalVerMas.astro';
 import CatalogFilters from '../../islands/CatalogFilters.tsx';
 import VerMasModal from '../../islands/VerMasModal.tsx';
-import WhatsAppConsult from '../../islands/WhatsAppConsult.tsx';
 import MobileNav from '../../islands/MobileNav.tsx';
 import { cargarCategoriasOrdenadas, cargarPagina, cargarProductosPublicados, cargarSitio, urlWhatsapp } from '../../lib/catalogo';
 
@@ -23,9 +22,9 @@ const productosModal = productos.map(({ id, titulo, subtitulo, descripcion, acti
 const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
 ---
 <LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo}>
-  <BarraSitio sitio={sitio} turnoUrl={home.turnoUrl} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} />
+  <BarraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} />
   <div class="wrap" style="padding-top:20px">
-    <NavSitio activa="preparados" turnoUrl={home.turnoUrl} turnoLabel={home.navTurno} />
+    <NavSitio activa="preparados" turnoUrl={sitio.turnoUrl} turnoLabel={home.navTurno} />
   </div>
   <header class="page-header-d" id="contenido">
     <div class="wrap">
@@ -45,12 +44,12 @@ const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
         ))}
       </div>
       <div class="grid-catalogo" id="preparadosGrid">
-        {productos.map((producto) => <TarjetaPreparado producto={producto} />)}
+        {productos.map((producto) => <TarjetaPreparado producto={producto} whatsappNumero={sitio.whatsappNumero} />)}
       </div>
       <div id="noResultsMsg" class="vacio is-hidden">
         <h2>{pagina.sinResultadosTitulo}</h2>
         <p>{pagina.sinResultadosTexto}</p>
-        <a class="btn-wa" href={`https://wa.me/${sitio.whatsappNumero}?text=${encodeURIComponent(pagina.sinResultadosWhatsapp)}`} target="_blank" rel="noopener noreferrer">{pagina.sinResultadosCta}</a>
+        <a class="btn-wa" href={urlWhatsapp(sitio.whatsappNumero, pagina.sinResultadosWhatsapp)} target="_blank" rel="noopener noreferrer">{pagina.sinResultadosCta}</a>
       </div>
       <div class="banner-receta">
         <h2>{pagina.bannerTitulo}</h2>
@@ -64,7 +63,6 @@ const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
   <ModalVerMas />
   <CatalogFilters client:load />
   <VerMasModal client:load productos={productosModal} whatsappNumero={sitio.whatsappNumero} />
-  <WhatsAppConsult client:load whatsappNumero={sitio.whatsappNumero} />
   <MobileNav client:load />
   <script src="../../scripts/sitio.ts"></script>
 </LayoutInterna>

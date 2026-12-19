@@ -70,7 +70,6 @@ const sitio = defineCollection({
   schema: z.object({
     nombre: z.string(),
     slogan: z.string(),
-    horariosBarra: z.string(),
     zonaHoraria: z.string(),
     horarios: z.object({
       lunes: z.array(z.object({ desde: z.string(), hasta: z.string() })),
@@ -89,6 +88,7 @@ const sitio = defineCollection({
     telefonoTel: z.string(),
     whatsappVisible: z.string(),
     whatsappNumero: z.string(),
+    turnoUrl: z.string(),
     email: z.string(),
     instagram: z.string(),
     facebookHome: z.string(),

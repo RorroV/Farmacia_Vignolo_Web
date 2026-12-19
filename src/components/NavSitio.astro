@@ -1,10 +1,13 @@
 ---
+import { urlAficheTurnos } from '../lib/turno';
+
 interface Props {
   activa?: 'inicio' | 'preparados' | 'laboratorio' | 'historia' | 'articulos';
   turnoUrl: string;
   turnoLabel: string;
 }
 const { activa, turnoUrl, turnoLabel } = Astro.props;
+const aficheUrl = await urlAficheTurnos(turnoUrl);
 ---
 <nav class="nav-sitio" aria-label="Principal">
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navPanel" aria-label="Abrir menú">
@@ -19,6 +22,6 @@ const { activa, turnoUrl, turnoLabel } = Astro.props;
       <a href="/articulos/" aria-current={activa === 'articulos' ? 'page' : undefined}>Preguntas</a>
       <a href="/#contacto">Contacto</a>
     </div>
-    <a class="btn-turno" href={turnoUrl} target="_blank" rel="noopener noreferrer"><span aria-hidden="true" style="width:7px;height:7px;border-radius:50%;background:#fff"></span>{turnoLabel}</a>
+    <a class="btn-turno" href={aficheUrl} data-farmacias-turno target="_blank" rel="noopener noreferrer"><span aria-hidden="true" style="width:7px;height:7px;border-radius:50%;background:#fff"></span>{turnoLabel}</a>
   </div>
 </nav>

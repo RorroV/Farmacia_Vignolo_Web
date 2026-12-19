@@ -59,6 +59,8 @@ export async function cargarCategoriasOrdenadas() {
     .sort((a, b) => a.orden - b.orden);
 }
 
+export { urlConsultaPreparado, urlWhatsapp } from './whatsapp';
+
 export async function cargarSitio() {
   const sitio = await getEntry('sitio', 'datos');
   if (!sitio) {
@@ -73,17 +75,6 @@ export async function cargarPagina(id: string) {
     throw new Error(`Falta la página ${id}`);
   }
   return pagina.data;
-}
-
-export function urlWhatsapp(numero: string, texto: string) {
-  return `https://wa.me/${numero}?text=${encodeURIComponent(texto)}`;
-}
-
-export function urlConsultaPreparado(numero: string, titulo: string, badge: string) {
-  return urlWhatsapp(
-    numero,
-    `Hola Farmacia Vignolo! Quisiera consultar sobre el preparado: *${titulo}* (${badge}). ¿Podrían brindarme información y disponibilidad?`,
-  );
 }
 
 export function productosPorIds(productos: ProductoPublicado[], ids: string[]) {

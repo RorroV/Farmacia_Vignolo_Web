@@ -21,9 +21,9 @@ const fotos = { 'lab.jpg': lab, 'mortero.jpg': mortero, 'lab-1.jpg': lab1, 'alco
 type FotoLab = { archivo: keyof typeof fotos; alt: string; caption: string; col: string; alto: string };
 ---
 <LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo}>
-  <BarraSitio sitio={sitio} turnoUrl={home.turnoUrl} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} />
+  <BarraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} />
   <div class="wrap" style="padding-top:20px">
-    <NavSitio activa="laboratorio" turnoUrl={home.turnoUrl} turnoLabel={home.navTurno} />
+    <NavSitio activa="laboratorio" turnoUrl={sitio.turnoUrl} turnoLabel={home.navTurno} />
   </div>
   <header class="page-header-d" id="contenido">
     <div class="wrap">
@@ -42,7 +42,7 @@ type FotoLab = { archivo: keyof typeof fotos; alt: string; caption: string; col:
           <p set:html={pagina.s1p2Html} />
           <div class="cta-fila" style="justify-content:flex-start">
             <a class="btn-oliva" href={recetaHref} target="_blank" rel="noopener noreferrer">{pagina.s1CtaReceta}</a>
-            <a class="btn-linea" href={`https://wa.me/${sitio.whatsappNumero}?text=${encodeURIComponent(pagina.s1CtaConsultaTexto)}`} target="_blank" rel="noopener noreferrer">{pagina.s1CtaConsulta}</a>
+            <a class="btn-linea" href={urlWhatsapp(sitio.whatsappNumero, pagina.s1CtaConsultaTexto)} target="_blank" rel="noopener noreferrer">{pagina.s1CtaConsulta}</a>
           </div>
         </div>
         <div class="foto-interna">
@@ -83,7 +83,7 @@ type FotoLab = { archivo: keyof typeof fotos; alt: string; caption: string; col:
           <h2 class="titulo-seccion" style="font-size:32px">{pagina.s4Titulo}</h2>
           <p>{pagina.s4Texto}</p>
         </div>
-        <a class="btn-wa" href={`https://wa.me/${sitio.whatsappNumero}?text=${encodeURIComponent(pagina.s4Whatsapp)}`} target="_blank" rel="noopener noreferrer">{pagina.s4Cta}</a>
+        <a class="btn-wa" href={urlWhatsapp(sitio.whatsappNumero, pagina.s4Whatsapp)} target="_blank" rel="noopener noreferrer">{pagina.s4Cta}</a>
       </div>
     </div>
   </main>

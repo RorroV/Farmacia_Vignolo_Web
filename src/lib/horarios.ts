@@ -60,3 +60,7 @@ export function textoFranjas(franjas: FranjaHoraria[]) {
   if (franjas.length === 0) return 'Cerrado';
   return franjas.map((franja) => `${horaVisible(franja.desde)} a ${horaVisible(franja.hasta)} hs`).join(' y ');
 }
+
+export function textoHorariosBarra(horarios: HorariosSemana) {
+  return `Lun-Vie: ${textoFranjas(horarios.lunes)} | Sáb: ${textoFranjas(horarios.sabado)}`;
+}

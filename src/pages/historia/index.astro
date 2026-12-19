@@ -18,9 +18,9 @@ const home = await cargarPagina('home');
 const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
 ---
 <LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo}>
-  <BarraSitio sitio={sitio} turnoUrl={home.turnoUrl} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} />
+  <BarraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} />
   <div class="wrap" style="padding-top:20px">
-    <NavSitio activa="historia" turnoUrl={home.turnoUrl} turnoLabel={home.navTurno} />
+    <NavSitio activa="historia" turnoUrl={sitio.turnoUrl} turnoLabel={home.navTurno} />
   </div>
   <header class="page-header-d" id="contenido">
     <div class="wrap">
@@ -86,7 +86,7 @@ const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
         <p>{pagina.bannerTexto}</p>
         <div class="cta-fila">
           <a class="btn-oliva" href={recetaHref} target="_blank" rel="noopener noreferrer">{pagina.bannerCtaReceta}</a>
-          <a class="btn-wa" href={`https://wa.me/${sitio.whatsappNumero}`} target="_blank" rel="noopener noreferrer">{pagina.bannerCtaWhatsapp}</a>
+          <a class="btn-wa" href={urlWhatsapp(sitio.whatsappNumero)} target="_blank" rel="noopener noreferrer">{pagina.bannerCtaWhatsapp}</a>
         </div>
       </div>
     </div>

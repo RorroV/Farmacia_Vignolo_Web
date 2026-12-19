@@ -1,0 +1,53 @@
+name: Rebuild mensual de farmacias de turno
+
+on:
+  schedule:
+    # 08:00 en Argentina (UTC-3), el día 1 y el día 3 de cada mes.
+    - cron: '0 11 1,3 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Check
+        run: npx astro check
+
+      - name: Build
+        run: npx astro build
+
+      - name: Record rebuild
+        run: |
+          mkdir -p .github
+          AFICHE=$(grep -oE 'https://colfarsfe.org.ar/[^"[:space:]]+' dist/index.html | grep -Ei 'turnos|afiche' | head -n 1 || true)
+          {
+            echo "fecha=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "afiche=${AFICHE:-no-encontrado}"
+          } > .github/turno-rebuild.txt
+
+      - name: Commit rebuild marker
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add .github/turno-rebuild.txt
+          if git diff --cached --quiet; then
+            echo "No hay cambios para commitear"
+            exit 0
+          fi
+          git commit -m "Rebuild the site so the monthly on-call pharmacy poster stays current."
+          git push

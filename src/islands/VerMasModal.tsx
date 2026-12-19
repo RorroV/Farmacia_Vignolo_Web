@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { urlConsultaPreparado } from '../lib/whatsapp';
 
 type ProductoModal = {
   id: string;
@@ -89,8 +90,9 @@ export default function VerMasModal({ productos, whatsappNumero }: Props) {
           if (modalSlideCol) modalSlideCol.style.display = '';
         }
         if (modalWaBtn) {
-          const msg = `Hola Farmacia Vignolo! Quisiera consultar sobre el preparado: *${product.titulo}* (${product.badge || 'Catálogo'}). ¿Podrían brindarme información y disponibilidad?`;
-          modalWaBtn.href = `https://wa.me/${whatsappNumero}?text=${encodeURIComponent(msg)}`;
+          modalWaBtn.href = urlConsultaPreparado(whatsappNumero, product.titulo, product.badge || 'Catálogo');
+          modalWaBtn.target = '_blank';
+          modalWaBtn.rel = 'noopener noreferrer';
         }
         abrir();
         return;

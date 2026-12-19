@@ -78,6 +78,16 @@ button, input { font: inherit; }
   border-radius: 50%;
   background: #3DDC84;
 }
+.barra-icono-cerrado {
+  display: none;
+  width: 18px;
+  height: 18px;
+  color: #F3E6C4;
+  flex: 0 0 auto;
+}
+.barra-icono-cerrado svg { display: block; width: 18px; height: 18px; }
+.barra-estado[data-abierto="false"] .barra-punto { display: none; }
+.barra-estado[data-abierto="false"] .barra-icono-cerrado { display: block; }
 [data-estado-farmacia][data-abierto="false"] .barra-punto { background: #E07A5F; }
 .barra-sitio a { color: #EFE8DA; }
 .barra-datos { display: flex; gap: 24px; flex-wrap: wrap; }

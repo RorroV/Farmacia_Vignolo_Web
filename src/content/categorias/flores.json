@@ -5,5 +5,8 @@
   "nombreFiltroPreparados": "Flores de Bach",
   "nombreMenu": "Flores de Bach",
   "icono": "fas fa-feather-alt",
-  "orden": 8
+  "orden": 8,
+  "titulo": "Flores de Bach",
+  "descripcion": "Todas las flores, fórmulas combinadas y la de rescate.",
+  "guia": "flores-de-bach"
 }

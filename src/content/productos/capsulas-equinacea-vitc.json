@@ -11,6 +11,7 @@
   "destacado": false,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/capsulas-equinacea-vitc/tarjeta.JPG",
+  "fondoTarjeta": "#F1ECEE",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/capsulas-equinacea-vitc/ficha.png"

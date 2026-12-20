@@ -11,6 +11,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/jarabe-hierbas/tarjeta.JPG",
+  "fondoTarjeta": "#EEEDEB",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/jarabe-hierbas/ficha.png"

@@ -3,6 +3,9 @@
   "categoria": "cosmetica",
   "titulo": "Emulsión con Ácido Hialurónico Reconstituyente",
   "subtitulo": "Rellena Arrugas & Fortalece Barrera",
+  "tituloCorto": "Emulsión con ácido hialurónico",
+  "subtituloCorto": "cosmética facial",
+  "textoCorto": "Contiene: ácido hialurónico, emolientes y vitamina E.",
   "descripcion": "Humectación profunda y prolongada en base sedosa. Fortalece la barrera lipídica epidérmica, reconstituye el tejido y suaviza arrugas de expresión dejando un acabado aterciopelado no oleoso.",
   "activos": "Ácido Hialurónico, Emolientes eudérmicos, Vitamina E",
   "presentacion": "Pote 50g",
@@ -11,6 +14,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/emulsion-hialuronico/tarjeta.jpg",
+  "fondoTarjeta": "#F1ECEE",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/emulsion-hialuronico/ficha.png"

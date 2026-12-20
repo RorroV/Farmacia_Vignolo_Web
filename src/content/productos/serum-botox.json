@@ -3,6 +3,9 @@
   "categoria": "cosmetica",
   "titulo": "Serum Efecto Botox Antiage",
   "subtitulo": "Péptidos Relajantes de Expresión",
+  "tituloCorto": "Sérum efecto botox",
+  "subtituloCorto": "antiage contorno y rostro",
+  "textoCorto": "Contiene: Argireline, Leuphasyl y Lipomoist.",
   "descripcion": "Relaja las microcontracciones musculares de expresión emulando el efecto del botox. Disminuye la profundidad de arrugas periorbitales y frontales, estimulando la síntesis fisiológica de colágeno.",
   "activos": "Argireline, Leuphasyl, Lipomoist",
   "presentacion": "Frasco gotero 30ml",
@@ -11,6 +14,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/serum-botox/tarjeta.jpg",
+  "fondoTarjeta": "#EEEDEB",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/serum-botox/ficha.png"

@@ -12,6 +12,7 @@
   "heroCtaCatalogo": "Ver catálogo",
   "abiertoEtiqueta": "Abierto ahora",
   "cerradoEtiqueta": "Cerrado ahora",
+  "cerradoEtiquetaReceta": "Cerrado ahora, pero podés enviar la receta",
   "navPreparados": "Preparados",
   "navLaboratorio": "Laboratorio",
   "navHistoria": "Historia",
@@ -22,8 +23,7 @@
   "metricas": [
     { "valor": "+70", "label": "AÑOS DE TRAYECTORIA" },
     { "valor": "+400", "label": "PREPARADOS POR MES" },
-    { "valor": "+900", "label": "FÓRMULAS DESARROLLADAS" },
-    { "valor": "4,5 ★", "label": "EN GOOGLE, 109 RESEÑAS" }
+    { "valor": "+900", "label": "FÓRMULAS DESARROLLADAS" }
   ],
   "recetaTitulo": "Envianos tu receta.",
   "recetaTituloEm": "La preparamos acá.",
@@ -33,32 +33,25 @@
   "buscadorLabel": "¿Hacen lo que buscás? Preguntale al catálogo",
   "buscadorPlaceholder": "Ej.: tintura de equinácea, sérum hialurónico, flores de Bach…",
   "buscadorCta": "Buscar",
-  "buscadorAtajos": [
-    { "texto": "Sérums", "q": "serum" },
-    { "texto": "Fitoterapia", "cat": "fitoterapia" },
-    { "texto": "Flores de Bach", "cat": "flores" },
-    { "texto": "Homeopatía", "cat": "homeopatia" },
-    { "texto": "Liposomales", "cat": "liposomales" }
-  ],
   "comoTitulo": "CÓMO FUNCIONA",
   "comoPasos": [
     { "n": "1", "titulo": "Sacale una foto a la receta", "texto": "Y mandala por WhatsApp, con tu nombre." },
     { "n": "2", "titulo": "La evalúa una farmacéutica", "texto": "Te confirmamos precio y cuándo está lista." },
-    { "n": "3", "titulo": "La retirás en La Redonda", "texto": "Av. General Paz 4698, esquina L. Torrent." }
+    { "n": "3", "titulo": "La retirás en la farmacia o te la enviamos", "texto": "Av. General Paz 4698, esquina L. Torrent." }
   ],
   "cosmeticaPretag": "LÍNEA COSMÉTICA NATURAL",
   "cosmeticaTitulo": "Formulada con activos naturales y de origen vegetal",
   "cosmeticaTexto": "Sérums, aceites y emulsiones que elaboramos en nuestro laboratorio, con la etiqueta de la casa. De inspiración eco, hacia una vida más simple y sustentable.",
   "cosmeticaCta": "Ver toda la línea →",
   "cosmeticaPie": "Línea Cosmética Natural",
-  "idsCosmetica": ["serum-hialuronico", "serum-vitamina-c", "serum-dmae", "serum-botox", "bruma-hialuronico", "emulsion-hidronutritiva", "aceite-ricino"],
+  "idsCosmetica": ["serum-hialuronico", "serum-vitamina-c", "serum-dmae", "serum-botox", "bruma-hialuronico", "emulsion-hidronutritiva", "emulsion-hialuronico", "aceite-ricino"],
   "vitrinaPretag": "EN LA VITRINA",
   "vitrinaTitulo": "Hecho en nuestro laboratorio",
   "idsVitrina": ["tintura-bardana", "serum-vitamina-c", "serum-botox", "emulsion-hidronutritiva", "bruma-hialuronico"],
   "vitrinaFiltros": [
-    { "texto": "Cosmética natural", "href": "/preparados/?cat=cosmetica" },
-    { "texto": "Fitoterapia", "href": "/preparados/?cat=fitoterapia" },
-    { "texto": "Liposomales", "href": "/preparados/?cat=liposomales" },
+    { "texto": "Cosmética natural", "href": "/lineas/cosmetica/" },
+    { "texto": "Fitoterapia", "href": "/lineas/fitoterapia/" },
+    { "texto": "Liposomales", "href": "/lineas/liposomales/" },
     { "texto": "Todo el catálogo →", "href": "/preparados/" }
   ],
   "liposomalesPretag": "LIPOSOMALES",
@@ -96,11 +89,11 @@
   "whatsappFloatTexto": "Hola Farmacia Vignolo, quisiera hacer una consulta.",
   "whatsappTooltip": "¿Tenés una consulta? ¡Escribinos y hacé tu pedido!",
   "footerEspecialidades": [
-    { "texto": "Fórmulas magistrales", "href": "/preparados/?cat=magistrales" },
-    { "texto": "Cosmética natural", "href": "/preparados/?cat=cosmetica" },
-    { "texto": "Fitoterapia y tinturas madre", "href": "/preparados/?cat=fitoterapia" },
-    { "texto": "Liposomales", "href": "/preparados/?cat=liposomales" },
-    { "texto": "Homeopatía y Flores de Bach", "href": "/preparados/?cat=homeopatia" }
+    { "texto": "Fórmulas magistrales", "href": "/lineas/magistrales/" },
+    { "texto": "Cosmética natural", "href": "/lineas/cosmetica/" },
+    { "texto": "Fitoterapia y tinturas madre", "href": "/lineas/fitoterapia/" },
+    { "texto": "Liposomales", "href": "/lineas/liposomales/" },
+    { "texto": "Homeopatía y Flores de Bach", "href": "/lineas/homeopatia/" }
   ],
   "footerCopy": "© 1951–2026 Farmacia Vignolo · Santa Fe, Argentina",
   "footerAviso": "Ante cualquier duda, consultá a tu farmacéutico o médico.",

@@ -3,6 +3,9 @@
   "categoria": "cosmetica",
   "titulo": "Serum DMAE Efecto Tensor Reafirmante",
   "subtitulo": "Firmeza Dérmica & Óvalo Facial",
+  "tituloCorto": "Sérum DMAE",
+  "subtituloCorto": "contorno de ojos",
+  "textoCorto": "Contiene: ADN vegetal y aceite de argán.",
   "descripcion": "Aumenta la firmeza y tonicidad dérmica de forma visible. Redefine el óvalo facial, cuello y contorno de ojos, combatiendo la flacidez y previniendo la formación de líneas gravitacionales.",
   "activos": "Dimetilaminoetanol (DMAE puro), Tensores vegetales",
   "presentacion": "Frasco gotero 30ml",
@@ -11,6 +14,7 @@
   "destacado": false,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/serum-dmae/tarjeta.jpg",
+  "fondoTarjeta": "#F1ECF0",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/serum-dmae/ficha.png"

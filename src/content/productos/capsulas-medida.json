@@ -11,6 +11,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/capsulas-medida/tarjeta.JPG",
+  "fondoTarjeta": "#F3EEE6",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/capsulas-medida/ficha.png"

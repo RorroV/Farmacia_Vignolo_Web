@@ -3,6 +3,9 @@
   "categoria": "fitoterapia",
   "titulo": "Tintura Madre de Bardana Colagogo",
   "subtitulo": "Depurativo Hepático & Afecciones Cutáneas",
+  "tituloCorto": "Bardana",
+  "subtituloCorto": "línea fitoterapia",
+  "textoCorto": "Bardana, boldo, alcachofa y cardo mariano",
   "descripcion": "Estimula el flujo biliar y la eliminación renal de toxinas. Limpia la sangre y depura la piel en casos de acné juvenil, eccemas, forúnculos y sobrecarga digestiva.",
   "activos": "Arctium lappa extracto hidroalcohólico botánico",
   "presentacion": "Frasco gotero 60ml",
@@ -11,6 +14,7 @@
   "destacado": false,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/tintura-bardana/tarjeta.jpg",
+  "fondoTarjeta": "#F1ECF0",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/tintura-bardana/ficha.png"

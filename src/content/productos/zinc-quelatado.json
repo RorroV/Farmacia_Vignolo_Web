@@ -11,6 +11,7 @@
   "destacado": false,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/zinc-quelatado/tarjeta.JPG",
+  "fondoTarjeta": "#F1ECF0",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/zinc-quelatado/ficha.png"

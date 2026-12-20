@@ -11,6 +11,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/complejo-si-liposomal/tarjeta.JPG",
+  "fondoTarjeta": "#FFFFFF",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/complejo-si-liposomal/ficha.png"

@@ -8,8 +8,8 @@
   "breadcrumb": "Flores de Bach",
   "h1": "Flores de Bach en Santa Fe",
   "headerTexto": "Preparamos todas las flores de Bach, fórmulas combinadas, la de rescate y también sales de Schüssler.",
-  "imagen": "../../assets/paginas/textura1.jpg",
-  "imagenAlt": "Textura clara de fondo",
+  "imagen": "../../assets/paginas/flores-de-bach.jpg",
+  "imagenAlt": "",
   "secciones": [
     {
       "titulo": "Para qué se usan",
@@ -41,8 +41,6 @@
     "Fórmulas para descanso o concentración",
     "Sales de Schüssler"
   ],
-  "catalogoHref": "/preparados/?cat=flores",
-  "catalogoCta": "Ver flores de Bach en el catálogo",
   "aviso": "Las flores de Bach y las sales de Schüssler no reemplazan un tratamiento médico. Ante cualquier duda, consultá a tu farmacéutica.",
   "whatsappTexto": "Hola Farmacia Vignolo, quisiera asesoramiento sobre Flores de Bach o sales de Schüssler."
 }

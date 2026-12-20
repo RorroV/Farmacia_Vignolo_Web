@@ -4,7 +4,7 @@ import { z } from 'astro/zod';
 
 const categorias = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './src/content/categorias' }),
-  schema: z.object({
+  schema: ({ image }) => z.object({
     slug: z.string(),
     nombreBurbuja: z.string(),
     nombreFiltroHome: z.string(),
@@ -12,7 +12,12 @@ const categorias = defineCollection({
     nombreMenu: z.string().nullable(),
     icono: z.string(),
     orden: z.number().int().positive(),
-    descripcion: z.string().optional(),
+    titulo: z.string(),
+    descripcion: z.string(),
+    imagen: image().optional(),
+    imagenAlt: z.string().optional(),
+    guia: z.string().optional(),
+    tambien: z.array(z.string()).optional(),
   }),
 });
 
@@ -24,6 +29,9 @@ const productos = defineCollection({
       categoria: reference('categorias'),
       titulo: z.string(),
       subtitulo: z.string(),
+      tituloCorto: z.string().optional(),
+      subtituloCorto: z.string().optional(),
+      textoCorto: z.string().optional(),
       descripcion: z.string(),
       activos: z.string(),
       presentacion: z.string(),
@@ -32,6 +40,7 @@ const productos = defineCollection({
       destacado: z.boolean(),
       publicado: z.boolean(),
       imagenTarjeta: image(),
+      fondoTarjeta: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(),
       imagenFicha: image().optional(),
       seoTitulo: z.string(),
       seoDescripcion: z.string(),
@@ -71,8 +80,6 @@ const temas = defineCollection({
       ),
       listaTitulo: z.string(),
       lista: z.array(z.string()),
-      catalogoHref: z.string(),
-      catalogoCta: z.string(),
       aviso: z.string(),
       whatsappTexto: z.string(),
     }),
@@ -89,7 +96,14 @@ const articulos = defineCollection({
       imagenAlt: z.string(),
       badge: z.string(),
       badgeEstilo: z.string(),
-      lectura: z.string(),
+      linea: reference('categorias'),
+      borrador: z.boolean(),
+      secciones: z.array(
+        z.object({
+          titulo: z.string(),
+          parrafos: z.array(z.string()),
+        }),
+      ),
       whatsappTexto: z.string(),
       orden: z.number().int().positive(),
     }),

@@ -11,6 +11,7 @@
   "destacado": false,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/serum-melatonina/tarjeta.jpg",
+  "fondoTarjeta": "#F1ECF0",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/serum-melatonina/ficha.png"

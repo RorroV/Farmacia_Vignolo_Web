@@ -11,6 +11,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/glutation-liposomal/tarjeta.JPG",
+  "fondoTarjeta": "#FFFFFF",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/glutation-liposomal/ficha.png"

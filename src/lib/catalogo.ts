@@ -6,6 +6,9 @@ export type ProductoPublicado = {
   categoria: string;
   titulo: string;
   subtitulo: string;
+  tituloCorto: string;
+  subtituloCorto: string;
+  textoCorto: string;
   descripcion: string;
   activos: string;
   presentacion: string;
@@ -15,6 +18,7 @@ export type ProductoPublicado = {
   imagenTarjetaSrc: string;
   imagenFichaSrc: string;
   imagenTarjeta: ImageMetadata;
+  fondoTarjeta: string;
 };
 
 export async function cargarProductosPublicados(): Promise<ProductoPublicado[]> {
@@ -37,6 +41,9 @@ export async function cargarProductosPublicados(): Promise<ProductoPublicado[]> 
       categoria: entrada.data.categoria.id,
       titulo: entrada.data.titulo,
       subtitulo: entrada.data.subtitulo,
+      tituloCorto: entrada.data.tituloCorto ?? entrada.data.titulo,
+      subtituloCorto: entrada.data.subtituloCorto ?? entrada.data.subtitulo,
+      textoCorto: entrada.data.textoCorto ?? `Contiene: ${entrada.data.activos}`,
       descripcion: entrada.data.descripcion,
       activos: entrada.data.activos,
       presentacion: entrada.data.presentacion,
@@ -46,6 +53,7 @@ export async function cargarProductosPublicados(): Promise<ProductoPublicado[]> 
       imagenTarjetaSrc: tarjeta.src,
       imagenFichaSrc: fichaSrc,
       imagenTarjeta: entrada.data.imagenTarjeta,
+      fondoTarjeta: entrada.data.fondoTarjeta ?? '#F1ECF0',
     });
   }
 

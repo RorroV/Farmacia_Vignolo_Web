@@ -1,6 +1,15 @@
 import { defineConfig, fontProviders } from 'astro/config';
 import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
+import { readdirSync, readFileSync } from 'node:fs';
+
+// Las notas en borrador llevan noindex y no van al sitemap. Tampoco va el fragmento del catálogo.
+const carpetaNotas = new URL('./src/content/articulos/', import.meta.url);
+const borradores = readdirSync(carpetaNotas)
+  .filter((archivo) => archivo.endsWith('.json'))
+  .map((archivo) => JSON.parse(readFileSync(new URL(archivo, carpetaNotas), 'utf8')))
+  .filter((nota) => nota.borrador)
+  .map((nota) => `/articulos/${nota.id}/`);
 
 export default defineConfig({
   site: 'https://farmaciavignolo.com',
@@ -9,7 +18,7 @@ export default defineConfig({
   integrations: [
     react(),
     sitemap({
-      filter: (page) => !page.includes('.html'),
+      filter: (page) => !page.includes('.html') && !page.endsWith('/preparados/resto/') && !borradores.some((ruta) => page.endsWith(ruta)),
     }),
   ],
   redirects: {

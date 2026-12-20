@@ -11,6 +11,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/ovulos-calendula/tarjeta.JPG",
+  "fondoTarjeta": "#EEEDEB",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/ovulos-calendula/ficha.png"

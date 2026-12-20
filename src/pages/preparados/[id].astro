@@ -37,7 +37,7 @@ const descripcionSeo = datos.seoDescripcion.trim() || recortarSeo(datos.descripc
 const urlFicha = new URL(`/preparados/${datos.id}/`, Astro.site).href;
 const consultaTexto = `Hola Farmacia Vignolo! Quisiera consultar sobre el preparado: *${datos.titulo}* (${datos.badge}). ¿Podrían brindarme información y disponibilidad?`;
 const consultaHref = urlConsultaPreparado(sitio.whatsappNumero, datos.titulo, datos.badge);
-const catalogoHref = categoria ? `/preparados/?cat=${categoria.data.slug}` : '/preparados/';
+const catalogoHref = categoria ? `/lineas/${categoria.data.slug}/` : '/preparados/';
 const nombreLinea = categoria?.data.nombreFiltroPreparados ?? datos.badge;
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -64,7 +64,7 @@ const migaLd = {
 };
 ---
 <LayoutInterna title={tituloSeo} description={descripcionSeo} keywords={`${datos.titulo}, ${datos.badge}, Farmacia Vignolo`} preloadImagen={{ src: imagen, widths: [400, 800], sizes: '(max-width: 820px) 100vw, 440px' }}>
-  <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} turnoLabel={home.navTurno} activa="preparados" />
+  <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} cerradoEtiquetaReceta={home.cerradoEtiquetaReceta} turnoLabel={home.navTurno} activa="preparados" />
   <main id="contenido" tabindex="-1">
     <div class="page-header-d ficha-cabecera">
       <div class="wrap">

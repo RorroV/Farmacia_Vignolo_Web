@@ -3,6 +3,9 @@
   "categoria": "cosmetica",
   "titulo": "Serum Vitamina C + Ácido Hialurónico",
   "subtitulo": "Luminosidad & Tono Homogéneo",
+  "tituloCorto": "Sérum Vit C + Hialurónico",
+  "subtituloCorto": "contorno de ojos",
+  "textoCorto": "Contiene: vitamina C liposomada, vitamina E y ácido hialurónico.",
   "descripcion": "Potente antioxidante que combate radicales libres y fotoenvejecimiento. Devuelve vitalidad y luminosidad inmediata a la mirada, aclara manchas solares y unifica la textura del rostro.",
   "activos": "Vitamina C Liposomada, Ácido Hialurónico, Vitamina E",
   "presentacion": "Frasco gotero 30ml",
@@ -11,6 +14,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/serum-vitamina-c/tarjeta.jpg",
+  "fondoTarjeta": "#EEEDEB",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/serum-vitamina-c/ficha.png"

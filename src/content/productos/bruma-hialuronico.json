@@ -3,6 +3,9 @@
   "categoria": "cosmetica",
   "titulo": "Bruma de Ácido Hialurónico & Agua Termal",
   "subtitulo": "Hidratación Instantánea & Alivio Dérmico",
+  "tituloCorto": "Bruma de ácido hialurónico",
+  "subtituloCorto": "cosmética facial",
+  "textoCorto": "Contiene: urea, ácido hialurónico, alantoína y agua termal.",
   "descripcion": "Hidratación rápida, descongestión y alivio refrescante para pieles con rosácea, tirantez o calor facial. Puede reaplicarse durante el día incluso sobre el maquillaje para calmar la reactividad dérmica.",
   "activos": "Ácido Hialurónico, Urea, Alantoína, Agua Termal",
   "presentacion": "Frasco pulverizador 100ml",
@@ -11,6 +14,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/bruma-hialuronico/tarjeta.jpg",
+  "fondoTarjeta": "#F1ECF0",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/bruma-hialuronico/ficha.png"

@@ -26,7 +26,7 @@ Contenido y código
 - Las páginas temáticas
 - Copias de las redirecciones viejas (`Preparados.html/`, etc.)
 - `_astro/` con CSS, JS e imágenes optimizadas
-- Archivos de `public/`: `logo.png`, `favicon.png`, `img/`, `_redirects`, `robots.txt`
+- Archivos de `public/`: `logo.png`, `favicon.png`, `_redirects`, `robots.txt`
 - `sitemap-index.xml` y `sitemap-0.xml`, armados en el build con `https://farmaciavignolo.com`
 - Fuentes autoalojadas que Astro descarga en el build
 

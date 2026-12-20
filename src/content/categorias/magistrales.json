@@ -5,5 +5,10 @@
   "nombreFiltroPreparados": "Recetas Magistrales",
   "nombreMenu": "Recetas Magistrales",
   "icono": "fas fa-mortar-pestle",
-  "orden": 3
+  "orden": 3,
+  "titulo": "Fórmulas magistrales",
+  "descripcion": "Medicamentos preparados para una persona en particular, según la receta de su médico.",
+  "imagen": "../../assets/paginas/lab.jpg",
+  "imagenAlt": "Mesada de un laboratorio farmacéutico",
+  "guia": "medicina-ortomolecular"
 }

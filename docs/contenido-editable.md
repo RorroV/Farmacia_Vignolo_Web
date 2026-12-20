@@ -86,7 +86,6 @@ Ver [productos.md](productos.md).
 | `src/assets/paginas/` | Fotos de inicio, laboratorio e historia |
 | `src/assets/marca/` | Logos |
 | `public/logo.png` | Favicon |
-| `public/img/` | Algunas fotos públicas del sitio |
 
 Las fotos de `src/assets/` pasan por `astro:assets`. Las de `public/` se copian sin procesar.
 

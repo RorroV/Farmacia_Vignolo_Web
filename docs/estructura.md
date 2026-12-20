@@ -17,16 +17,11 @@ Farmacia_Vignolo_Web/
   scripts/                  Importación del catálogo y auditorías
   docs/                     Esta documentación
   dist/                     Salida del build (no se versiona)
-  index.html                Sitio HTML anterior
-  Preparados.html
-  Historia.html
-  Laboratorio.html
-  Articulos.html
   catalogo.json             Catálogo del sitio anterior
-  css/ js/ img/ varios/     Recursos del sitio anterior
+  varios/                   Recursos del sitio anterior
 ```
 
-Los HTML, `catalogo.json`, `css/`, `js/`, `img/` y `varios/` pertenecen al sitio anterior. El sitio actual no los usa para renderizar las páginas Astro. Siguen en el repositorio.
+`catalogo.json` y `varios/` pertenecen al sitio anterior. El sitio actual no los usa para renderizar las páginas Astro. El importador `npm run importar-catalogo` todavía lee `catalogo.json`.
 
 ## `src/`
 
@@ -108,8 +103,6 @@ Piezas del diseño actual:
 - `Entrada.astro`: plantilla de lectura que comparten las guías (`[tema]`) y las notas (`articulos/[nota]`).
 - `FotoHeroInicio.astro`: en escritorio usa la foto de la fachada del sitio anterior, a todo el ancho y con el degradé crema de izquierda a derecha. En el teléfono usa la foto de la vidriera. El HTML sale con la versión liviana y, si la conexión es buena, pide la nítida. En el teléfono la foto queda detrás del logo y el texto, con el degradé del rediseño. En esa vista el inicio sigue el HTML del rediseño: la barra de estado queda en una línea, las cifras y los chips de La Redonda se ocultan, y al final de la vitrina aparece el botón «Ver todo el catálogo». El mapa y los banners de redes quedan como estaban. El ancho del contenido y del pie sigue el contenedor del sitio anterior.
 - `Aparecer.astro`: anima una pieza al entrar en pantalla. Recibe `delay` en milisegundos para escalonar ítems. En el inicio anima las secciones. En Envianos tu receta el fondo blanco queda fijo y se anima el contenido de las dos columnas. La vitrina aparece de una, como sección. También se escalonan las dos tarjetas de liposomales y fitoterapia, los chips de La Redonda y los banners de redes. El encabezado y el logo del hero se muestran sin animación de entrada. Si el sistema pide menos movimiento (`prefers-reduced-motion`), la pieza se muestra sin animación.
-
-Quedan en `src/` componentes del diseño anterior (`TopBar`, `FooterHome`, `WhatsAppHome`, etc.). Las páginas actuales no los importan.
 
 ## Librerías
 

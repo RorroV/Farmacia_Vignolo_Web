@@ -1,36 +1,77 @@
 ---
-import { getImage, Image } from 'astro:assets';
+import { getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 
 interface Props {
   src: ImageMetadata;
+  srcMobile: ImageMetadata;
   alt: string;
+  altMobile: string;
   widths: number[];
   sizes: string;
+  widthsMobile: number[];
+  sizesMobile: string;
   calidadLiviana?: number;
 }
 
-const { src, alt, widths, sizes, calidadLiviana = 45 } = Astro.props;
+const {
+  src,
+  srcMobile,
+  alt,
+  altMobile,
+  widths,
+  sizes,
+  widthsMobile,
+  sizesMobile,
+  calidadLiviana = 45,
+} = Astro.props;
+
+const liviana = await getImage({ src, widths, sizes, format: 'webp', quality: calidadLiviana });
 const nitida = await getImage({ src, widths, sizes, format: 'webp' });
+const livianaMobile = await getImage({ src: srcMobile, widths: widthsMobile, sizes: sizesMobile, format: 'webp', quality: calidadLiviana });
+const nitidaMobile = await getImage({ src: srcMobile, widths: widthsMobile, sizes: sizesMobile, format: 'webp' });
 ---
-<Image
-  src={src}
-  alt={alt}
-  class="hero-d-foto"
-  loading="eager"
-  fetchpriority="high"
-  decoding="sync"
-  widths={widths}
-  sizes={sizes}
-  quality={calidadLiviana}
-  data-hero-inicio
-  data-nitida-src={nitida.src}
-  data-nitida-srcset={nitida.srcSet.attribute}
-/>
+<picture>
+  <source
+    media="(max-width: 820px)"
+    srcset={livianaMobile.srcSet.attribute}
+    sizes={sizesMobile}
+    data-hero-fuente-mobile
+    data-nitida-srcset={nitidaMobile.srcSet.attribute}
+  />
+  <img
+    src={liviana.src}
+    srcset={liviana.srcSet.attribute}
+    sizes={sizes}
+    alt={alt}
+    class="hero-d-foto"
+    loading="eager"
+    fetchpriority="high"
+    decoding="sync"
+    width={liviana.attributes.width}
+    height={liviana.attributes.height}
+    data-hero-inicio
+    data-alt-desktop={alt}
+    data-alt-mobile={altMobile}
+    data-nitida-src={nitida.src}
+    data-nitida-srcset={nitida.srcSet.attribute}
+  />
+</picture>
 <script is:inline>
   (function () {
     var foto = document.querySelector('[data-hero-inicio]');
+    var fuenteMobile = document.querySelector('[data-hero-fuente-mobile]');
     if (!foto) return;
+
+    var consultaMobile = window.matchMedia('(max-width: 820px)');
+
+    function esMobile() {
+      return consultaMobile.matches;
+    }
+
+    function sincronizarAlt() {
+      foto.alt = esMobile() ? foto.getAttribute('data-alt-mobile') : foto.getAttribute('data-alt-desktop');
+    }
 
     function conexionBuena() {
       var conexion = navigator.connection;
@@ -39,6 +80,13 @@ const nitida = await getImage({ src, widths, sizes, format: 'webp' });
 
     function aplicarNitida() {
       if (foto.getAttribute('data-hero-calidad') === 'nitida' || !conexionBuena()) return;
+      if (esMobile() && fuenteMobile) {
+        var srcsetMobile = fuenteMobile.getAttribute('data-nitida-srcset');
+        if (!srcsetMobile) return;
+        foto.setAttribute('data-hero-calidad', 'nitida');
+        fuenteMobile.srcset = srcsetMobile;
+        return;
+      }
       var src = foto.getAttribute('data-nitida-src');
       var srcset = foto.getAttribute('data-nitida-srcset');
       if (!src || !srcset) return;
@@ -56,6 +104,12 @@ const nitida = await getImage({ src, widths, sizes, format: 'webp' });
       window.setTimeout(aplicarNitida, 600);
     }
 
+    sincronizarAlt();
+    consultaMobile.addEventListener('change', function () {
+      foto.removeAttribute('data-hero-calidad');
+      sincronizarAlt();
+      pedirNitida();
+    });
     pedirNitida();
     if (navigator.connection && navigator.connection.addEventListener) {
       navigator.connection.addEventListener('change', pedirNitida);

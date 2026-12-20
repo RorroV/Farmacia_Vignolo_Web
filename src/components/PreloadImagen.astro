@@ -7,9 +7,10 @@ interface Props {
   widths: number[];
   sizes: string;
   quality?: number;
+  media?: string;
 }
 
-const { src, widths, sizes, quality } = Astro.props;
+const { src, widths, sizes, quality, media } = Astro.props;
 const imagen = await getImage({ src, widths, sizes, format: 'webp', quality });
 ---
-<link rel="preload" as="image" href={imagen.src} imagesrcset={imagen.srcSet.attribute} imagesizes={sizes} fetchpriority="high" />
+<link rel="preload" as="image" href={imagen.src} imagesrcset={imagen.srcSet.attribute} imagesizes={sizes} media={media} fetchpriority="high" />

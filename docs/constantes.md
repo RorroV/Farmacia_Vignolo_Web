@@ -138,8 +138,8 @@ Si no hay texto, queda `https://wa.me/<whatsappNumero>`.
 | `--oscuro` | `#12100D` |
 | `--footer` | `#2F2B22` |
 | `--radio` | `999px` |
-| `--max` | `1360px` |
-| `--lado` | `40px` en escritorio. En teléfono, `16px` en páginas internas y `20px` en el inicio |
+| `--max` | `1320px` desde 1400px de ancho. `1140px` entre 1200 y 1399. `960px` entre 821 y 1199. En teléfono, el ancho completo |
+| `--lado` | `12px` en escritorio, el mismo margen del contenedor del sitio anterior. En teléfono, `16px` |
 | `--font-display` | Cinzel, Cinzel Decorative, Playfair Display |
 | `--font-serif` | Playfair Display |
 | `--font-body` | Alegreya |

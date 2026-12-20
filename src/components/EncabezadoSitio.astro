@@ -13,10 +13,18 @@ interface Props {
     widths: number[];
     sizes: string;
     quality?: number;
+    media?: string;
+  };
+  preloadImagenMobile?: {
+    src: ImageMetadata;
+    widths: number[];
+    sizes: string;
+    quality?: number;
+    media?: string;
   };
 }
 
-const { title, description, keywords, preloadImagen } = Astro.props;
+const { title, description, keywords, preloadImagen, preloadImagenMobile } = Astro.props;
 const sitio = await cargarSitio();
 const titulo = title.trim();
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
@@ -59,7 +67,8 @@ const datosEstructurados = {
 <link rel="canonical" href={canonical} />
 <link rel="sitemap" href="/sitemap-index.xml" />
 <link rel="icon" type="image/png" href="/favicon.png" />
-{preloadImagen && <PreloadImagen src={preloadImagen.src} widths={preloadImagen.widths} sizes={preloadImagen.sizes} quality={preloadImagen.quality} />}
+{preloadImagen && <PreloadImagen src={preloadImagen.src} widths={preloadImagen.widths} sizes={preloadImagen.sizes} quality={preloadImagen.quality} media={preloadImagen.media} />}
+{preloadImagenMobile && <PreloadImagen src={preloadImagenMobile.src} widths={preloadImagenMobile.widths} sizes={preloadImagenMobile.sizes} quality={preloadImagenMobile.quality} media={preloadImagenMobile.media} />}
 <Font cssVariable="--font-jakarta" preload />
 <Font cssVariable="--font-cinzel" preload />
 <Font cssVariable="--font-playfair" />

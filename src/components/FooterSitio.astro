@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import logoPositivo from '../assets/marca/logo-positivo.png';
+import IconoIr from './IconoIr.astro';
 import NuevaPestana from './NuevaPestana.astro';
 import { urlWhatsapp } from '../lib/catalogo';
 
@@ -58,8 +59,8 @@ const temas = (await getCollection('temas')).sort((a, b) => a.data.orden - b.dat
           {especialidades.map((item) => (
             <li>
               <a href={item.href}>
-                <svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg>
                 {item.texto}
+                <IconoIr />
               </a>
             </li>
           ))}
@@ -68,30 +69,30 @@ const temas = (await getCollection('temas')).sort((a, b) => a.data.orden - b.dat
       <nav aria-label="Enlaces">
         <h2 class="footer-title">Farmacia</h2>
         <ul class="footer-links">
-          <li><a href="/preparados/"><svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg> Catálogo</a></li>
-          <li><a href="/laboratorio/"><svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg> Laboratorio</a></li>
-          <li><a href="/historia/"><svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg> Historia</a></li>
-          <li><a href="/articulos/"><svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg> Preguntas</a></li>
+          <li><a href="/preparados/">Catálogo<IconoIr /></a></li>
+          <li><a href="/laboratorio/">Laboratorio<IconoIr /></a></li>
+          <li><a href="/historia/">Historia<IconoIr /></a></li>
+          <li><a href="/articulos/">Preguntas<IconoIr /></a></li>
           <li>
             <details class="footer-temas">
               <summary>
-                <svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg>
+                <svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
                 Temas
               </summary>
               <ul>
                 {temas.map((tema) => (
                   <li>
                     <a href={`/${tema.data.slug}/`}>
-                      <svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg>
                       {tema.data.breadcrumb}
+                      <IconoIr />
                     </a>
                   </li>
                 ))}
               </ul>
             </details>
           </li>
-          <li><a href={recetaHref} target="_blank" rel="noopener noreferrer"><svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg> Enviar receta<NuevaPestana /></a></li>
-          <li><a href="/#contacto"><svg class="footer-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l6 6-6 6"/></svg> Contacto</a></li>
+          <li><a href={recetaHref} target="_blank" rel="noopener noreferrer">Enviar receta<NuevaPestana /><IconoIr /></a></li>
+          <li><a href="/#contacto">Contacto<IconoIr /></a></li>
         </ul>
       </nav>
       <div class="footer-col">

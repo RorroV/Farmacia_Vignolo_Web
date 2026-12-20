@@ -214,9 +214,9 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
         <p class="pretag" style="color:#E9A964">{pagina.barrioPretag}</p>
         <h2>{pagina.barrioTitulo}</h2>
         <p class="historia-lead">{pagina.barrioLead}</p>
-        <ul class="chips chips-historia">
+        <ul class="chips chips-historia" data-aparecer>
           {pagina.barrioAtributos.map((atributo: string, i: number) => (
-            <Aparecer etiqueta="li" delay={i * 80} distancia={50}><span>{atributo}</span></Aparecer>
+            <li style={`--i: ${i}`}><span>{atributo}<svg aria-hidden="true"><rect width="100%" height="100%" rx="18.5" pathLength="1"></rect></svg></span></li>
           ))}
         </ul>
         <p class="historia-cta"><a class="btn-claro" href="/historia/">{pagina.historiaCta}</a></p>

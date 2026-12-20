@@ -1,0 +1,55 @@
+---
+interface Props {
+  etiqueta?: 'div' | 'section' | 'article' | 'footer' | 'a' | 'li' | 'button';
+  class?: string;
+  id?: string;
+  delay?: number;
+  distancia?: number;
+  href?: string;
+  [clave: string]: unknown;
+}
+
+const {
+  etiqueta = 'div',
+  class: className,
+  id,
+  delay = 0,
+  distancia = 50,
+  href,
+  ...resto
+} = Astro.props;
+const Etiqueta = etiqueta;
+---
+<Etiqueta
+  class:list={['aparecer', className]}
+  id={id}
+  href={href}
+  data-aparecer
+  style={`--aparecer-delay: ${delay}ms; --aparecer-distancia: ${distancia}px`}
+  {...resto}
+>
+  <slot />
+</Etiqueta>
+
+<style>
+  :global(.js-aparecer) .aparecer {
+    opacity: 0;
+    transform: translateY(var(--aparecer-distancia, 50px));
+    transition: opacity 0.7s ease, transform 0.7s ease;
+    transition-delay: var(--aparecer-delay, 0ms);
+  }
+  :global(.js-aparecer) .aparecer.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    :global(.js-aparecer) .aparecer,
+    .aparecer {
+      opacity: 1;
+      transform: none;
+      transition: none;
+      transition-delay: 0ms;
+    }
+  }
+</style>

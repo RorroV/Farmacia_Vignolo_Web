@@ -1,0 +1,59 @@
+---
+import { Image } from 'astro:assets';
+import BarraSitio from './BarraSitio.astro';
+import NavSitio from './NavSitio.astro';
+import logo from '../assets/marca/logo.png';
+import logoClaro from '../assets/marca/logo-positivo.png';
+import type { HorariosSemana } from '../lib/horarios';
+import { textoFranjasCorto } from '../lib/horarios';
+
+interface Props {
+  sitio: {
+    zonaHoraria: string;
+    horarios: HorariosSemana;
+    direccionCorta: string;
+    telefonoTel: string;
+    telefonoVisible: string;
+    turnoUrl: string;
+  };
+  abiertoEtiqueta: string;
+  cerradoEtiqueta: string;
+  turnoLabel: string;
+  activa?: 'inicio' | 'preparados' | 'laboratorio' | 'historia' | 'articulos';
+  inicio?: boolean;
+}
+
+const { sitio, abiertoEtiqueta, cerradoEtiqueta, turnoLabel, activa, inicio = false } = Astro.props;
+---
+<div class="cabecera-hueco" data-cabecera-hueco hidden></div>
+<header class:list={['cabecera-sitio', inicio && 'cabecera-inicio']} data-cabecera>
+  <BarraSitio sitio={sitio} abiertoEtiqueta={abiertoEtiqueta} cerradoEtiqueta={cerradoEtiqueta} />
+  <div class="cabecera-fila">
+    <div class="cabecera-fila-inner">
+      <a class="cabecera-marca" href="/" data-cabecera-marca>
+        <Image src={logo} alt="" class="nav-logo-color" width={104} height={104} />
+        <Image src={logoClaro} alt="" class="nav-logo-claro" width={104} height={104} />
+        <span>Farmacia Vignolo</span>
+      </a>
+      <div class="cabecera-meta">
+        <span class="barra-estado cabecera-estado" data-estado-farmacia aria-live="polite">
+          <span class="barra-punto" aria-hidden="true"></span>
+          <span class="barra-icono-cerrado" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"></path>
+              <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+              <path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"></path>
+              <path d="M2 7h20"></path>
+              <path d="M22 7v3a2 2 0 0 1-2 2 2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7"></path>
+            </svg>
+          </span>
+          <strong data-estado-etiqueta>Horario de atención</strong>
+        </span>
+        <span class="cabecera-horario">Lun-Vie {textoFranjasCorto(sitio.horarios.lunes)} · Sáb {textoFranjasCorto(sitio.horarios.sabado)}</span>
+        <span class="cabecera-horario-corto">{textoFranjasCorto(sitio.horarios.lunes).replaceAll(':00', '').replaceAll(' y ', ' · ')}</span>
+        <a class="cabecera-tel" href={`tel:${sitio.telefonoTel}`}>{sitio.telefonoVisible}</a>
+      </div>
+      <NavSitio activa={activa} turnoUrl={sitio.turnoUrl} turnoLabel={turnoLabel} />
+    </div>
+  </div>
+</header>

@@ -38,7 +38,8 @@ const configHorario = JSON.stringify({
         </svg>
       </span>
       <strong data-estado-etiqueta>Horario de atención</strong>
-      · {textoHorariosBarra(sitio.horarios)}
+      <span class="barra-horas">· {textoHorariosBarra(sitio.horarios)}</span>
+      <span class="barra-cierre-mobile" data-barra-cierre></span>
     </span>
     <span class="barra-datos">
       <a href="/#contacto">{sitio.direccionCorta}</a>

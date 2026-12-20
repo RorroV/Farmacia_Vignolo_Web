@@ -1,4 +1,4 @@
-import { estaAbierto, type HorariosSemana } from '../lib/horarios';
+import { estaAbierto, textoCierreCorto, type HorariosSemana } from '../lib/horarios';
 
 type ConfigHorario = {
   zonaHoraria: string;
@@ -19,10 +19,13 @@ export function actualizarEstadoHorario() {
 
   const abierto = estaAbierto(config.horarios, config.zonaHoraria);
   const etiqueta = abierto ? config.abiertoEtiqueta : config.cerradoEtiqueta;
+  const cierre = abierto ? textoCierreCorto(config.horarios, config.zonaHoraria) : '';
 
   document.querySelectorAll<HTMLElement>('[data-estado-farmacia]').forEach((bloque) => {
     bloque.dataset.abierto = abierto ? 'true' : 'false';
     const texto = bloque.querySelector('[data-estado-etiqueta]');
     if (texto) texto.textContent = etiqueta;
+    const cierreNodo = bloque.querySelector('[data-barra-cierre]');
+    if (cierreNodo) cierreNodo.textContent = cierre;
   });
 }

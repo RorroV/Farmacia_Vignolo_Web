@@ -139,6 +139,7 @@ Si no hay texto, queda `https://wa.me/<whatsappNumero>`.
 | `--footer` | `#2F2B22` |
 | `--radio` | `999px` |
 | `--max` | `1360px` |
+| `--lado` | `40px` en escritorio. En teléfono, `16px` en páginas internas y `20px` en el inicio |
 | `--font-display` | Cinzel, Cinzel Decorative, Playfair Display |
 | `--font-serif` | Playfair Display |
 | `--font-body` | Alegreya |

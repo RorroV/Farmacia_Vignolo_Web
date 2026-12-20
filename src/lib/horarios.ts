@@ -61,6 +61,19 @@ export function textoFranjas(franjas: FranjaHoraria[]) {
   return franjas.map((franja) => `${horaVisible(franja.desde)} a ${horaVisible(franja.hasta)} hs`).join(' y ');
 }
 
+export function textoFranjasCorto(franjas: FranjaHoraria[]) {
+  if (franjas.length === 0) return 'Cerrado';
+  return franjas.map((franja) => `${horaVisible(franja.desde)}–${horaVisible(franja.hasta)}`).join(' y ');
+}
+
 export function textoHorariosBarra(horarios: HorariosSemana) {
   return `Lun-Vie: ${textoFranjas(horarios.lunes)} | Sáb: ${textoFranjas(horarios.sabado)}`;
+}
+
+export function textoCierreCorto(horarios: HorariosSemana, zonaHoraria: string, fecha = new Date()) {
+  const ahora = partesEnZona(zonaHoraria, fecha);
+  if (!ahora.dia) return '';
+  const franja = horarios[ahora.dia].find((item) => ahora.minutos >= minutos(item.desde) && ahora.minutos < minutos(item.hasta));
+  if (!franja) return '';
+  return `· cierra ${horaVisible(franja.hasta)}`;
 }

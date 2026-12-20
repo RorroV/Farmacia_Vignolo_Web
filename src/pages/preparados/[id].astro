@@ -1,7 +1,6 @@
 ---
 import LayoutInterna from '../../layouts/LayoutInterna.astro';
-import BarraSitio from '../../components/BarraSitio.astro';
-import NavSitio from '../../components/NavSitio.astro';
+import CabeceraSitio from '../../components/CabeceraSitio.astro';
 import FooterSitio from '../../components/FooterSitio.astro';
 import WhatsAppFlotante from '../../components/WhatsAppFlotante.astro';
 import { Image, getImage } from 'astro:assets';
@@ -65,12 +64,7 @@ const migaLd = {
 };
 ---
 <LayoutInterna title={tituloSeo} description={descripcionSeo} keywords={`${datos.titulo}, ${datos.badge}, Farmacia Vignolo`} preloadImagen={{ src: imagen, widths: [400, 800], sizes: '(max-width: 820px) 100vw, 440px' }}>
-  <header class="cabecera-sitio">
-    <BarraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} />
-    <div class="wrap" style="padding-top:20px">
-      <NavSitio activa="preparados" turnoUrl={sitio.turnoUrl} turnoLabel={home.navTurno} marca />
-    </div>
-  </header>
+  <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} turnoLabel={home.navTurno} activa="preparados" />
   <main id="contenido" tabindex="-1">
     <div class="page-header-d ficha-cabecera">
       <div class="wrap">

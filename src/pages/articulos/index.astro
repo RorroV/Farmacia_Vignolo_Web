@@ -1,7 +1,6 @@
 ---
 import LayoutInterna from '../../layouts/LayoutInterna.astro';
-import BarraSitio from '../../components/BarraSitio.astro';
-import NavSitio from '../../components/NavSitio.astro';
+import CabeceraSitio from '../../components/CabeceraSitio.astro';
 import FooterSitio from '../../components/FooterSitio.astro';
 import WhatsAppFlotante from '../../components/WhatsAppFlotante.astro';
 import { Image } from 'astro:assets';
@@ -17,12 +16,7 @@ const articulos = (await getCollection('articulos')).sort((a, b) => a.data.orden
 const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
 ---
 <LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo} preloadImagen={{ src: articulos[0].data.imagen, widths: [320, 640, 960], sizes: '(max-width: 820px) 100vw, 320px' }}>
-  <header class="cabecera-sitio">
-    <BarraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} />
-    <div class="wrap" style="padding-top:20px">
-      <NavSitio activa="articulos" turnoUrl={sitio.turnoUrl} turnoLabel={home.navTurno} marca />
-    </div>
-  </header>
+  <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} turnoLabel={home.navTurno} activa="articulos" />
   <main id="contenido" tabindex="-1">
   <div class="page-header-d">
     <div class="wrap">

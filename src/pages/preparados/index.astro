@@ -1,7 +1,6 @@
 ---
 import LayoutInterna from '../../layouts/LayoutInterna.astro';
-import BarraSitio from '../../components/BarraSitio.astro';
-import NavSitio from '../../components/NavSitio.astro';
+import CabeceraSitio from '../../components/CabeceraSitio.astro';
 import FooterSitio from '../../components/FooterSitio.astro';
 import WhatsAppFlotante from '../../components/WhatsAppFlotante.astro';
 import TarjetaPreparado from '../../components/TarjetaPreparado.astro';
@@ -22,12 +21,7 @@ const productosModal = productos.map(({ id, titulo, subtitulo, descripcion, acti
 const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
 ---
 <LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo} preloadImagen={{ src: productos[0].imagenTarjeta, widths: [320, 480, 640], sizes: '(max-width: 820px) 92vw, 360px' }}>
-  <header class="cabecera-sitio">
-    <BarraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} />
-    <div class="wrap" style="padding-top:20px">
-      <NavSitio activa="preparados" turnoUrl={sitio.turnoUrl} turnoLabel={home.navTurno} marca />
-    </div>
-  </header>
+  <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} turnoLabel={home.navTurno} activa="preparados" />
   <main id="contenido" tabindex="-1">
   <div class="page-header-d">
     <div class="wrap">

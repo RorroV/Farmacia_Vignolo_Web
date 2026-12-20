@@ -1,7 +1,6 @@
 ---
 import LayoutHome from '../layouts/LayoutHome.astro';
-import BarraSitio from '../components/BarraSitio.astro';
-import NavSitio from '../components/NavSitio.astro';
+import CabeceraSitio from '../components/CabeceraSitio.astro';
 import FooterSitio from '../components/FooterSitio.astro';
 import WhatsAppFlotante from '../components/WhatsAppFlotante.astro';
 import IconoLinea from '../components/IconoLinea.astro';
@@ -11,6 +10,8 @@ import EnlaceFicha from '../components/EnlaceFicha.astro';
 import ModalVerMas from '../components/ModalVerMas.astro';
 import DatosModal from '../components/DatosModal.astro';
 import FotoHeroInicio from '../components/FotoHeroInicio.astro';
+import FotoCosmetica from '../components/FotoCosmetica.astro';
+import Aparecer from '../components/Aparecer.astro';
 import { Image } from 'astro:assets';
 import logo from '../assets/marca/logo.png';
 import heroVidriera from '../assets/paginas/hero-vidriera.jpg';
@@ -20,7 +21,7 @@ import videoLibro from '../assets/paginas/video-libro.jpg';
 import fotoLiposomales from '../assets/paginas/melatonina-liposomal.jpg';
 import fotoFitoterapia from '../assets/paginas/fitoterapia-gotero.jpg';
 import { cargarCategoriasOrdenadas, cargarPagina, cargarProductosPublicados, cargarSitio, productosPorIds, urlWhatsapp } from '../lib/catalogo';
-import { textoFranjas, textoHorariosBarra } from '../lib/horarios';
+import { textoFranjas, textoFranjasCorto } from '../lib/horarios';
 import { urlAficheTurnos } from '../lib/turno';
 
 const sitio = await cargarSitio();
@@ -39,15 +40,10 @@ const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
 const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
 ---
 <LayoutHome title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo} preloadImagen={{ src: heroVidriera, widths: [412, 824, 1280, 1600], sizes: '(max-width: 820px) 100vw, 62vw', quality: 45 }}>
-  <header class="cabecera-sitio">
-    <BarraSitio sitio={sitio} abiertoEtiqueta={pagina.abiertoEtiqueta} cerradoEtiqueta={pagina.cerradoEtiqueta} />
-  </header>
+  <CabeceraSitio sitio={sitio} abiertoEtiqueta={pagina.abiertoEtiqueta} cerradoEtiqueta={pagina.cerradoEtiqueta} turnoLabel={pagina.navTurno} activa="inicio" inicio />
   <section class="hero-d">
     <FotoHeroInicio src={heroVidriera} alt="Frente de Farmacia Vignolo con sus vidrieras" widths={[412, 824, 1280, 1600]} sizes="(max-width: 820px) 100vw, 62vw" />
     <div class="hero-d-velo" aria-hidden="true"></div>
-    <div class="hero-d-nav">
-      <NavSitio activa="inicio" turnoUrl={sitio.turnoUrl} turnoLabel={pagina.navTurno} />
-    </div>
     <div class="hero-d-copy" id="contenido" tabindex="-1">
       <div class="hero-marca">
         <Image src={logo} alt="" class="hero-logo" loading="eager" width={300} height={300} />
@@ -63,7 +59,7 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
   </section>
 
   <main id="contenido-principal">
-  <section class="lineas-d" id="lineas">
+  <Aparecer etiqueta="section" class="lineas-d" id="lineas" distancia={50}>
     <div class="lineas-d-inner">
       <h2 class="pretag">{pagina.burbujasPretag}</h2>
       <div class="lineas-grid">
@@ -83,17 +79,20 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
         ))}
       </div>
     </div>
-  </section>
+  </Aparecer>
 
   <section class="receta-d">
-    <div class="receta-d-inner">
-      <div>
+    <Aparecer class="receta-d-inner" distancia={50}>
+      <div class="receta-copy">
         <span class="chip-abierto" data-estado-farmacia aria-live="polite"><span class="barra-punto" aria-hidden="true"></span><span data-estado-etiqueta>Horario de atención</span></span>
-        <h2>{pagina.recetaTitulo}<br /><em>{pagina.recetaTituloEm}</em></h2>
+        <h2>{pagina.recetaTitulo}{' '}<br /><em>{pagina.recetaTituloEm}</em></h2>
         <p class="receta-texto">{pagina.recetaTexto}</p>
         <div class="hero-ctas">
-          <a class="btn-wa" href={recetaHref} target="_blank" rel="noopener noreferrer">{pagina.recetaCta}<NuevaPestana /></a>
-          <a href="#como">{pagina.recetaComo}</a>
+          <a class="btn-receta" href={recetaHref} target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>
+            {pagina.recetaCta}<NuevaPestana />
+          </a>
+          <a class="receta-como" href="#como">{pagina.recetaComo}</a>
         </div>
         <form class="buscador-caja" role="search" action="/preparados/" method="get">
           <label for="q-home">{pagina.buscadorLabel}</label>
@@ -120,36 +119,37 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
         </ol>
         <div class="como-foto">
           <Image src={heroVidriera} alt="Frente de Farmacia Vignolo" widths={[400, 800]} sizes="(max-width: 820px) 92vw, 420px" loading="lazy" />
-          <div class="como-horario"><strong style="color:#fff">Horarios</strong><br />{textoHorariosBarra(sitio.horarios)}</div>
+          <div class="como-horario"><strong>Lun a vie</strong> {textoFranjasCorto(sitio.horarios.lunes)}<br /><strong>Sáb</strong> {textoFranjasCorto(sitio.horarios.sabado)}</div>
         </div>
       </aside>
-    </div>
+    </Aparecer>
   </section>
 
-  <section class="bloque-cosmetica" id="preparados">
+  <Aparecer etiqueta="section" class="bloque-cosmetica" id="preparados" distancia={50}>
     <div class="bloque-cosmetica-inner">
       <div class="cosmetica-top">
-        <div>
+        <div class="cosmetica-copy">
           <p class="pretag">{pagina.cosmeticaPretag}</p>
           <h2 class="titulo-seccion">{pagina.cosmeticaTitulo}</h2>
           <div class="raya" aria-hidden="true"></div>
           <p class="texto-alegreya">{pagina.cosmeticaTexto}</p>
-          <a href="/preparados/?cat=cosmetica">{pagina.cosmeticaCta}</a>
+          <a class="cosmetica-cta" href="/preparados/?cat=cosmetica">{pagina.cosmeticaCta}</a>
         </div>
         <div class="foto-ancha">
-          <Image src={lineaCosmetica} alt="Productos de la línea cosmética con etiqueta Farmacia Vignolo" widths={[400, 580, 800]} sizes="(max-width: 820px) 92vw, 420px" loading="lazy" />
+          <FotoCosmetica src={lineaCosmetica} alt="Productos de la línea cosmética con etiqueta Farmacia Vignolo" />
         </div>
       </div>
       <div class="grid-cosmetica">
         {cosmetica.map((producto) => <TarjetaInicio producto={producto} pie={pagina.cosmeticaPie} whatsappNumero={sitio.whatsappNumero} />)}
       </div>
+      <a class="cosmetica-cta-mobile" href="/preparados/?cat=cosmetica">{pagina.cosmeticaCta}</a>
     </div>
-  </section>
+  </Aparecer>
 
-  <section class="bloque-vitrina" id="vitrina">
+  <Aparecer etiqueta="section" class="bloque-vitrina" id="vitrina" distancia={50}>
     <div class="bloque-vitrina-inner">
       <div class="vitrina-head">
-        <div>
+        <div class="vitrina-copy">
           <p class="pretag">{pagina.vitrinaPretag}</p>
           <h2 class="titulo-seccion">{pagina.vitrinaTitulo}</h2>
         </div>
@@ -181,6 +181,7 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
           <div class="vitrina-mobile-item">
             <button type="button" class="vitrina-item vitrina-item-mobile btn-ver-mas" data-id={producto.id} data-slide={producto.imagenFichaSrc} aria-label={`Ver más sobre ${producto.titulo}`}>
               <Image src={producto.imagenTarjeta} alt="" widths={[150, 300]} sizes="150px" loading="lazy" />
+              <span class="estante-mobile" aria-hidden="true"></span>
               <strong>{producto.titulo}</strong>
               <span>{producto.subtitulo}</span>
             </button>
@@ -188,17 +189,18 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
           </div>
         ))}
       </div>
+      <a class="vitrina-cta-mobile" href="/preparados/">Ver todo el catálogo</a>
     </div>
-  </section>
+  </Aparecer>
 
-  <section class="bloque-doble" id="liposomales-fito">
+  <Aparecer etiqueta="section" class="bloque-doble" id="liposomales-fito" distancia={50}>
     <div class="bloque-doble-inner">
       <div class="doble-grid">
-        <article class="tarjeta-linea">
+        <Aparecer etiqueta="article" class="tarjeta-linea" delay={0} distancia={50}>
           <div class="tarjeta-linea-foto"><Image src={fotoLiposomales} alt="Sérum y crema de Melatonina liposomal con etiqueta Vignolo" widths={[400, 800]} sizes="(max-width: 820px) 92vw, 520px" loading="lazy" /></div>
           <div class="tarjeta-linea-cuerpo">
             <p class="pretag">{pagina.liposomalesPretag}</p>
-            <h2 class="titulo-seccion" style="font-size:36px">{pagina.liposomalesTitulo}</h2>
+            <h2 class="titulo-seccion">{pagina.liposomalesTitulo}</h2>
             <p>{pagina.liposomalesTexto}</p>
             <ul class="chips">
               {pagina.liposomalesChips.map((chip: { texto: string; q: string }) => (
@@ -207,12 +209,12 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
             </ul>
             <a href="/preparados/?cat=liposomales">{pagina.liposomalesCta}</a>
           </div>
-        </article>
-        <article class="tarjeta-linea">
+        </Aparecer>
+        <Aparecer etiqueta="article" class="tarjeta-linea" delay={140} distancia={50}>
           <div class="tarjeta-linea-foto"><Image src={fotoFitoterapia} alt="Frasco gotero con tintura junto a hierbas secas y una planta" widths={[400, 800]} sizes="(max-width: 820px) 92vw, 520px" loading="lazy" /></div>
           <div class="tarjeta-linea-cuerpo">
             <p class="pretag" style="color:#4E6B3A">{pagina.fitoPretag}</p>
-            <h2 class="titulo-seccion" style="font-size:36px">{pagina.fitoTitulo}</h2>
+            <h2 class="titulo-seccion">{pagina.fitoTitulo}</h2>
             <div class="fito-mini">
               {fito.map((producto) => (
                 <div class="fito-mini-item">
@@ -227,38 +229,40 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
             <p>{pagina.fitoAviso}</p>
             <a href="/preparados/?cat=fitoterapia">{pagina.fitoCta}</a>
           </div>
-        </article>
+        </Aparecer>
       </div>
     </div>
-  </section>
+  </Aparecer>
 
-  <section class="historia-d" id="historia">
+  <Aparecer etiqueta="section" class="historia-d" id="historia" distancia={150}>
     <div class="historia-d-inner">
       <div class="historia-foto">
         <Image src={redondaNoche} alt="La Redonda de noche: el local circular de Farmacia Vignolo iluminado" widths={[400, 800, 1200]} sizes="(max-width: 820px) 100vw, 50vw" loading="lazy" />
       </div>
-      <div>
+      <div class="historia-copy">
         <p class="pretag" style="color:#E9A964">{pagina.barrioPretag}</p>
         <h2>{pagina.barrioTitulo}</h2>
         <p class="historia-lead">{pagina.barrioLead}</p>
         <ul class="chips">
-          {pagina.barrioAtributos.map((atributo: string) => <li><span>{atributo}</span></li>)}
+          {pagina.barrioAtributos.map((atributo: string, i: number) => (
+            <Aparecer etiqueta="li" delay={i * 80} distancia={50}><span>{atributo}</span></Aparecer>
+          ))}
         </ul>
         <p><a class="btn-claro" href="/historia/">{pagina.historiaCta}</a></p>
         <a class="video-card" href={`https://www.youtube.com/watch?v=${pagina.youtubeId}`} target="_blank" rel="noopener noreferrer">
           <Image src={videoLibro} alt="" widths={[320, 640]} sizes="(max-width: 820px) 92vw, 420px" loading="lazy" />
           <span>
             <span class="pretag" style="color:#E9A964">{pagina.videoEtiqueta}</span>
-            <strong style="display:block;font-family:var(--font-serif);font-size:20px;color:#FBF5EA">{pagina.videoTitulo}</strong>
+            <strong class="video-titulo">{pagina.videoTitulo}</strong>
             <span>{pagina.videoMeta}</span>
             <span class="sr-only">Se abre en una pestaña nueva</span>
           </span>
         </a>
       </div>
     </div>
-  </section>
+  </Aparecer>
 
-  <section class="contact-section" id="contacto">
+  <Aparecer etiqueta="section" class="contact-section" id="contacto" distancia={50}>
     <div class="wrap">
       <div class="contact-grid">
         <div class="contact-info-card">
@@ -336,13 +340,13 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
         </div>
       </div>
     </div>
-  </section>
+  </Aparecer>
 
-  <section id="publicaciones" class="instagram-posts-section">
+  <Aparecer etiqueta="section" class="instagram-posts-section" id="publicaciones" distancia={50}>
     <div class="wrap">
       <h2 class="redes-titulo">¡Seguinos en nuestras redes!</h2>
       <div class="redes-banners">
-        <div class="instagram-profile-banner">
+        <Aparecer class="instagram-profile-banner" delay={0} distancia={50}>
           <div class="redes-perfil">
             <div class="ig-avatar-ring">
               <Image src={logo} alt="Farmacia Vignolo en Instagram" class="ig-avatar-img" width={108} height={108} loading="lazy" />
@@ -362,9 +366,9 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
             <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm5 4.5A4.5 4.5 0 1 0 16.5 12 4.5 4.5 0 0 0 12 7.5zm0 7.4A2.9 2.9 0 1 1 14.9 12 2.9 2.9 0 0 1 12 14.9zM17.7 6.3a1 1 0 1 0 1 1 1 1 0 0 0-1-1z"/></svg>
             <span>Seguir</span>
           </a>
-        </div>
+        </Aparecer>
 
-        <div class="facebook-profile-banner">
+        <Aparecer class="facebook-profile-banner" delay={140} distancia={50}>
           <div class="redes-perfil">
             <div class="fb-avatar-ring">
               <Image src={logo} alt="Farmacia Vignolo en Facebook" class="fb-avatar-img" width={108} height={108} loading="lazy" />
@@ -384,10 +388,10 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
             <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"/></svg>
             <span>Seguir</span>
           </a>
-        </div>
+        </Aparecer>
       </div>
     </div>
-  </section>
+  </Aparecer>
   </main>
 
   <FooterSitio sitio={sitio} especialidades={pagina.footerEspecialidades} copy={pagina.footerCopy} aviso={pagina.footerAviso} sloganFooter={pagina.footerSlogan} />
@@ -396,4 +400,6 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
   <DatosModal productos={productosModal} whatsappNumero={sitio.whatsappNumero} />
   <script src="../scripts/nav-movil.ts"></script>
   <script src="../scripts/sitio.ts"></script>
+  <script src="../scripts/aparecer.ts"></script>
+  <script src="../scripts/foto-cosmetica.ts"></script>
 </LayoutHome>

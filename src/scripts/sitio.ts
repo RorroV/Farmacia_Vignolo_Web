@@ -1,4 +1,5 @@
 import { actualizarEstadoHorario } from './horario';
+import './cabecera';
 
 document.documentElement.classList.add('js-ready');
 actualizarEstadoHorario();

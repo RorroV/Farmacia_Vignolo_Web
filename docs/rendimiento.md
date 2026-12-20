@@ -9,6 +9,7 @@ El sitio se mide con Lighthouse sobre el build de producción, en desktop, en mo
 - En el inicio, el HTML y la precarga usan una versión más liviana de la foto de la vidriera, calidad 45. Cuando esa foto ya cargó, el script espera un momento y, si el navegador informa una conexión `4g` y no está activo el ahorro de datos, pide la versión nítida. Chrome y Android dan esa señal. Safari no: en iPhone la visita se queda con la foto liviana.
 - El favicon es `public/favicon.png`, una versión chica del logo.
 - Las fotos de tarjetas, galerías y logos se generan en varios anchos. El navegador elige el tamaño que necesita.
+- La foto de la línea cosmética carga en diferido. Cuando la sección se acerca a la pantalla, si la conexión es buena, se pide el archivo completo del original.
 - El menú móvil, los filtros y el modal son scripts chicos. No se descarga React para esas interacciones.
 
 ## SEO técnico

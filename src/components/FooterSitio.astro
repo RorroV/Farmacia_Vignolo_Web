@@ -33,9 +33,11 @@ const temas = (await getCollection('temas')).sort((a, b) => a.data.orden - b.dat
   <div class="footer-d-inner">
     <div class="footer-grid">
       <div class="footer-col">
-        <Image src={logoPositivo} alt="Farmacia Vignolo" class="footer-logo" width={256} height={256} loading="lazy" />
-        <p class="footer-brand-title">Farmacia Vignolo</p>
-        <p class="footer-tagline-text">{sloganFooter}</p>
+        <div class="footer-logo-container">
+          <Image src={logoPositivo} alt="Farmacia Vignolo" class="footer-logo" width={256} height={256} loading="lazy" />
+          <p class="footer-brand-title">Farmacia Vignolo</p>
+          <p class="footer-tagline-text">{sloganFooter}</p>
+        </div>
         <p class="footer-tecnica">
           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm0 2c-3.3 0-10 1.7-10 5v1h20v-1c0-3.3-6.7-5-10-5z"/></svg>
           <span>Dirección Técnica</span>

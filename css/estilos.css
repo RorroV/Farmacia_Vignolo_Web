@@ -2259,6 +2259,12 @@ summary.faq-question:hover {
   align-items: flex-start;
 }
 
+.footer-logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 .footer-logo {
   height: 8rem;
   width: auto;

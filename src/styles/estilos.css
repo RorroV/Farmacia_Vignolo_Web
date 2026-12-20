@@ -854,7 +854,7 @@ button, input { font: inherit; }
   color: #fff;
   transform: translateY(-2px);
 }
-.tarjeta-inicio .btn-mini { position: relative; z-index: 1; align-self: flex-start; margin-top: 12px; }
+.tarjeta-inicio-cuerpo > .btn-mini { position: relative; z-index: 1; align-self: flex-start; margin-top: 12px; }
 .tarjeta-pie {
   background: #5C5122;
   color: #F3EEE5;
@@ -867,7 +867,7 @@ button, input { font: inherit; }
   justify-content: space-between;
   gap: 12px;
 }
-.tarjeta-inicio .tarjeta-pie { display: block; padding: 6px 20px; }
+.tarjeta-pie-simple { display: block; padding: 6px 20px; }
 .tarjeta-ficha {
   flex: 0 0 auto;
   width: 44px;
@@ -1005,7 +1005,7 @@ button, input { font: inherit; }
   text-align: center;
   color: var(--tinta);
 }
-.vitrina-item img { width: 100%; height: 230px; object-fit: contain; margin-bottom: 34px; }
+.vitrina-item img { width: 100%; height: 230px; object-fit: contain; object-position: 50% 100%; margin-bottom: 34px; }
 .vitrina-item strong {
   padding: 0 8px;
   font-family: var(--font-serif);
@@ -1878,6 +1878,7 @@ button, input { font: inherit; }
 @media (max-width: 1100px) {
   .lineas-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .grid-cosmetica, .grid-catalogo, .grid-valores, .grid-pilares { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fito-mini { grid-template-columns: 1fr; }
   .hero-palabra-top { font-size: clamp(2.1rem, 4.4vw, 3.2rem); }
   .hero-palabra-bottom { font-size: clamp(2.2rem, 4.6vw, 3.4rem); }
   .receta-d h2 { font-size: 44px; }
@@ -2054,11 +2055,11 @@ button, input { font: inherit; }
   .pagina-inicio .tarjeta-inicio-cuerpo { padding: 12px; gap: 3px; }
   .pagina-inicio .tarjeta-inicio h3 { font-size: 17px; line-height: 1.12; }
   .pagina-inicio .tarjeta-sub { font-size: 14px; text-align: left; }
-  .pagina-inicio .tarjeta-inicio .tarjeta-pie { font-size: 13px; padding: 4px 12px; }
+  .pagina-inicio .tarjeta-pie { font-size: 13px; padding: 4px 12px; }
   .pagina-inicio .tarjeta-activos,
   .pagina-inicio .tarjeta-raya,
   .pagina-inicio .sello-vegano,
-  .pagina-inicio .tarjeta-inicio .btn-mini { display: none; }
+  .pagina-inicio .tarjeta-inicio-cuerpo > .btn-mini { display: none; }
   .pagina-inicio .vitrina-head { padding: 0 16px; gap: 8px; }
   .vitrina-filtros { display: none; }
   .vitrina-scroll { padding: 0 16px 8px; }

@@ -12,7 +12,7 @@ const { producto, whatsappNumero, prioridad = false } = Astro.props;
 const busqueda = [producto.titulo, producto.subtitulo, producto.descripcion, producto.activos, producto.presentacion, producto.badge].join(' ');
 ---
 <article class="tarjeta-inicio preparado-item" data-category={producto.categoria} data-busqueda={busqueda}>
-  <div class="tarjeta-inicio-foto">
+  <div class="tarjeta-inicio-foto" style={`background:${producto.fondoTarjeta}`}>
     <Image
       src={producto.imagenTarjeta}
       alt=""

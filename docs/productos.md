@@ -9,8 +9,9 @@ Hoy hay 71 productos. Todos tienen `publicado: true`.
 - `/preparados/`: todas las tarjetas publicadas, con filtro y búsqueda.
 - `/preparados/<id>/`: ficha propia de cada preparado publicado, con JSON-LD `Product`.
 - Inicio: solo los ids listados en `home.json` (`idsCosmetica`, `idsVitrina`, `idsFito`).
-- Modal “Ver más”: vista rápida con foto, activos, presentación y consulta por WhatsApp.
-- Icono `>` en la barra inferior de la tarjeta, en la vitrina y en los mini de fitoterapia: abre la ficha. En las tarjetas, el botón principal sigue siendo **Ver más**, que abre el modal.
+- Modal “Ver más”: vista rápida con foto, activos, presentación y consulta por WhatsApp. Solo está en `/preparados/`.
+- En el inicio, la tarjeta de cosmética, la vitrina y los mini de fitoterapia son enlaces directos a la ficha.
+- Icono `>` en la barra inferior de la tarjeta de `/preparados/`: abre la ficha. En esas tarjetas, el botón principal sigue siendo **Ver más**, que abre el modal.
 - Botón “Consultar”: abre WhatsApp con el nombre y el badge del preparado.
 
 Un producto con `publicado: false` no entra en `cargarProductosPublicados()` y no aparece en el sitio.
@@ -25,6 +26,9 @@ Ejemplo: `src/content/productos/serum-hialuronico.json`.
 | `categoria` | sí | Slug de una categoría existente, por ejemplo `cosmetica` |
 | `titulo` | sí | Nombre en la tarjeta, el modal y el mensaje de WhatsApp |
 | `subtitulo` | sí | Línea debajo del título |
+| `tituloCorto` | no | Nombre breve para el inicio. Si falta, se usa `titulo` |
+| `subtituloCorto` | no | Línea breve para el inicio. Si falta, se usa `subtitulo` |
+| `textoCorto` | no | Texto de la tarjeta del inicio. Si falta, se arma con “Contiene:” y `activos` |
 | `descripcion` | sí | Texto de la ficha |
 | `activos` | sí | Principios activos |
 | `presentacion` | sí | Envase o formato |
@@ -33,6 +37,7 @@ Ejemplo: `src/content/productos/serum-hialuronico.json`.
 | `destacado` | sí | Marca de destacado en el JSON |
 | `publicado` | sí | `true` lo muestra; `false` lo oculta |
 | `imagenTarjeta` | sí | Ruta relativa a la foto de la tarjeta |
+| `fondoTarjeta` | no | Color de fondo de la foto, por ejemplo `#EEEDEB`. Tiene que ser el mismo fondo de la imagen para que no se vea el borde. Si falta, es `#F1ECF0` |
 | `imagenFicha` | no | Foto grande del modal. Si falta, se usa la de la tarjeta |
 | `seoTitulo` | sí | Título SEO de la ficha. Si está vacío, se usa el nombre del preparado y Farmacia Vignolo |
 | `seoDescripcion` | sí | Descripción SEO de la ficha. Si está vacía, se usa `descripcion` |

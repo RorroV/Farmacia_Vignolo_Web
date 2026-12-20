@@ -21,5 +21,5 @@ const { producto, pie, whatsappNumero } = Astro.props;
     <p class="tarjeta-activos">{producto.textoCorto}</p>
     <a class="btn-mini" href={urlConsultaPreparado(whatsappNumero, producto.titulo, producto.badge)} target="_blank" rel="noopener noreferrer" aria-label={`Consultar por ${producto.titulo} por WhatsApp, se abre en una pestaña nueva`}>Consultar</a>
   </div>
-  <div class="tarjeta-pie">{pie}</div>
+  <div class="tarjeta-pie tarjeta-pie-simple">{pie}</div>
 </article>

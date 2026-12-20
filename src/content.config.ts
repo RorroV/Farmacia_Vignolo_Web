@@ -80,8 +80,6 @@ const temas = defineCollection({
       ),
       listaTitulo: z.string(),
       lista: z.array(z.string()),
-      catalogoHref: z.string(),
-      catalogoCta: z.string(),
       aviso: z.string(),
       whatsappTexto: z.string(),
     }),

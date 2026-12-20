@@ -2002,6 +2002,7 @@ button, input { font: inherit; }
   .grid-catalogo, .grid-linea { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .portada-linea-grid, .entrada-portada-grid { gap: 36px; }
   .entrada-portada h1 { font-size: 44px; }
+  .grid-linea:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .entrada-cuerpo { gap: 48px; }
   .grid-guias { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .portada-linea h1 { font-size: 44px; }

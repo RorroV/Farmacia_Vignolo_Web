@@ -28,7 +28,7 @@ const guia = linea.guia ? await getEntry('temas', linea.guia) : undefined;
 const consultaTexto = `Hola Farmacia Vignolo! Quisiera consultar sobre la línea ${linea.titulo}.`;
 const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
 ---
-<LayoutInterna title={`${linea.titulo} en Santa Fe | Farmacia Vignolo`} description={linea.descripcion} keywords={`${linea.titulo}, ${linea.titulo} Santa Fe, Farmacia Vignolo`} preloadImagen={linea.imagen && { src: linea.imagen, widths: [400, 800], sizes: '(max-width: 820px) 92vw, 620px' }}>
+<LayoutInterna title={`Preparados de ${linea.titulo.charAt(0).toLowerCase()}${linea.titulo.slice(1)} | Farmacia Vignolo`} description={linea.descripcion} keywords={`${linea.titulo}, ${linea.titulo} Santa Fe, Farmacia Vignolo`} preloadImagen={linea.imagen && { src: linea.imagen, widths: [400, 800], sizes: '(max-width: 820px) 92vw, 620px' }}>
   <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} turnoLabel={home.navTurno} activa="preparados" />
   <main id="contenido" tabindex="-1">
     <div class="portada-linea">
@@ -54,7 +54,7 @@ const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
       <div class="wrap">
         <div class="encabezado-lista">
           <h2>Preparados de esta línea</h2>
-          <p>{productos.length} preparados</p>
+          <p>{productos.length === 1 ? '1 preparado' : `${productos.length} preparados`}</p>
         </div>
         <div class="grid-linea" data-tres={productos.length % 3 === 0 && productos.length < 10 ? '' : undefined}>
           {productos.map((producto) => <TarjetaInicio producto={producto} pie={producto.badge} whatsappNumero={sitio.whatsappNumero} />)}

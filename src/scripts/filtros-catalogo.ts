@@ -54,10 +54,10 @@ if (cards.length > 0) {
     }
   };
 
-  // Con la barra fija, un filtro nuevo se aplica lejos del comienzo del listado.
+  // Con la barra fija, un filtro o una búsqueda se aplican lejos del comienzo del listado.
   const volverAlInicio = () => {
     if (!barra || !grilla) return;
-    if (grilla.getBoundingClientRect().top < barra.getBoundingClientRect().bottom) grilla.scrollIntoView({ block: 'start' });
+    if (grilla.getBoundingClientRect().top < barra.getBoundingClientRect().bottom) grilla.scrollIntoView({ block: 'start', behavior: 'instant' });
   };
 
   const marcarFiltro = (activo: HTMLButtonElement) => {
@@ -82,6 +82,7 @@ if (cards.length > 0) {
   searchInput?.addEventListener('input', (event) => {
     searchQuery = (event.target as HTMLInputElement).value;
     applyFilters();
+    volverAlInicio();
   });
 
   const params = new URLSearchParams(window.location.search);

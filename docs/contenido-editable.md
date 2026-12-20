@@ -47,7 +47,7 @@ Campos habituales en todas: `tituloSeo`, `descripcionSeo`, `keywordsSeo`.
 
 En `home.json` también se editan:
 
-- `abiertoEtiqueta` y `cerradoEtiqueta`
+- `abiertoEtiqueta`, `cerradoEtiqueta` y `cerradoEtiquetaReceta` (esta última, solo en el aviso de Envianos tu receta)
 - `idsCosmetica`, `idsVitrina`, `idsFito`
 - `footerEspecialidades`, `footerCopy`, `footerAviso`, `footerSlogan`
 - `youtubeId` del video

@@ -29,7 +29,7 @@ const consultaTexto = `Hola Farmacia Vignolo! Quisiera consultar sobre la línea
 const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
 ---
 <LayoutInterna title={`Preparados de ${linea.titulo.charAt(0).toLowerCase()}${linea.titulo.slice(1)} | Farmacia Vignolo`} description={linea.descripcion} keywords={`${linea.titulo}, ${linea.titulo} Santa Fe, Farmacia Vignolo`} preloadImagen={linea.imagen && { src: linea.imagen, widths: [400, 800], sizes: '(max-width: 820px) 92vw, 620px' }}>
-  <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} turnoLabel={home.navTurno} activa="preparados" />
+  <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} cerradoEtiquetaReceta={home.cerradoEtiquetaReceta} turnoLabel={home.navTurno} activa="preparados" />
   <main id="contenido" tabindex="-1">
     <div class="portada-linea">
       <div class="wrap">

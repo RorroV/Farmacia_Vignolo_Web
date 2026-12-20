@@ -15,14 +15,16 @@ interface Props {
   };
   abiertoEtiqueta: string;
   cerradoEtiqueta: string;
+  cerradoEtiquetaReceta: string;
 }
-const { sitio, abiertoEtiqueta, cerradoEtiqueta } = Astro.props;
+const { sitio, abiertoEtiqueta, cerradoEtiqueta, cerradoEtiquetaReceta } = Astro.props;
 const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
 const configHorario = JSON.stringify({
   zonaHoraria: sitio.zonaHoraria,
   horarios: sitio.horarios,
   abiertoEtiqueta,
   cerradoEtiqueta,
+  cerradoEtiquetaReceta,
 });
 ---
 <div class="barra-sitio">

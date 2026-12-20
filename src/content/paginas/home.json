@@ -12,6 +12,7 @@
   "heroCtaCatalogo": "Ver catálogo",
   "abiertoEtiqueta": "Abierto ahora",
   "cerradoEtiqueta": "Cerrado ahora",
+  "cerradoEtiquetaReceta": "Cerrado ahora, pero podés enviar la receta",
   "navPreparados": "Preparados",
   "navLaboratorio": "Laboratorio",
   "navHistoria": "Historia",
@@ -36,7 +37,7 @@
   "comoPasos": [
     { "n": "1", "titulo": "Sacale una foto a la receta", "texto": "Y mandala por WhatsApp, con tu nombre." },
     { "n": "2", "titulo": "La evalúa una farmacéutica", "texto": "Te confirmamos precio y cuándo está lista." },
-    { "n": "3", "titulo": "La retirás en La Redonda", "texto": "Av. General Paz 4698, esquina L. Torrent." }
+    { "n": "3", "titulo": "La retirás en la farmacia o te la enviamos", "texto": "Av. General Paz 4698, esquina L. Torrent." }
   ],
   "cosmeticaPretag": "LÍNEA COSMÉTICA NATURAL",
   "cosmeticaTitulo": "Formulada con activos naturales y de origen vegetal",

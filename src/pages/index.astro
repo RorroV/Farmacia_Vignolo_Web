@@ -33,7 +33,7 @@ const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
 const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
 ---
 <LayoutHome title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo} preloadImagen={{ src: heroFachada, widths: [824, 1239], sizes: '100vw', quality: 45, media: '(min-width: 821px)' }} preloadImagenMobile={{ src: heroVidriera, widths: [412, 824], sizes: '100vw', quality: 45, media: '(max-width: 820px)' }}>
-  <CabeceraSitio sitio={sitio} abiertoEtiqueta={pagina.abiertoEtiqueta} cerradoEtiqueta={pagina.cerradoEtiqueta} turnoLabel={pagina.navTurno} activa="inicio" inicio />
+  <CabeceraSitio sitio={sitio} abiertoEtiqueta={pagina.abiertoEtiqueta} cerradoEtiqueta={pagina.cerradoEtiqueta} cerradoEtiquetaReceta={pagina.cerradoEtiquetaReceta} turnoLabel={pagina.navTurno} activa="inicio" inicio />
   <section class="hero-d">
     <FotoHeroInicio src={heroFachada} srcMobile={heroVidriera} alt="Fachada de Farmacia Vignolo" altMobile="Frente de Farmacia Vignolo con sus vidrieras" widths={[824, 1239]} sizes="100vw" widthsMobile={[412, 824]} sizesMobile="100vw" />
     <div class="hero-d-velo" aria-hidden="true"></div>
@@ -80,7 +80,7 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
   <section class="receta-d">
     <Aparecer class="receta-d-inner" distancia={50}>
       <div class="receta-copy">
-        <span class="chip-abierto" data-estado-farmacia aria-live="polite"><span class="barra-punto" aria-hidden="true"></span><span><span data-estado-etiqueta>Horario de atención</span><span data-estado-hasta></span></span></span>
+        <span class="chip-abierto" data-estado-farmacia-receta aria-live="polite"><span class="barra-punto" aria-hidden="true"></span><span><span data-estado-etiqueta-receta>Horario de atención</span><span data-estado-hasta></span></span></span>
         <h2>{pagina.recetaTitulo}{' '}<br /><em>{pagina.recetaTituloEm}</em></h2>
         <p class="receta-texto">{pagina.recetaTexto}</p>
         <div class="hero-ctas">
@@ -88,7 +88,6 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
             <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>
             {pagina.recetaCta}<NuevaPestana />
           </a>
-          <a class="receta-como" href="#como">{pagina.recetaComo}</a>
         </div>
         <form class="buscador-caja" role="search" action="/preparados/" method="get">
           <label for="q-home">{pagina.buscadorLabel}</label>

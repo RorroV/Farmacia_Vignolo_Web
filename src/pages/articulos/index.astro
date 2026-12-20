@@ -19,7 +19,7 @@ const temas = (await getCollection('temas')).sort((a, b) => a.data.orden - b.dat
 const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
 ---
 <LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo} preloadImagen={{ src: principal.imagen, widths: [400, 800], sizes: '(max-width: 820px) 92vw, 620px' }}>
-  <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} turnoLabel={home.navTurno} activa="articulos" />
+  <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} cerradoEtiquetaReceta={home.cerradoEtiquetaReceta} turnoLabel={home.navTurno} activa="articulos" />
   <main id="contenido" tabindex="-1">
   <div class="page-header-d">
     <div class="wrap">

@@ -41,7 +41,7 @@ Si se cambia `horarios`, cambian el texto de la barra, el recuadro de horarios d
 | `preparados.json` | Catálogo: títulos, buscador, vacío, banner de receta, WhatsApp flotante |
 | `laboratorio.json` | Laboratorio: secciones, pilares, galería, consulta profesional |
 | `historia.json` | Historia: textos, valores, banner |
-| `articulos.json` | Preguntas: intro, FAQ, banner |
+| `articulos.json` | Preguntas: intro, títulos de notas y guías, FAQ y botones de contacto |
 
 Campos habituales en todas: `tituloSeo`, `descripcionSeo`, `keywordsSeo`.
 
@@ -58,11 +58,21 @@ Algunos textos de laboratorio, historia y FAQ están en HTML (`s1p1Html`, `respu
 
 ## Páginas temáticas: `src/content/temas/`
 
-Cada archivo es una página con URL propia, por ejemplo `/fitoterapia/`. Ahí están el título SEO, el `h1`, los párrafos, la lista de lo que se prepara y el enlace al catálogo. Esas páginas se enlazan desde el pie, dentro del ítem **Temas**.
+Cada archivo es una guía con URL propia, por ejemplo `/fitoterapia/`. Ahí están el título SEO, el `h1`, los párrafos y la lista de lo que se prepara. El índice lateral, el tiempo de lectura, los preparados relacionados y la guía siguiente se arman solos. Las guías se enlazan desde el pie, dentro del ítem **Temas**, desde `/articulos/` y desde la página de su línea.
+
+Los preparados relacionados salen de la categoría que tiene esa guía en su campo `guia` (ver [productos.md](productos.md)).
 
 ## Artículos: `src/content/articulos/`
 
-Cada nota tiene título, descripción, imagen, badge, tiempo de lectura, `whatsappTexto` y `orden`. El botón Consultar de esa tarjeta usa `whatsappTexto`.
+Cada nota es una página en `/articulos/<id>/`. Tiene título, descripción (es la bajada), imagen, badge, `whatsappTexto`, `orden` y además:
+
+| Campo | Uso |
+| --- | --- |
+| `linea` | Slug de la categoría de la que salen los preparados relacionados |
+| `secciones` | Cuerpo de la nota: lista de `titulo` y `parrafos` |
+| `borrador` | Con `true` la nota se puede abrir, pero lleva `noindex`, queda fuera del sitemap y no muestra tiempo de lectura |
+
+**Pendiente:** las cuatro notas tienen el cuerpo en lorem ipsum y `borrador: true`. Al cargar el texto definitivo hay que pasar `borrador` a `false`.
 
 ## Productos y categorías
 

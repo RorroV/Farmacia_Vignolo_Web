@@ -7,6 +7,7 @@ Hoy hay 71 productos. Todos tienen `publicado: true`.
 ## Dónde se ven
 
 - `/preparados/`: todas las tarjetas publicadas, con filtro y búsqueda.
+- `/lineas/<slug>/`: los preparados de una categoría.
 - `/preparados/<id>/`: ficha propia de cada preparado publicado, con JSON-LD `Product`.
 - Inicio: solo los ids listados en `home.json` (`idsCosmetica`, `idsVitrina`, `idsFito`).
 - Modal “Ver más”: vista rápida con foto, activos, presentación y consulta por WhatsApp. Solo está en `/preparados/`.
@@ -83,7 +84,11 @@ Cada categoría es un JSON en `src/content/categorias/`.
 | `nombreMenu` | Nombre de menú; puede ser `null` |
 | `icono` | Clase de ícono guardada en el JSON |
 | `orden` | Orden de los botones de filtro |
-| `descripcion` | Opcional |
+| `titulo` | Título de la página `/lineas/<slug>/` |
+| `descripcion` | Bajada de esa página |
+| `imagen`, `imagenAlt` | Foto de la portada. Sin foto se muestra un panel oliva con el ícono de la línea |
+| `guia` | Slug de la guía relacionada, por ejemplo `fitoterapia` |
+| `tambien` | Ids de preparados de otra categoría que también se muestran en esta línea |
 
 Cambiar `nombreFiltroPreparados` cambia el texto del botón. Cambiar `slug` obliga a actualizar los productos y los enlaces que usan ese slug.
 

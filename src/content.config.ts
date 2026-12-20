@@ -98,7 +98,14 @@ const articulos = defineCollection({
       imagenAlt: z.string(),
       badge: z.string(),
       badgeEstilo: z.string(),
-      lectura: z.string(),
+      linea: reference('categorias'),
+      borrador: z.boolean(),
+      secciones: z.array(
+        z.object({
+          titulo: z.string(),
+          parrafos: z.array(z.string()),
+        }),
+      ),
       whatsappTexto: z.string(),
       orden: z.number().int().positive(),
     }),

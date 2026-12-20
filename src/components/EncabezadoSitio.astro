@@ -8,6 +8,7 @@ interface Props {
   title: string;
   description: string;
   keywords: string;
+  noindex?: boolean;
   preloadImagen?: {
     src: ImageMetadata;
     widths: number[];
@@ -24,7 +25,7 @@ interface Props {
   };
 }
 
-const { title, description, keywords, preloadImagen, preloadImagenMobile } = Astro.props;
+const { title, description, keywords, noindex = false, preloadImagen, preloadImagenMobile } = Astro.props;
 const sitio = await cargarSitio();
 const titulo = title.trim();
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
@@ -52,6 +53,7 @@ const datosEstructurados = {
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <title>{titulo}</title>
+{noindex && <meta name="robots" content="noindex" />}
 <meta name="description" content={description} />
 <meta name="keywords" content={keywords} />
 <meta name="theme-color" content="#F7F3EC" />

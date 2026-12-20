@@ -3,6 +3,7 @@ import LayoutInterna from '../../layouts/LayoutInterna.astro';
 import CabeceraSitio from '../../components/CabeceraSitio.astro';
 import FooterSitio from '../../components/FooterSitio.astro';
 import WhatsAppFlotante from '../../components/WhatsAppFlotante.astro';
+import IconoIr from '../../components/IconoIr.astro';
 import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import MigaPan from '../../components/MigaPan.astro';
@@ -13,15 +14,16 @@ const sitio = await cargarSitio();
 const pagina = await cargarPagina('articulos');
 const home = await cargarPagina('home');
 const articulos = (await getCollection('articulos')).sort((a, b) => a.data.orden - b.data.orden);
+const [principal, ...demas] = articulos.map((articulo) => articulo.data);
+const temas = (await getCollection('temas')).sort((a, b) => a.data.orden - b.data.orden);
 const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
 ---
-<LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo} preloadImagen={{ src: articulos[0].data.imagen, widths: [320, 640, 960], sizes: '(max-width: 820px) 100vw, 320px' }}>
+<LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo} preloadImagen={{ src: principal.imagen, widths: [400, 800], sizes: '(max-width: 820px) 92vw, 620px' }}>
   <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} turnoLabel={home.navTurno} activa="articulos" />
   <main id="contenido" tabindex="-1">
   <div class="page-header-d">
     <div class="wrap">
       <MigaPan actual={pagina.breadcrumb} />
-      <p class="pretag">{pagina.breadcrumb}</p>
       <h1>{pagina.h1}</h1>
       <div class="raya" aria-hidden="true"></div>
       <p>{pagina.headerTexto}</p>
@@ -29,56 +31,59 @@ const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
   </div>
   <div class="interna-main">
     <div class="wrap">
-      <div class="seccion-centro">
-        <p class="pretag">{pagina.articulosTag}</p>
-        <h2 class="titulo-seccion">{pagina.articulosTitulo}</h2>
-        <p>{pagina.articulosDesc}</p>
-      </div>
-      <div class="grid-articulos">
-        {articulos.map((articulo, index) => (
-          <article class="articulo-card" id={articulo.data.id}>
-            <Image
-              src={articulo.data.imagen}
-              alt={articulo.data.imagenAlt}
-              loading={index === 0 ? 'eager' : 'lazy'}
-              fetchpriority={index === 0 ? 'high' : undefined}
-              decoding={index === 0 ? 'sync' : 'async'}
-              widths={[320, 640, 960]}
-              sizes="(max-width: 820px) 100vw, 320px"
-            />
-            <div class="articulo-card-cuerpo">
-              <p class="pretag">{articulo.data.badge}</p>
-              <h3>{articulo.data.titulo}</h3>
-              <p class="articulo-lectura">{articulo.data.descripcion}</p>
-              <div class="articulo-meta">
-                <small>{articulo.data.lectura}</small>
-                <a class="btn-mini" href={urlWhatsapp(sitio.whatsappNumero, articulo.data.whatsappTexto)} target="_blank" rel="noopener noreferrer" aria-label={`Consultar sobre ${articulo.data.titulo} por WhatsApp, se abre en una pestaña nueva`}>Consultar</a>
-              </div>
+      <h2 class="sr-only">{pagina.articulosTitulo}</h2>
+      <article class="nota-card nota-principal" id={principal.id}>
+        <Image src={principal.imagen} alt={principal.imagenAlt} widths={[400, 800]} sizes="(max-width: 820px) 92vw, 620px" loading="eager" fetchpriority="high" />
+        <div class="nota-card-cuerpo">
+          <p class="pretag">{principal.badge}</p>
+          <h3><a class="enlace-tarjeta" href={`/articulos/${principal.id}/`}>{principal.titulo}</a></h3>
+          <p>{principal.descripcion}</p>
+          <span class="nota-leer" aria-hidden="true">Leer la nota<IconoIr /></span>
+        </div>
+      </article>
+      <div class="grid-notas">
+        {demas.map((nota) => (
+          <article class="nota-card" id={nota.id}>
+            <Image src={nota.imagen} alt={nota.imagenAlt} widths={[320, 640]} sizes="(max-width: 820px) 92vw, 420px" loading="lazy" />
+            <div class="nota-card-cuerpo">
+              <p class="pretag">{nota.badge}</p>
+              <h3><a class="enlace-tarjeta" href={`/articulos/${nota.id}/`}>{nota.titulo}</a></h3>
+              <span class="nota-leer" aria-hidden="true">Leer la nota<IconoIr /></span>
             </div>
           </article>
         ))}
       </div>
-      <div class="seccion-centro">
-        <p class="pretag">{pagina.faqTag}</p>
-        <h2 class="titulo-seccion">{pagina.faqTitulo}</h2>
-        <p>{pagina.faqDesc}</p>
-      </div>
-      <div class="faq-list">
-        {pagina.faq.map((item: { pregunta: string; respuestaHtml: string }, index: number) => (
-          <details class="faq-item" name="faq-articles" open={index === 0}>
-            <summary class="faq-question">{item.pregunta}</summary>
-            <div class="faq-answer" set:html={item.respuestaHtml} />
-          </details>
-        ))}
-      </div>
-      <div class="banner-receta">
-        <h2>{pagina.bannerTitulo}</h2>
-        <p>{pagina.bannerTexto}</p>
-        <div class="cta-fila">
+      <section class="bloque-guias" aria-labelledby="guias">
+        <div class="encabezado-lista">
+          <h2 id="guias">{pagina.guiasTitulo}</h2>
+        </div>
+        <p class="bloque-guias-desc">{pagina.guiasDesc}</p>
+        <div class="grid-guias">
+          {temas.map(({ data: tema }) => (
+            <a class="guia-mini" href={`/${tema.slug}/`}>
+              <Image src={tema.imagen} alt="" width={192} height={192} loading="lazy" />
+              <strong>{tema.breadcrumb}</strong>
+              <IconoIr />
+            </a>
+          ))}
+        </div>
+      </section>
+      <section class="faq-dos" aria-labelledby="faq">
+        <div class="faq-lado">
+          <h2 id="faq">{pagina.faqTitulo}</h2>
+          <p>{pagina.faqDesc}</p>
           <a class="btn-oliva" href={recetaHref} target="_blank" rel="noopener noreferrer">{pagina.bannerCtaReceta}<NuevaPestana /></a>
           <a class="btn-wa" href={urlWhatsapp(sitio.whatsappNumero)} target="_blank" rel="noopener noreferrer">{pagina.bannerCtaWhatsapp}<NuevaPestana /></a>
         </div>
-      </div>
+        <div class="faq-list">
+          {pagina.faq.map((item: { pregunta: string; respuestaHtml: string }, index: number) => (
+            <details class="faq-item" name="faq-articles" open={index === 0}>
+              <summary class="faq-question">{item.pregunta}</summary>
+              <div class="faq-answer" set:html={item.respuestaHtml} />
+            </details>
+          ))}
+        </div>
+      </section>
     </div>
   </div>
   </main>

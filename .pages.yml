@@ -180,8 +180,22 @@ content:
         type: string
       - name: badgeEstilo
         type: string
-      - name: lectura
-        type: string
+      - name: linea
+        type: reference
+        required: true
+        options:
+          collection: categorias
+      - name: borrador
+        type: boolean
+      - name: secciones
+        type: object
+        list: true
+        fields:
+          - name: titulo
+            type: string
+          - name: parrafos
+            type: text
+            list: true
       - name: whatsappTexto
         type: string
       - name: orden

@@ -1,69 +1,45 @@
 ---
 import LayoutInterna from '../../layouts/LayoutInterna.astro';
 import CabeceraSitio from '../../components/CabeceraSitio.astro';
+import Entrada from '../../components/Entrada.astro';
 import FooterSitio from '../../components/FooterSitio.astro';
 import WhatsAppFlotante from '../../components/WhatsAppFlotante.astro';
-import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
-import MigaPan from '../../components/MigaPan.astro';
-import NuevaPestana from '../../components/NuevaPestana.astro';
-import { cargarPagina, cargarSitio, urlWhatsapp } from '../../lib/catalogo';
+import { cargarCategoriasOrdenadas, cargarPagina, cargarSitio } from '../../lib/catalogo';
 
 export async function getStaticPaths() {
-  const temas = await getCollection('temas');
-  return temas.map((tema) => ({
+  const temas = (await getCollection('temas')).sort((a, b) => a.data.orden - b.data.orden);
+  return temas.map((tema, i) => ({
     params: { tema: tema.data.slug },
-    props: { tema },
+    props: { tema, siguiente: temas[(i + 1) % temas.length] },
   }));
 }
 
-const { tema } = Astro.props;
+const { tema, siguiente } = Astro.props;
 const pagina = tema.data;
 const sitio = await cargarSitio();
 const home = await cargarPagina('home');
-const consultaHref = urlWhatsapp(sitio.whatsappNumero, pagina.whatsappTexto);
+const linea = (await cargarCategoriasOrdenadas()).find((categoria) => categoria.guia === pagina.slug);
 ---
-<LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo} preloadImagen={{ src: pagina.imagen, widths: [400, 800], sizes: '(max-width: 820px) 100vw, 760px' }}>
-  <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} turnoLabel={home.navTurno} />
+<LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo} preloadImagen={{ src: pagina.imagen, widths: [400, 800], sizes: '(max-width: 820px) 92vw, 500px' }}>
+  <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} turnoLabel={home.navTurno} activa="articulos" />
   <main id="contenido" tabindex="-1">
-    <div class="page-header-d">
-      <div class="wrap">
-        <MigaPan actual={pagina.breadcrumb} />
-        <h1>{pagina.h1}</h1>
-        <div class="raya" aria-hidden="true"></div>
-        <p>{pagina.headerTexto}</p>
-      </div>
-    </div>
-    <div class="interna-main">
-      <div class="wrap">
-        <article class="tema-entrada">
-          <figure class="tema-foto">
-            <Image src={pagina.imagen} alt={pagina.imagenAlt} widths={[400, 800]} sizes="(max-width: 820px) 100vw, 760px" />
-          </figure>
-          {pagina.secciones.map((seccion) => (
-            <section class="tema-seccion">
-              <h2>{seccion.titulo}</h2>
-              {seccion.parrafos.map((parrafo) => <p>{parrafo}</p>)}
-            </section>
-          ))}
-          <section class="tema-lista-caja">
-            <h2>{pagina.listaTitulo}</h2>
-            <ul class="tema-lista">
-              {pagina.lista.map((item) => <li>{item}</li>)}
-            </ul>
-          </section>
-          <p class="tema-aviso">{pagina.aviso}</p>
-        </article>
-        <div class="banner-receta">
-          <h2>Consultanos por esta línea</h2>
-          <p>Podés ver el catálogo o escribirnos por WhatsApp.</p>
-          <div class="cta-fila">
-            <a class="btn-oliva" href={pagina.catalogoHref}>{pagina.catalogoCta}</a>
-            <a class="btn-wa" href={consultaHref} target="_blank" rel="noopener noreferrer">Consultar por WhatsApp<NuevaPestana /></a>
-          </div>
-        </div>
-      </div>
-    </div>
+    <Entrada
+      etiqueta="Guía"
+      titulo={pagina.h1}
+      bajada={pagina.headerTexto}
+      miga={pagina.breadcrumb}
+      padres={[{ href: '/articulos/', texto: 'Preguntas' }]}
+      imagen={pagina.imagen}
+      imagenAlt={pagina.imagenAlt}
+      secciones={pagina.secciones}
+      listaTitulo={pagina.listaTitulo}
+      lista={pagina.lista}
+      aviso={pagina.aviso}
+      linea={linea?.slug}
+      whatsappTexto={pagina.whatsappTexto}
+      siguiente={{ href: `/${siguiente.data.slug}/`, titulo: siguiente.data.h1, imagen: siguiente.data.imagen }}
+    />
   </main>
   <FooterSitio sitio={sitio} especialidades={home.footerEspecialidades} copy={home.footerCopy} aviso={home.footerAviso} sloganFooter={home.footerSlogan} />
   <WhatsAppFlotante sitio={sitio} texto={pagina.whatsappTexto} tooltip={home.whatsappTooltip} />

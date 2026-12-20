@@ -22,8 +22,7 @@
   "metricas": [
     { "valor": "+70", "label": "AÑOS DE TRAYECTORIA" },
     { "valor": "+400", "label": "PREPARADOS POR MES" },
-    { "valor": "+900", "label": "FÓRMULAS DESARROLLADAS" },
-    { "valor": "4,5 ★", "label": "EN GOOGLE, 109 RESEÑAS" }
+    { "valor": "+900", "label": "FÓRMULAS DESARROLLADAS" }
   ],
   "recetaTitulo": "Envianos tu receta.",
   "recetaTituloEm": "La preparamos acá.",

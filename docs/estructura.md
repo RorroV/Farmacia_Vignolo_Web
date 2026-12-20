@@ -90,7 +90,7 @@ Hoy hay 71 productos y 9 categorías: cosmética, fitoterapia, magistrales, feme
 
 Cada página Astro arma el mismo esqueleto:
 
-1. `BarraSitio`: estado abierto/cerrado, horarios, dirección, teléfono fijo, enlace móvil “De turno” y redes. Al bajar, la cabecera queda fija solo con logo, menú y turnos.
+1. `BarraSitio`: estado abierto/cerrado, horarios, dirección, teléfono fijo, enlace móvil “De turno” e Instagram. Al bajar, la cabecera queda fija solo con logo, menú y turnos.
 2. `NavSitio`: menú y botón “Farmacias de turno”.
 3. Contenido propio de la página.
 4. `FooterSitio`.

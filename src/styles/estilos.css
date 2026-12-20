@@ -505,7 +505,7 @@ button, input { font: inherit; }
   padding-top: 32px;
   border-top: 1px solid var(--linea);
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
   text-align: center;
 }
@@ -2158,11 +2158,11 @@ button, input { font: inherit; }
   .tarjeta-pie { padding: 8px 16px; }
 }
 
-@media (max-width: 400px) {
+@media (max-width: 375px) {
   .barra-cierre-mobile { display: none; }
 }
 
-@media (min-width: 821px) and (max-width: 1250px) {
+@media (min-width: 821px) and (max-width: 1180px) {
   .barra-datos .barra-direccion { display: none; }
 }
 

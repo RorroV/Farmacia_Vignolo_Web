@@ -96,6 +96,23 @@ content:
       - name: orden
         type: number
         required: true
+      - name: titulo
+        type: string
+        required: true
+      - name: descripcion
+        type: text
+        required: true
+      - name: imagen
+        type: image
+        options:
+          media: paginas
+      - name: imagenAlt
+        type: string
+      - name: guia
+        type: string
+      - name: tambien
+        type: string
+        list: true
 
   - name: temas
     label: Páginas temáticas

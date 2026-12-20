@@ -5,5 +5,10 @@
   "nombreFiltroPreparados": "Suplementos & Vitaminas",
   "nombreMenu": "Suplementos & Vitaminas",
   "icono": "fas fa-pills",
-  "orden": 6
+  "orden": 6,
+  "titulo": "Suplementos y vitaminas",
+  "descripcion": "Vitaminas, minerales y aminoácidos en cápsulas y en polvo.",
+  "imagen": "../../assets/paginas/suplementos.jpg",
+  "imagenAlt": "Cápsulas de ashwagandha en un cuenco negro",
+  "guia": "suplementos"
 }

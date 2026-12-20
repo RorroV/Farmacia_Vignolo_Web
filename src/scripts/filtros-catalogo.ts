@@ -18,6 +18,8 @@ const cards = document.querySelectorAll<HTMLElement>('.preparado-item');
 const searchInput = document.getElementById('searchPreparados') as HTMLInputElement | null;
 const noResultsMsg = document.getElementById('noResultsMsg');
 const estado = document.getElementById('catalogoEstado');
+const barra = document.querySelector<HTMLElement>('.catalogo-barra');
+const grilla = document.getElementById('preparadosGrid');
 
 if (cards.length > 0) {
   let currentCategory = 'all';
@@ -48,8 +50,14 @@ if (cards.length > 0) {
       noResultsMsg.hidden = !vacio;
     }
     if (estado) {
-      estado.textContent = visibleCount === 1 ? '1 preparado encontrado' : `${visibleCount} preparados encontrados`;
+      estado.textContent = visibleCount === 1 ? '1 preparado' : `${visibleCount} preparados`;
     }
+  };
+
+  // Con la barra fija, un filtro nuevo se aplica lejos del comienzo del listado.
+  const volverAlInicio = () => {
+    if (!barra || !grilla) return;
+    if (grilla.getBoundingClientRect().top < barra.getBoundingClientRect().bottom) grilla.scrollIntoView({ block: 'start' });
   };
 
   const marcarFiltro = (activo: HTMLButtonElement) => {
@@ -57,6 +65,7 @@ if (cards.length > 0) {
       const seleccionado = btn === activo;
       btn.classList.toggle('active', seleccionado);
       btn.setAttribute('aria-pressed', seleccionado ? 'true' : 'false');
+      if (seleccionado && btn.parentElement) btn.parentElement.scrollLeft = btn.offsetLeft - 24;
     });
   };
 
@@ -66,6 +75,7 @@ if (cards.length > 0) {
       marcarFiltro(btn);
       currentCategory = btn.getAttribute('data-filter') || 'all';
       applyFilters();
+      volverAlInicio();
     });
   });
 

@@ -5,5 +5,15 @@
   "nombreFiltroPreparados": "Línea Liposomal",
   "nombreMenu": null,
   "icono": "fas fa-atom",
-  "orden": 5
+  "orden": 5,
+  "titulo": "Liposomales",
+  "descripcion": "Activos encapsulados en liposomas, para tomar y para la piel.",
+  "imagen": "../../assets/paginas/melatonina-liposomal.jpg",
+  "imagenAlt": "Sérum y crema con melatonina liposomal sobre una bandeja de madera",
+  "tambien": [
+    "serum-melatonina",
+    "serum-retinol",
+    "serum-coenzima-q10",
+    "serum-arbutina"
+  ]
 }

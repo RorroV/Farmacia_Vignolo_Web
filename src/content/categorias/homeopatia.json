@@ -5,5 +5,10 @@
   "nombreFiltroPreparados": "Homeopatía",
   "nombreMenu": "Homeopatía",
   "icono": "fas fa-seedling",
-  "orden": 7
+  "orden": 7,
+  "titulo": "Homeopatía",
+  "descripcion": "Glóbulos, gotas y complejos, también los que no están armados en el catálogo.",
+  "imagen": "../../assets/paginas/mortero.jpg",
+  "imagenAlt": "Mortero con hierbas, lavanda y un frasco de tintura",
+  "guia": "homeopatia"
 }

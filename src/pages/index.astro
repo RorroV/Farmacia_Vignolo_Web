@@ -60,7 +60,7 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
       <h2 class="pretag">{pagina.burbujasPretag}</h2>
       <div class="lineas-grid">
         {categorias.map((categoria) => (
-          <a class="linea-item" href={`/preparados/?cat=${categoria.slug}`}>
+          <a class="linea-item" href={`/lineas/${categoria.slug}/`}>
             <span class="linea-circulo"><IconoLinea slug={categoria.slug} /></span>
             <span>{categoria.nombreBurbuja}</span>
           </a>
@@ -124,7 +124,7 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
           <h2 class="titulo-seccion">{pagina.cosmeticaTitulo}</h2>
           <div class="raya" aria-hidden="true"></div>
           <p class="texto-alegreya">{pagina.cosmeticaTexto}</p>
-          <a class="cosmetica-cta enlace-seccion" href="/preparados/?cat=cosmetica">{pagina.cosmeticaCta}</a>
+          <a class="cosmetica-cta enlace-seccion" href="/lineas/cosmetica/">{pagina.cosmeticaCta}</a>
         </div>
         <div class="foto-ancha">
           <FotoCosmetica src={lineaCosmetica} alt="Productos de la línea cosmética con etiqueta Farmacia Vignolo" />
@@ -133,7 +133,7 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
       <div class="grid-cosmetica">
         {cosmetica.map((producto) => <TarjetaInicio producto={producto} pie={pagina.cosmeticaPie} whatsappNumero={sitio.whatsappNumero} />)}
       </div>
-      <a class="cosmetica-cta-mobile enlace-seccion" href="/preparados/?cat=cosmetica">{pagina.cosmeticaCta}</a>
+      <a class="cosmetica-cta-mobile enlace-seccion" href="/lineas/cosmetica/">{pagina.cosmeticaCta}</a>
     </div>
   </Aparecer>
 
@@ -181,7 +181,7 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
                 <li><a href={`/preparados/?q=${encodeURIComponent(chip.q)}`}>{chip.texto}</a></li>
               ))}
             </ul>
-            <a class="enlace-seccion" href="/preparados/?cat=liposomales">{pagina.liposomalesCta}</a>
+            <a class="enlace-seccion" href="/lineas/liposomales/">{pagina.liposomalesCta}</a>
           </div>
         </Aparecer>
         <Aparecer etiqueta="article" class="tarjeta-linea" delay={140} distancia={50}>
@@ -198,7 +198,7 @@ const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
               ))}
             </div>
             <p class="fito-aviso">{pagina.fitoAviso}</p>
-            <a class="enlace-seccion" href="/preparados/?cat=fitoterapia">{pagina.fitoCta}</a>
+            <a class="enlace-seccion" href="/lineas/fitoterapia/">{pagina.fitoCta}</a>
           </div>
         </Aparecer>
       </div>

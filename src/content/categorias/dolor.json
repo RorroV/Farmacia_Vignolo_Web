@@ -5,5 +5,7 @@
   "nombreFiltroPreparados": "Tratamiento del Dolor",
   "nombreMenu": "Tratamiento del Dolor",
   "icono": "fas fa-hand-holding-medical",
-  "orden": 9
+  "orden": 9,
+  "titulo": "Tratamiento del dolor",
+  "descripcion": "Geles, aceites y cápsulas para acompañar el tratamiento que indicó tu médico."
 }

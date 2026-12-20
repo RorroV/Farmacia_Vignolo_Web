@@ -5,5 +5,10 @@
   "nombreFiltroPreparados": "Dermocosmética",
   "nombreMenu": "Dermocosmética Natural",
   "icono": "fas fa-spa",
-  "orden": 1
+  "orden": 1,
+  "titulo": "Cosmética natural",
+  "descripcion": "Sérums, aceites y emulsiones que elaboramos en nuestro laboratorio, con la etiqueta de la casa.",
+  "imagen": "../../assets/paginas/linea-cosmetica.jpg",
+  "imagenAlt": "Frascos de la línea cosmética de Farmacia Vignolo",
+  "guia": "dermocosmetica"
 }

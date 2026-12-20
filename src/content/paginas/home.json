@@ -48,9 +48,9 @@
   "vitrinaTitulo": "Hecho en nuestro laboratorio",
   "idsVitrina": ["tintura-bardana", "serum-vitamina-c", "serum-botox", "emulsion-hidronutritiva", "bruma-hialuronico"],
   "vitrinaFiltros": [
-    { "texto": "Cosmética natural", "href": "/preparados/?cat=cosmetica" },
-    { "texto": "Fitoterapia", "href": "/preparados/?cat=fitoterapia" },
-    { "texto": "Liposomales", "href": "/preparados/?cat=liposomales" },
+    { "texto": "Cosmética natural", "href": "/lineas/cosmetica/" },
+    { "texto": "Fitoterapia", "href": "/lineas/fitoterapia/" },
+    { "texto": "Liposomales", "href": "/lineas/liposomales/" },
     { "texto": "Todo el catálogo →", "href": "/preparados/" }
   ],
   "liposomalesPretag": "LIPOSOMALES",
@@ -88,11 +88,11 @@
   "whatsappFloatTexto": "Hola Farmacia Vignolo, quisiera hacer una consulta.",
   "whatsappTooltip": "¿Tenés una consulta? ¡Escribinos y hacé tu pedido!",
   "footerEspecialidades": [
-    { "texto": "Fórmulas magistrales", "href": "/preparados/?cat=magistrales" },
-    { "texto": "Cosmética natural", "href": "/preparados/?cat=cosmetica" },
-    { "texto": "Fitoterapia y tinturas madre", "href": "/preparados/?cat=fitoterapia" },
-    { "texto": "Liposomales", "href": "/preparados/?cat=liposomales" },
-    { "texto": "Homeopatía y Flores de Bach", "href": "/preparados/?cat=homeopatia" }
+    { "texto": "Fórmulas magistrales", "href": "/lineas/magistrales/" },
+    { "texto": "Cosmética natural", "href": "/lineas/cosmetica/" },
+    { "texto": "Fitoterapia y tinturas madre", "href": "/lineas/fitoterapia/" },
+    { "texto": "Liposomales", "href": "/lineas/liposomales/" },
+    { "texto": "Homeopatía y Flores de Bach", "href": "/lineas/homeopatia/" }
   ],
   "footerCopy": "© 1951–2026 Farmacia Vignolo · Santa Fe, Argentina",
   "footerAviso": "Ante cualquier duda, consultá a tu farmacéutico o médico.",

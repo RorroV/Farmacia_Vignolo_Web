@@ -4,7 +4,7 @@ import { z } from 'astro/zod';
 
 const categorias = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './src/content/categorias' }),
-  schema: z.object({
+  schema: ({ image }) => z.object({
     slug: z.string(),
     nombreBurbuja: z.string(),
     nombreFiltroHome: z.string(),
@@ -12,7 +12,12 @@ const categorias = defineCollection({
     nombreMenu: z.string().nullable(),
     icono: z.string(),
     orden: z.number().int().positive(),
-    descripcion: z.string().optional(),
+    titulo: z.string(),
+    descripcion: z.string(),
+    imagen: image().optional(),
+    imagenAlt: z.string().optional(),
+    guia: z.string().optional(),
+    tambien: z.array(z.string()).optional(),
   }),
 });
 

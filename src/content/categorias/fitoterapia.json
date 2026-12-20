@@ -5,5 +5,10 @@
   "nombreFiltroPreparados": "Fitoterapia & Tinturas",
   "nombreMenu": "Fitoterapia & Tinturas",
   "icono": "fas fa-leaf",
-  "orden": 2
+  "orden": 2,
+  "titulo": "Fitoterapia y tinturas madre",
+  "descripcion": "Tinturas, extractos, jarabes y cápsulas con plantas. Consultá siempre con tu farmacéutica antes de usarlos.",
+  "imagen": "../../assets/paginas/fitoterapia-gotero.jpg",
+  "imagenAlt": "Frasco con tintura roja rodeado de hierbas",
+  "guia": "fitoterapia"
 }

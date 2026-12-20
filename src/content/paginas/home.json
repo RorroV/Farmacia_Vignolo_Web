@@ -33,13 +33,6 @@
   "buscadorLabel": "¿Hacen lo que buscás? Preguntale al catálogo",
   "buscadorPlaceholder": "Ej.: tintura de equinácea, sérum hialurónico, flores de Bach…",
   "buscadorCta": "Buscar",
-  "buscadorAtajos": [
-    { "texto": "Sérums", "q": "serum" },
-    { "texto": "Fitoterapia", "cat": "fitoterapia" },
-    { "texto": "Flores de Bach", "cat": "flores" },
-    { "texto": "Homeopatía", "cat": "homeopatia" },
-    { "texto": "Liposomales", "cat": "liposomales" }
-  ],
   "comoTitulo": "CÓMO FUNCIONA",
   "comoPasos": [
     { "n": "1", "titulo": "Sacale una foto a la receta", "texto": "Y mandala por WhatsApp, con tu nombre." },
@@ -51,7 +44,7 @@
   "cosmeticaTexto": "Sérums, aceites y emulsiones que elaboramos en nuestro laboratorio, con la etiqueta de la casa. De inspiración eco, hacia una vida más simple y sustentable.",
   "cosmeticaCta": "Ver toda la línea →",
   "cosmeticaPie": "Línea Cosmética Natural",
-  "idsCosmetica": ["serum-hialuronico", "serum-vitamina-c", "serum-dmae", "serum-botox", "bruma-hialuronico", "emulsion-hidronutritiva", "aceite-ricino"],
+  "idsCosmetica": ["serum-hialuronico", "serum-vitamina-c", "serum-dmae", "serum-botox", "bruma-hialuronico", "emulsion-hidronutritiva", "emulsion-hialuronico", "aceite-ricino"],
   "vitrinaPretag": "EN LA VITRINA",
   "vitrinaTitulo": "Hecho en nuestro laboratorio",
   "idsVitrina": ["tintura-bardana", "serum-vitamina-c", "serum-botox", "emulsion-hidronutritiva", "bruma-hialuronico"],

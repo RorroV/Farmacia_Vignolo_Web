@@ -3,6 +3,9 @@
   "categoria": "fitoterapia",
   "titulo": "Equinácea Tintura Madre Preventiva Antigripal",
   "subtitulo": "Inmunoestimulante & Antiviral Amplio",
+  "tituloCorto": "Equinácea",
+  "subtituloCorto": "línea fitoterapia",
+  "textoCorto": "Tintura madre, preventivo antigripal",
   "descripcion": "Poderosa tintura botánica que refuerza las defensas naturales. Evita resfríos, combate estados gripales estacionales y ejerce propiedades bacteriostáticas e inmunoestimulantes probadas.",
   "activos": "Echinacea purpurea extracto hidroalcohólico estandarizado",
   "presentacion": "Frasco gotero 60ml",
@@ -11,6 +14,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/tintura-equinacea/tarjeta.jpg",
+  "fondoTarjeta": "#F1ECEE",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/tintura-equinacea/ficha.png"

@@ -35,6 +35,12 @@ content:
         required: true
       - name: subtitulo
         type: string
+      - name: tituloCorto
+        type: string
+      - name: subtituloCorto
+        type: string
+      - name: textoCorto
+        type: string
       - name: descripcion
         type: text
         required: true
@@ -55,6 +61,8 @@ content:
         required: true
         options:
           media: productos
+      - name: fondoTarjeta
+        type: string
       - name: imagenFicha
         type: image
         options:

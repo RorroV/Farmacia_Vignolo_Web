@@ -70,10 +70,18 @@ export function textoHorariosBarra(horarios: HorariosSemana) {
   return `Lun-Vie: ${textoFranjas(horarios.lunes)} | Sáb: ${textoFranjas(horarios.sabado)}`;
 }
 
-export function textoCierreCorto(horarios: HorariosSemana, zonaHoraria: string, fecha = new Date()) {
+function franjaActual(horarios: HorariosSemana, zonaHoraria: string, fecha: Date) {
   const ahora = partesEnZona(zonaHoraria, fecha);
-  if (!ahora.dia) return '';
-  const franja = horarios[ahora.dia].find((item) => ahora.minutos >= minutos(item.desde) && ahora.minutos < minutos(item.hasta));
-  if (!franja) return '';
-  return `· cierra ${horaVisible(franja.hasta)}`;
+  if (!ahora.dia) return undefined;
+  return horarios[ahora.dia].find((item) => ahora.minutos >= minutos(item.desde) && ahora.minutos < minutos(item.hasta));
+}
+
+export function textoCierreCorto(horarios: HorariosSemana, zonaHoraria: string, fecha = new Date()) {
+  const franja = franjaActual(horarios, zonaHoraria, fecha);
+  return franja ? `· cierra ${horaVisible(franja.hasta)}` : '';
+}
+
+export function textoCierreLargo(horarios: HorariosSemana, zonaHoraria: string, fecha = new Date()) {
+  const franja = franjaActual(horarios, zonaHoraria, fecha);
+  return franja ? ` · hasta las ${horaVisible(franja.hasta)}` : '';
 }

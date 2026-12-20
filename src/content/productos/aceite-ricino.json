@@ -3,6 +3,9 @@
   "categoria": "cosmetica",
   "titulo": "Aceite de Ricino Vegetal Puro",
   "subtitulo": "Fortalecedor de Pestañas, Cejas & Cabello",
+  "tituloCorto": "Aceite de ricino",
+  "subtituloCorto": "aceite vegetal",
+  "textoCorto": "Suavidad y tersura para piel, pestañas, cabello y uñas.",
   "descripcion": "Aceite puro de ricino prensado en frío. Nutre intensamente los folículos pilosos promoviendo el engrosamiento de pestañas y cejas, repara puntas resecas y suaviza zonas secas.",
   "activos": "Ricinus communis seed oil 100% puro y virgen",
   "presentacion": "Frasco gotero 30ml / 60ml",
@@ -11,6 +14,7 @@
   "destacado": false,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/aceite-ricino/tarjeta.jpg",
+  "fondoTarjeta": "#EEEDEB",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/aceite-ricino/ficha.png"

@@ -3,6 +3,9 @@
   "categoria": "cosmetica",
   "titulo": "Emulsión Hidronutritiva Facial",
   "subtitulo": "Para Pieles Secas, Normales y Mixtas",
+  "tituloCorto": "Emulsión hidronutritiva",
+  "subtituloCorto": "pieles secas, normales y mixtas",
+  "textoCorto": "Hidratación diaria para el rostro, en pote.",
   "descripcion": "Nutre en profundidad restituyendo el equilibrio hídrico. Aporta suavidad inmediata, atenúa la descamación por frío o viento y recupera la luminosidad de pieles desvitalizadas.",
   "activos": "Factores de Hidratación Natural, Aceite de Jojoba, Vitaminas A y E",
   "presentacion": "Frasco dosificador 100ml / Pote 50g",
@@ -11,6 +14,7 @@
   "destacado": false,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/emulsion-hidronutritiva/tarjeta.jpg",
+  "fondoTarjeta": "#F1ECF0",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/emulsion-hidronutritiva/ficha.png"

@@ -2110,7 +2110,7 @@ figure.foto-interna { margin: 0; }
   .barra-cierre-mobile { display: inline; white-space: nowrap; }
   .barra-derecha { gap: 12px; }
   .whatsapp-flotante { width: 52px; height: 52px; right: 20px; bottom: 20px; }
-  .whatsapp-flotante.is-al-final { bottom: 84px; }
+  .whatsapp-flotante.is-al-final { bottom: var(--wa-fondo, 84px); }
 
 
   .whatsapp-flotante svg { width: 28px; height: 28px; }

@@ -2330,8 +2330,9 @@ button, input { font: inherit; }
   :is(.grid-linea, .grid-catalogo) .tarjeta-inicio h3 { font-size: 17px; }
   :is(.grid-linea, .grid-catalogo) .tarjeta-sub { text-align: left; font-size: 14px; }
   .grid-linea .sello-vegano { display: none; }
-  .grid-catalogo .tarjeta-acciones { margin-top: auto; padding-top: 8px; }
+  .grid-catalogo .tarjeta-acciones { margin-top: auto; padding: 8px 0 0; }
   .grid-catalogo .tarjeta-acciones a { display: none; }
+  .grid-catalogo .btn-ver-mas { width: 100%; justify-content: center; white-space: nowrap; }
   .grid-catalogo .tarjeta-pie { padding: 4px 12px; font-size: 14px; }
   .grid-linea .tarjeta-activos { display: none; }
   .grid-linea .tarjeta-raya { margin-bottom: auto; }

@@ -13,7 +13,7 @@ const { sitio, texto, tooltip } = Astro.props;
   <span class="whatsapp-tooltip" aria-hidden="true">{tooltip}</span>
 </a>
 <script>
-  const boton = document.querySelector('.whatsapp-flotante');
+  const boton = document.querySelector<HTMLElement>('.whatsapp-flotante');
   if (boton) {
     const movil = window.matchMedia('(max-width: 820px)');
     const actualizar = () => {

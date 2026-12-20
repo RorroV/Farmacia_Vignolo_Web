@@ -11,6 +11,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/vinagre-manzana/tarjeta.JPG",
+  "fondoTarjeta": "#F1ECEE",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/vinagre-manzana/ficha.png"

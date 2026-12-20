@@ -11,6 +11,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/crema-venotonica/tarjeta.jpg",
+  "fondoTarjeta": "#EEEDEB",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/crema-venotonica/ficha.png"

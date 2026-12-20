@@ -11,6 +11,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/sangre-de-drago/tarjeta.JPG",
+  "fondoTarjeta": "#EEEDEB",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/sangre-de-drago/ficha.png"

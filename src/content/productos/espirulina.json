@@ -11,6 +11,7 @@
   "destacado": false,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/espirulina/tarjeta.JPG",
+  "fondoTarjeta": "#F1ECF0",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/espirulina/ficha.png"

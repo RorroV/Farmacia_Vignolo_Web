@@ -11,6 +11,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/gel-arnica/tarjeta.jpg",
+  "fondoTarjeta": "#F3EEE6",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/gel-arnica/ficha.png"

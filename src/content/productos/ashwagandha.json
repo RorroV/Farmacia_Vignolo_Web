@@ -11,6 +11,7 @@
   "destacado": true,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/ashwagandha/tarjeta.JPG",
+  "fondoTarjeta": "#FCFAFF",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/ashwagandha/ficha.png"

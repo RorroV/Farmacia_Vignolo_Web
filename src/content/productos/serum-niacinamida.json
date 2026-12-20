@@ -11,6 +11,7 @@
   "destacado": false,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/serum-niacinamida/tarjeta.jpg",
+  "fondoTarjeta": "#F3EEE6",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/serum-niacinamida/ficha.png"

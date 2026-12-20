@@ -11,6 +11,7 @@
   "destacado": false,
   "publicado": true,
   "imagenTarjeta": "../../assets/productos/hierro-liposomal/tarjeta.JPG",
+  "fondoTarjeta": "#FFFFFF",
   "seoTitulo": "",
   "seoDescripcion": "",
   "imagenFicha": "../../assets/productos/hierro-liposomal/ficha.png"

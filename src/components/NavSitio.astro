@@ -5,7 +5,7 @@ import NuevaPestana from './NuevaPestana.astro';
 import { urlAficheTurnos } from '../lib/turno';
 
 interface Props {
-  activa?: 'inicio' | 'preparados' | 'laboratorio' | 'historia' | 'articulos';
+  activa?: 'inicio' | 'preparados' | 'laboratorio' | 'historia' | 'articulos' | 'horarios';
   turnoUrl: string;
   turnoLabel: string;
   marca?: boolean;
@@ -30,6 +30,7 @@ const aficheUrl = await urlAficheTurnos(turnoUrl);
       <a href="/laboratorio/" aria-current={activa === 'laboratorio' ? 'page' : undefined}>Laboratorio</a>
       <a href="/historia/" aria-current={activa === 'historia' ? 'page' : undefined}>Historia</a>
       <a href="/articulos/" aria-current={activa === 'articulos' ? 'page' : undefined}>Preguntas</a>
+      <a class="nav-solo-movil" href="/horarios/" aria-current={activa === 'horarios' ? 'page' : undefined}>Horarios</a>
       <a href="/#contacto">Contacto</a>
     </div>
     <a class="btn-turno" href={aficheUrl} data-farmacias-turno target="_blank" rel="noopener noreferrer"><span class="turno-pulso" aria-hidden="true"></span>{turnoLabel}<NuevaPestana /></a>

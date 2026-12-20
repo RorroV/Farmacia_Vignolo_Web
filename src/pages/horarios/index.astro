@@ -1,0 +1,69 @@
+---
+import LayoutInterna from '../../layouts/LayoutInterna.astro';
+import CabeceraSitio from '../../components/CabeceraSitio.astro';
+import FooterSitio from '../../components/FooterSitio.astro';
+import WhatsAppFlotante from '../../components/WhatsAppFlotante.astro';
+import MigaPan from '../../components/MigaPan.astro';
+import NuevaPestana from '../../components/NuevaPestana.astro';
+import { cargarPagina, cargarSitio } from '../../lib/catalogo';
+import { textoFranjas, type HorariosSemana } from '../../lib/horarios';
+import { urlAficheTurnos } from '../../lib/turno';
+
+const sitio = await cargarSitio();
+const pagina = await cargarPagina('horarios');
+const home = await cargarPagina('home');
+const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
+const dias: { clave: keyof HorariosSemana; nombre: string }[] = [
+  { clave: 'lunes', nombre: 'Lunes' },
+  { clave: 'martes', nombre: 'Martes' },
+  { clave: 'miercoles', nombre: 'Miércoles' },
+  { clave: 'jueves', nombre: 'Jueves' },
+  { clave: 'viernes', nombre: 'Viernes' },
+  { clave: 'sabado', nombre: 'Sábado' },
+  { clave: 'domingo', nombre: 'Domingo' },
+];
+---
+<LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo}>
+  <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} cerradoEtiquetaReceta={home.cerradoEtiquetaReceta} turnoLabel={home.navTurno} activa="horarios" />
+  <main id="contenido" tabindex="-1">
+    <div class="page-header-d">
+      <div class="wrap">
+        <MigaPan actual={pagina.breadcrumb} />
+        <p class="pretag">{pagina.breadcrumb}</p>
+        <h1>{pagina.h1}</h1>
+        <div class="raya" aria-hidden="true"></div>
+        <p>{pagina.headerTexto}</p>
+      </div>
+    </div>
+    <div class="interna-main">
+      <div class="wrap">
+        <div class="horarios-pagina">
+          <span class="chip-abierto" data-estado-farmacia aria-live="polite">
+            <span class="barra-punto" aria-hidden="true"></span>
+            <span>
+              <span data-estado-etiqueta>Horario de atención</span>
+              <span data-estado-hasta></span>
+            </span>
+          </span>
+          <ul class="lista-horarios">
+            {dias.map((dia) => (
+              <li data-horario-dia={dia.clave}>
+                <span class="lista-horarios-dia">{dia.nombre}</span>
+                <span class="lista-horarios-hora">{textoFranjas(sitio.horarios[dia.clave])}</span>
+              </li>
+            ))}
+          </ul>
+          <p>{sitio.direccionLarga}</p>
+          <div class="cta-fila">
+            <a class="btn-oliva" href={sitio.mapsUrl} target="_blank" rel="noopener noreferrer">Cómo llegar<NuevaPestana /></a>
+            <a class="btn-linea" href={aficheUrl} data-farmacias-turno target="_blank" rel="noopener noreferrer">Farmacias de turno<NuevaPestana /></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <FooterSitio sitio={sitio} especialidades={home.footerEspecialidades} copy={home.footerCopy} aviso={home.footerAviso} sloganFooter={home.footerSlogan} />
+  <WhatsAppFlotante sitio={sitio} texto={pagina.whatsappFloatTexto} tooltip={pagina.whatsappTooltip} />
+  <script src="../../scripts/nav-movil.ts"></script>
+  <script src="../../scripts/sitio.ts"></script>
+</LayoutInterna>

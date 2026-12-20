@@ -16,8 +16,10 @@ interface Props {
   abiertoEtiqueta: string;
   cerradoEtiqueta: string;
   cerradoEtiquetaReceta: string;
+  inicio?: boolean;
 }
-const { sitio, abiertoEtiqueta, cerradoEtiqueta, cerradoEtiquetaReceta } = Astro.props;
+const { sitio, abiertoEtiqueta, cerradoEtiqueta, cerradoEtiquetaReceta, inicio = false } = Astro.props;
+const Estado = inicio ? 'button' : 'span';
 const aficheUrl = await urlAficheTurnos(sitio.turnoUrl);
 const configHorario = JSON.stringify({
   zonaHoraria: sitio.zonaHoraria,
@@ -29,7 +31,7 @@ const configHorario = JSON.stringify({
 ---
 <div class="barra-sitio">
   <div class="barra-sitio-inner">
-    <span class="barra-estado" data-estado-farmacia aria-live="polite">
+    <Estado class="barra-estado" data-estado-farmacia aria-live="polite" type={inicio ? 'button' : undefined} data-ir-contacto={inicio ? '' : undefined}>
       <span class="barra-punto" aria-hidden="true"></span>
       <span class="barra-icono-cerrado" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
@@ -45,7 +47,7 @@ const configHorario = JSON.stringify({
         {textoHorariosBarra(sitio.horarios)}
       </span>
       <span class="barra-cierre-mobile" data-barra-cierre></span>
-    </span>
+    </Estado>
     <div class="barra-derecha">
       <span class="barra-datos">
         <a class="barra-direccion" href="/#contacto">

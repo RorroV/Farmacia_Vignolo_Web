@@ -20,7 +20,7 @@ interface Props {
   cerradoEtiqueta: string;
   cerradoEtiquetaReceta: string;
   turnoLabel: string;
-  activa?: 'inicio' | 'preparados' | 'laboratorio' | 'historia' | 'articulos';
+  activa?: 'inicio' | 'preparados' | 'laboratorio' | 'historia' | 'articulos' | 'horarios';
   inicio?: boolean;
 }
 
@@ -28,7 +28,7 @@ const { sitio, abiertoEtiqueta, cerradoEtiqueta, cerradoEtiquetaReceta, turnoLab
 ---
 <div class="cabecera-hueco" data-cabecera-hueco hidden></div>
 <header class:list={['cabecera-sitio', inicio && 'cabecera-inicio']} data-cabecera>
-  <BarraSitio sitio={sitio} abiertoEtiqueta={abiertoEtiqueta} cerradoEtiqueta={cerradoEtiqueta} cerradoEtiquetaReceta={cerradoEtiquetaReceta} />
+  <BarraSitio sitio={sitio} abiertoEtiqueta={abiertoEtiqueta} cerradoEtiqueta={cerradoEtiqueta} cerradoEtiquetaReceta={cerradoEtiquetaReceta} inicio={inicio} />
   <div class="cabecera-fila">
     <div class="cabecera-fila-inner">
       <a class="cabecera-marca" href="/" data-cabecera-marca>

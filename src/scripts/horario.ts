@@ -1,4 +1,4 @@
-import { estaAbierto, textoCierreCorto, textoCierreLargo, type HorariosSemana } from '../lib/horarios';
+import { estaAbierto, partesEnZona, textoCierreCorto, textoCierreLargo, type HorariosSemana } from '../lib/horarios';
 
 type ConfigHorario = {
   zonaHoraria: string;
@@ -42,5 +42,10 @@ export function actualizarEstadoHorario() {
     if (cierreNodo) cierreNodo.textContent = cierre;
     const hastaNodo = bloque.querySelector('[data-estado-hasta]');
     if (hastaNodo) hastaNodo.textContent = hasta;
+  });
+
+  const hoy = partesEnZona(config.zonaHoraria).dia;
+  document.querySelectorAll<HTMLElement>('[data-horario-dia]').forEach((fila) => {
+    fila.classList.toggle('is-hoy', fila.dataset.horarioDia === hoy);
   });
 }

@@ -1708,6 +1708,10 @@ button, input { font: inherit; }
 }
 .preparado-item.is-hidden, .tarjeta-inicio.is-hidden, .is-hidden { display: none !important; }
 .vacio { text-align: center; padding: 40px 0; }
+.catalogo-mas { display: flex; align-items: center; margin: 32px auto 0; min-height: 48px; padding: 0 28px; border-radius: var(--radio); font-weight: 700; cursor: pointer; }
+.catalogo-mas[hidden] { display: none; }
+.catalogo-sin-js { margin: 28px 0 0; text-align: center; }
+.catalogo-sin-js a { color: var(--oliva); text-decoration: underline; }
 .portada-linea { background: var(--hero); padding: 28px 0 56px; }
 .portada-linea-grid {
   display: grid;

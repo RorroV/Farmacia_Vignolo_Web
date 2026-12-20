@@ -1,0 +1,16 @@
+---
+// Fragmento sin cabecera ni pie: las tarjetas que /preparados/ pide al bajar, filtrar o buscar.
+import TarjetaPreparado from '../../components/TarjetaPreparado.astro';
+import { cargarProductosPublicados, cargarSitio } from '../../lib/catalogo';
+import { TANDA } from '../../lib/catalogo-tanda';
+import { datosModal } from '../../lib/datos-modal';
+
+export const partial = true;
+
+const sitio = await cargarSitio();
+const productos = (await cargarProductosPublicados()).slice(TANDA);
+const json = JSON.stringify(datosModal(productos)).replace(/</g, '\\u003c');
+---
+<meta name="robots" content="noindex" />
+{productos.map((producto) => <TarjetaPreparado producto={producto} whatsappNumero={sitio.whatsappNumero} />)}
+<script type="application/json" id="datos-modal-resto" set:html={json} />

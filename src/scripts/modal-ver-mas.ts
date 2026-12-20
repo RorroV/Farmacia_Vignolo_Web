@@ -32,6 +32,10 @@ if (modalEl && datosEl?.textContent) {
   const modalWaBtn = document.getElementById('modalVerMasWaBtn') as HTMLAnchorElement | null;
   const modalSlideCol = document.getElementById('modalSlideCol');
   const porId = new Map(datos.productos.map((producto) => [producto.id, producto]));
+  // Las tarjetas que se suman al bajar llegan con sus datos.
+  document.addEventListener('catalogo:resto', (event) => {
+    for (const producto of (event as CustomEvent<ProductoModal[]>).detail) porId.set(producto.id, producto);
+  });
 
   let isBackTriggered = false;
   let focoPrevio: HTMLElement | null = null;

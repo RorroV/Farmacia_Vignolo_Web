@@ -42,6 +42,7 @@ src/
   pages/
     index.astro             Inicio          → /
     preparados/index.astro  Catálogo        → /preparados/
+    preparados/resto.astro  Tarjetas que el catálogo pide al bajar (fragmento, sin indexar)
     preparados/[id].astro   Ficha           → /preparados/serum-hialuronico/
     lineas/[linea]/index.astro Página de línea → /lineas/cosmetica/ (una por categoría)
     laboratorio/index.astro Laboratorio     → /laboratorio/
@@ -123,7 +124,7 @@ Quedan en `src/` componentes del diseño anterior (`TopBar`, `FooterHome`, `What
 
 | Archivo | Qué hace en el navegador |
 | --- | --- |
-| `src/scripts/filtros-catalogo.ts` | Filtra el catálogo por categoría y búsqueda |
+| `src/scripts/filtros-catalogo.ts` | Filtra el catálogo por categoría y búsqueda, y suma tarjetas al bajar |
 | `src/scripts/indice-entrada.ts` | Marca en el índice la parte que se está leyendo. En el teléfono lo pliega |
 | `src/scripts/modal-ver-mas.ts` | Abre la ficha y completa el enlace de WhatsApp del preparado |
 | `src/scripts/nav-movil.ts` | Abre y cierra el menú en pantallas chicas |

@@ -3,7 +3,7 @@ import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import { readdirSync, readFileSync } from 'node:fs';
 
-// Las notas en borrador llevan noindex y no van al sitemap.
+// Las notas en borrador llevan noindex y no van al sitemap. Tampoco va el fragmento del catálogo.
 const carpetaNotas = new URL('./src/content/articulos/', import.meta.url);
 const borradores = readdirSync(carpetaNotas)
   .filter((archivo) => archivo.endsWith('.json'))
@@ -18,7 +18,7 @@ export default defineConfig({
   integrations: [
     react(),
     sitemap({
-      filter: (page) => !page.includes('.html') && !borradores.some((ruta) => page.endsWith(ruta)),
+      filter: (page) => !page.includes('.html') && !page.endsWith('/preparados/resto/') && !borradores.some((ruta) => page.endsWith(ruta)),
     }),
   ],
   redirects: {

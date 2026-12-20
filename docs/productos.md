@@ -6,7 +6,7 @@ Hoy hay 71 productos. Todos tienen `publicado: true`.
 
 ## Dónde se ven
 
-- `/preparados/`: todas las tarjetas publicadas, con filtro y búsqueda.
+- `/preparados/`: todas las tarjetas publicadas, con filtro y búsqueda. La página trae las primeras 12 y suma de a 12 al bajar. La cantidad está en `src/lib/catalogo-tanda.ts`.
 - `/lineas/<slug>/`: los preparados de una categoría.
 - `/preparados/<id>/`: ficha propia de cada preparado publicado, con JSON-LD `Product`.
 - Inicio: solo los ids listados en `home.json` (`idsCosmetica`, `idsVitrina`, `idsFito`).

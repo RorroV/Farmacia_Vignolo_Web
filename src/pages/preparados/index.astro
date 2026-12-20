@@ -9,18 +9,18 @@ import MigaPan from '../../components/MigaPan.astro';
 import NuevaPestana from '../../components/NuevaPestana.astro';
 import DatosModal from '../../components/DatosModal.astro';
 import { cargarCategoriasOrdenadas, cargarPagina, cargarProductosPublicados, cargarSitio, urlWhatsapp } from '../../lib/catalogo';
+import { TANDA } from '../../lib/catalogo-tanda';
+import { datosModal } from '../../lib/datos-modal';
 
 const sitio = await cargarSitio();
 const pagina = await cargarPagina('preparados');
 const home = await cargarPagina('home');
 const categorias = await cargarCategoriasOrdenadas();
 const productos = await cargarProductosPublicados();
-const productosModal = productos.map(({ id, titulo, subtitulo, descripcion, activos, presentacion, badge, badgeEstilo, imagenFichaSrc }) => ({
-  id, titulo, subtitulo, descripcion, activos, presentacion, badge, badgeEstilo, imagenFichaSrc,
-}));
+const primeros = productos.slice(0, TANDA);
 const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
 ---
-<LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo} preloadImagen={{ src: productos[0].imagenTarjeta, widths: [320, 480, 640], sizes: '(max-width: 820px) 92vw, 320px' }}>
+<LayoutInterna title={pagina.tituloSeo} description={pagina.descripcionSeo} keywords={pagina.keywordsSeo} preloadImagen={{ src: productos[0].imagenTarjeta, widths: [320, 480, 640], sizes: '(max-width: 820px) 46vw, 320px' }}>
   <CabeceraSitio sitio={sitio} abiertoEtiqueta={home.abiertoEtiqueta} cerradoEtiqueta={home.cerradoEtiqueta} cerradoEtiquetaReceta={home.cerradoEtiquetaReceta} turnoLabel={home.navTurno} activa="preparados" />
   <main id="contenido" tabindex="-1">
   <div class="page-header-d">
@@ -51,9 +51,13 @@ const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
         </div>
       </div>
       <h2 class="sr-only">Listado de preparados</h2>
-      <div class="grid-catalogo" id="preparadosGrid">
-        {productos.map((producto, index) => <TarjetaPreparado producto={producto} whatsappNumero={sitio.whatsappNumero} prioridad={index === 0} />)}
+      <div class="grid-catalogo" id="preparadosGrid" data-total={productos.length}>
+        {primeros.map((producto, index) => <TarjetaPreparado producto={producto} whatsappNumero={sitio.whatsappNumero} prioridad={index === 0} />)}
       </div>
+      <button type="button" class="btn-linea catalogo-mas" id="catalogoMas" hidden>Ver más preparados</button>
+      <noscript>
+        <p class="catalogo-sin-js">Ver todos los preparados por línea: {categorias.map((categoria, i) => <>{i > 0 && ', '}<a href={`/lineas/${categoria.slug}/`}>{categoria.nombreBurbuja}</a></>)}.</p>
+      </noscript>
       <div id="noResultsMsg" class="vacio is-hidden" hidden>
         <h2>{pagina.sinResultadosTitulo}</h2>
         <p>{pagina.sinResultadosTexto}</p>
@@ -70,7 +74,7 @@ const recetaHref = urlWhatsapp(sitio.whatsappNumero, sitio.recetaWhatsappTexto);
   <FooterSitio sitio={sitio} especialidades={home.footerEspecialidades} copy={home.footerCopy} aviso={home.footerAviso} sloganFooter={home.footerSlogan} />
   <WhatsAppFlotante sitio={sitio} texto={pagina.whatsappFloatTexto} tooltip={pagina.whatsappTooltip} />
   <ModalVerMas />
-  <DatosModal productos={productosModal} whatsappNumero={sitio.whatsappNumero} />
+  <DatosModal productos={datosModal(primeros)} whatsappNumero={sitio.whatsappNumero} />
   <script src="../../scripts/filtros-catalogo.ts"></script>
   <script src="../../scripts/nav-movil.ts"></script>
   <script src="../../scripts/sitio.ts"></script>

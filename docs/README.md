@@ -18,5 +18,6 @@ Sitio estático de Farmacia Vignolo, hecho con Astro. Esta carpeta separa la doc
 | [auditoria-paginas-tematicas.md](auditoria-paginas-tematicas.md) | Auditoría de tono, enlaces y diseño de esas páginas |
 | [auditoria-ficha-producto.md](auditoria-ficha-producto.md) | Revisión de diseño de la ficha de producto |
 | [pendiente-instagram.md](pendiente-instagram.md) | Pendiente: exportar las publicaciones de Instagram de la farmacia |
+| [proximos-pasos.md](proximos-pasos.md) | Pendientes de CMS, Cloudflare, builds, Search Console, DNS y orden de esta documentación |
 
 El repositorio Git es `Farmacia_Vignolo_Web`. La carpeta padre `farmavignolo` no es el repositorio.
